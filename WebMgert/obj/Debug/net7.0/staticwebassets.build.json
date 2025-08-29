@@ -1,6 +1,6 @@
 {
   "Version": 1,
-  "Hash": "ZapR0ZFEL6hI9vUyMIzQq9NXbuXICsYqI+1rLsWeidM=",
+  "Hash": "ys3P0/FbXRQbDt9m6f7BKOf6HaMBF3HSgEHp52wORxI=",
   "Source": "WebMgert",
   "BasePath": "_content/WebMgert",
   "Mode": "Default",
@@ -49,6 +49,23 @@
       "CopyToOutputDirectory": "Never",
       "CopyToPublishDirectory": "PreserveNewest",
       "OriginalItemSpec": "C:\\Users\\migue\\RiderProjects\\WebMgert\\WebMgert\\obj\\Debug\\net7.0\\scopedcss\\projectbundle\\WebMgert.bundle.scp.css"
+    },
+    {
+      "Identity": "C:\\Users\\migue\\RiderProjects\\WebMgert\\WebMgert\\wwwroot\\css\\Empresa.css",
+      "SourceId": "WebMgert",
+      "SourceType": "Discovered",
+      "ContentRoot": "C:\\Users\\migue\\RiderProjects\\WebMgert\\WebMgert\\wwwroot\\",
+      "BasePath": "_content/WebMgert",
+      "RelativePath": "css/Empresa.css",
+      "AssetKind": "All",
+      "AssetMode": "All",
+      "AssetRole": "Primary",
+      "RelatedAsset": "",
+      "AssetTraitName": "",
+      "AssetTraitValue": "",
+      "CopyToOutputDirectory": "Never",
+      "CopyToPublishDirectory": "PreserveNewest",
+      "OriginalItemSpec": "wwwroot\\css\\Empresa.css"
     },
     {
       "Identity": "C:\\Users\\migue\\RiderProjects\\WebMgert\\WebMgert\\wwwroot\\css\\site.css",

@@ -5,6 +5,10 @@
       "PackagePath": "staticwebassets\\WebMgert.bundle.scp.css"
     },
     {
+      "Id": "C:\\Users\\migue\\RiderProjects\\WebMgert\\WebMgert\\wwwroot\\css\\Empresa.css",
+      "PackagePath": "staticwebassets\\css\\Empresa.css"
+    },
+    {
       "Id": "C:\\Users\\migue\\RiderProjects\\WebMgert\\WebMgert\\wwwroot\\css\\site.css",
       "PackagePath": "staticwebassets\\css\\site.css"
     },
