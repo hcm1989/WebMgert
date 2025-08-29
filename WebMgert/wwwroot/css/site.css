@@ -1,0 +1,46 @@
+html {
+  font-size: 14px;
+}
+
+@media (min-width: 768px) {
+  html {
+    font-size: 16px;
+  }
+}
+
+.btn:focus, .btn:active:focus, .btn-link.nav-link:focus, .form-control:focus, .form-check-input:focus {
+  box-shadow: 0 0 0 0.1rem white, 0 0 0 0.25rem #258cfb;
+}
+
+html {
+  position: relative;
+  min-height: 100%;
+}
+
+body {
+  margin-bottom: 60px;
+}
+
+.navbar-brand {
+    display: flex;
+    align-items: center;
+    gap: 10px; /* Space between logo and text */
+}
+
+.navbar-logo {
+    height: 45px;
+    width: 180px;
+    vertical-align: middle;
+    border-radius: 8px; /* Optional: adds rounded corners to the logo */
+    margin-left: 300px;
+}
+
+.navbar-nav {
+    margin-right: 300px;
+}
+
+.brand-text {
+    color: white;
+    font-size: 1.5rem; /* Adjust text size as needed */
+}
+

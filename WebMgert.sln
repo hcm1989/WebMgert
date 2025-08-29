@@ -1,0 +1,16 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "WebMgert", "WebMgert\WebMgert.csproj", "{66C0449C-A6F4-4768-844C-03B273127C9F}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{66C0449C-A6F4-4768-844C-03B273127C9F}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{66C0449C-A6F4-4768-844C-03B273127C9F}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{66C0449C-A6F4-4768-844C-03B273127C9F}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{66C0449C-A6F4-4768-844C-03B273127C9F}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+EndGlobal
