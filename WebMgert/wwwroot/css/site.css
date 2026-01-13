@@ -68,16 +68,35 @@ body, html {
     left: 0;
     width: 100%;
     height: 100%;
-    background-image: url('images/image_1.jpeg');
-    background-size: cover;
-    background-position: center;
+    background-image: url('../images/image_background_index.jpg');
+    background-size:  cover;
+    background-position: 15% 15%;
     z-index: -1;
 }
+.image-background::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: radial-gradient(ellipse at center, transparent 0%, rgba(0, 0, 0, 0.5) 100%);
+    pointer-events: none;
+}
 
-.content {
-    position: relative;
+.content {    position: relative;
     z-index: 1;
     color: white;
+    text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.7);
+}
+
+.text-center {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    z-index: 1;
+    color: white; /* Ensure text is readable over the video */
     text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.7);
 }
 
@@ -105,11 +124,4 @@ h1 span{
 
 .mission-text {
     font-size: 1.5em;
-}
-
-
-.text-center {
-    position: relative;
-    z-index: 1;
-    color: white; /* Ensure text is readable over the video */
 }

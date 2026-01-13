@@ -1,6 +1,6 @@
 {
   "Version": 1,
-  "Hash": "eNvPVfPebRS7M//o5BO4p5utKGRN9rDmh3lXqNIwOu0=",
+  "Hash": "DGuKgCO/ULXadojbFNy5OfmWUZXazbUDT3gV4eAI2xA=",
   "Source": "WebMgert",
   "BasePath": "_content/WebMgert",
   "Mode": "Default",
@@ -102,12 +102,12 @@
       "OriginalItemSpec": "wwwroot\\favicon.ico"
     },
     {
-      "Identity": "D:\\JetBrains\\RiderProjects\\WebMgert\\WebMgert\\wwwroot\\images\\image_1.jpeg",
+      "Identity": "D:\\JetBrains\\RiderProjects\\WebMgert\\WebMgert\\wwwroot\\images\\image_background_index.jpg",
       "SourceId": "WebMgert",
       "SourceType": "Discovered",
       "ContentRoot": "D:\\JetBrains\\RiderProjects\\WebMgert\\WebMgert\\wwwroot\\",
       "BasePath": "_content/WebMgert",
-      "RelativePath": "images/image_1.jpeg",
+      "RelativePath": "images/image_background_index.jpg",
       "AssetKind": "All",
       "AssetMode": "All",
       "AssetRole": "Primary",
@@ -116,7 +116,7 @@
       "AssetTraitValue": "",
       "CopyToOutputDirectory": "Never",
       "CopyToPublishDirectory": "PreserveNewest",
-      "OriginalItemSpec": "wwwroot\\images\\image_1.jpeg"
+      "OriginalItemSpec": "wwwroot\\images\\image_background_index.jpg"
     },
     {
       "Identity": "D:\\JetBrains\\RiderProjects\\WebMgert\\WebMgert\\wwwroot\\images\\Logo_MGERT_test.png",
