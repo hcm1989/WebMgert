@@ -469,19 +469,19 @@
     ]
   },
   "packageFolders": {
-    "C:\\Users\\migue\\.nuget\\packages\\": {}
+    "C:\\Users\\Helder Mateus\\.nuget\\packages\\": {}
   },
   "project": {
     "version": "1.0.0",
     "restore": {
-      "projectUniqueName": "C:\\Users\\migue\\RiderProjects\\WebMgert\\WebMgert\\WebMgert.csproj",
+      "projectUniqueName": "D:\\JetBrains\\RiderProjects\\WebMgert\\WebMgert\\WebMgert.csproj",
       "projectName": "WebMgert",
-      "projectPath": "C:\\Users\\migue\\RiderProjects\\WebMgert\\WebMgert\\WebMgert.csproj",
-      "packagesPath": "C:\\Users\\migue\\.nuget\\packages\\",
-      "outputPath": "C:\\Users\\migue\\RiderProjects\\WebMgert\\WebMgert\\obj\\",
+      "projectPath": "D:\\JetBrains\\RiderProjects\\WebMgert\\WebMgert\\WebMgert.csproj",
+      "packagesPath": "C:\\Users\\Helder Mateus\\.nuget\\packages\\",
+      "outputPath": "D:\\JetBrains\\RiderProjects\\WebMgert\\WebMgert\\obj\\",
       "projectStyle": "PackageReference",
       "configFilePaths": [
-        "C:\\Users\\migue\\AppData\\Roaming\\NuGet\\NuGet.Config"
+        "C:\\Users\\Helder Mateus\\AppData\\Roaming\\NuGet\\NuGet.Config"
       ],
       "originalTargetFrameworks": [
         "net7.0"
