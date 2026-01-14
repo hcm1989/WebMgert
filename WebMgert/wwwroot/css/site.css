@@ -11,16 +11,47 @@ html {
 .btn:focus, .btn:active:focus, .btn-link.nav-link:focus, .form-control:focus, .form-check-input:focus {
   box-shadow: 0 0 0 0.1rem white, 0 0 0 0.25rem #258cfb;
 }
+body, html {
+    /*font-family: 'Open Sans', sans-serif;
+    margin: 0;
+    padding: 0;
+    height: 100%;
+    overflow: hidden;*/
+}
 
+/* Full-screen sections with scroll snap */
 html {
-  position: relative;
-  min-height: 100%;
+ /* position: relative;
+  min-height: 100%;*/
+  scroll-behavior: smooth;
+  overflow-y: auto;  
 }
 
 body {
   margin-bottom: 60px;
+  scroll-snap-type: y mandatory;
+  /*  padding-top: 56px; /* Adjust for fixed navbar */
+  padding-top: 0; /* Remove padding since the navbar is fixed and overlays the content */
 }
-
+.scroll-section {
+    height: 100vh;
+    scroll-snap-align: start;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    position: relative; /* For overlay positioning */
+}
+.scroll-section::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: rgba(0, 0, 0, 0.5); /* Semi-transparent black overlay */
+    z-index: 0;
+}
 .navbar-brand {
     display: flex;
     align-items: center;
@@ -44,13 +75,7 @@ body {
     font-size: 1.5rem; /* Adjust text size as needed */
 }
 
-body, html {
-    font-family: 'Open Sans', sans-serif;
-    margin: 0;
-    padding: 0;
-    height: 100%;
-    overflow: hidden;
-}
+
 
 .video-background {
     position: fixed;
@@ -62,6 +87,7 @@ body, html {
     z-index: -1;
 }
 
+/*
 .image-background {
     position: fixed;
     top: 0;
@@ -73,6 +99,7 @@ body, html {
     background-position: 15% 15%;
     z-index: -1;
 }
+*/
 .image-background::before {
     content: '';
     position: absolute;
@@ -82,6 +109,7 @@ body, html {
     height: 100%;
     background: radial-gradient(ellipse at center, transparent 0%, rgba(0, 0, 0, 0.5) 100%);
     pointer-events: none;
+    
 }
 
 .content {    position: relative;
@@ -91,13 +119,16 @@ body, html {
 }
 
 .text-center {
-    position: absolute;
-    top: 50%;
-    left: 50%;
-    transform: translate(-50%, -50%);
+    /* Remove absolute positioning for flex centering */
+    /* position: absolute; */
+    /* top: 50%; */
+    /* left: 50%; */
+    /* transform: translate(-50%, -50%); */
     z-index: 1;
-    color: white; /* Ensure text is readable over the video */
+    color: white;
     text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.7);
+    text-align: center; /* Ensure text is centered horizontally */
+    position: relative; /* Ensure it sits above the overlay */
 }
 
 .index-content {
@@ -125,3 +156,45 @@ h1 span{
 .mission-text {
     font-size: 1.5em;
 }
+
+/* Navbar hide/show on scroll */
+.navbar {
+    transition: transform 0.3s ease-in-out;
+    border-bottom-color: #000;
+}
+
+.navbar-hidden {
+    transform: translateY(-100%);
+}
+
+
+.navbar .nav-link {
+    color: #FF4500 !important;
+}
+
+
+.navbar { background-color: #3c3939; }
+
+/* Section backgrounds */
+.bg-home {
+    background-image: url('../images/image_background_index.jpg');
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+}
+
+.bg-empresa {
+    background-image: url('../images/banner.jpg');
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+}
+
+.bg-marcas {
+    background-image: url('../images/image_background_index.jpg');
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+}
+
+

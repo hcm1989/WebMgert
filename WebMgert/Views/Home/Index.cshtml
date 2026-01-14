@@ -2,14 +2,38 @@
     ViewData["Title"] = "MGERT";
 }
 
+@{
+    ViewData["Title"] = "MGERT";
+}
+
 <main>
     <!-- Hero Section -->
-    <section id="home">
-        <div class="image-background"></div>
+    <section class="scroll-section bg-home" id="home">
         <div class="text-center">
             <h1 class="display-4">Juntos <span>Inovamos<span class="material-icons">bolt</span></span></h1>
             <p class="mission-text">A missão da MGERT é garantir a confiança dos clientes, colmatando as suas necessidades e prestando um serviço rápido e eficaz.</p>
         </div>
     </section>
-   
+
+    <section class="scroll-section bg-empresa">
+        <!-- Content for Empresa section -->
+        <div class="text-center">
+            <h1>Empresa</h1>
+            <p>Informações sobre a empresa.</p>
+        </div>
+    </section>
+
+    <section class="scroll-section bg-marcas">
+        <!-- Content for Marcas section -->
+        <div class="text-center">
+            <h1>Marcas</h1>
+            <p>Nossas marcas.</p>
+        </div>
+        <footer class="border-top footer text-muted">
+            <div class="container">
+                &copy; 2025 - Mgert - <a asp-area="" asp-controller="Home" asp-action="Privacy">Privacy</a>
+            </div>
+        </footer>
+    </section>
+
 </main>
