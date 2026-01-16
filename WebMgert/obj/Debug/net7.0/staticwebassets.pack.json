@@ -33,6 +33,10 @@
       "PackagePath": "staticwebassets\\images\\banner.jpg"
     },
     {
+      "Id": "D:\\JetBrains\\RiderProjects\\WebMgert\\WebMgert\\wwwroot\\images\\image_background_2.jpg",
+      "PackagePath": "staticwebassets\\images\\image_background_2.jpg"
+    },
+    {
       "Id": "D:\\JetBrains\\RiderProjects\\WebMgert\\WebMgert\\wwwroot\\images\\image_background_index.jpg",
       "PackagePath": "staticwebassets\\images\\image_background_index.jpg"
     },
@@ -271,6 +275,10 @@
     {
       "Id": "D:\\JetBrains\\RiderProjects\\WebMgert\\WebMgert\\wwwroot\\videos\\backgroundIndex.mp4",
       "PackagePath": "staticwebassets\\videos\\backgroundIndex.mp4"
+    },
+    {
+      "Id": "D:\\JetBrains\\RiderProjects\\WebMgert\\WebMgert\\wwwroot\\videos\\grok-video.mp4",
+      "PackagePath": "staticwebassets\\videos\\grok-video.mp4"
     },
     {
       "Id": "obj\\Debug\\net7.0\\staticwebassets\\msbuild.WebMgert.Microsoft.AspNetCore.StaticWebAssets.props",

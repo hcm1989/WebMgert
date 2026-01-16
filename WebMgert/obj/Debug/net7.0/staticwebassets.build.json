@@ -1,6 +1,6 @@
 {
   "Version": 1,
-  "Hash": "lM47bem8YDNGAo8mIWRhgaqDxquPhRCevqyDx7ew5ZE=",
+  "Hash": "tiWGkvYMLWNGGRgZEEtZIU349IB5CTLyUfzkEVeneYE=",
   "Source": "WebMgert",
   "BasePath": "_content/WebMgert",
   "Mode": "Default",
@@ -117,6 +117,23 @@
       "CopyToOutputDirectory": "Never",
       "CopyToPublishDirectory": "PreserveNewest",
       "OriginalItemSpec": "wwwroot\\images\\banner.jpg"
+    },
+    {
+      "Identity": "D:\\JetBrains\\RiderProjects\\WebMgert\\WebMgert\\wwwroot\\images\\image_background_2.jpg",
+      "SourceId": "WebMgert",
+      "SourceType": "Discovered",
+      "ContentRoot": "D:\\JetBrains\\RiderProjects\\WebMgert\\WebMgert\\wwwroot\\",
+      "BasePath": "_content/WebMgert",
+      "RelativePath": "images/image_background_2.jpg",
+      "AssetKind": "All",
+      "AssetMode": "All",
+      "AssetRole": "Primary",
+      "RelatedAsset": "",
+      "AssetTraitName": "",
+      "AssetTraitValue": "",
+      "CopyToOutputDirectory": "Never",
+      "CopyToPublishDirectory": "PreserveNewest",
+      "OriginalItemSpec": "wwwroot\\images\\image_background_2.jpg"
     },
     {
       "Identity": "D:\\JetBrains\\RiderProjects\\WebMgert\\WebMgert\\wwwroot\\images\\image_background_index.jpg",
@@ -1188,6 +1205,23 @@
       "CopyToOutputDirectory": "Never",
       "CopyToPublishDirectory": "PreserveNewest",
       "OriginalItemSpec": "wwwroot\\videos\\backgroundIndex.mp4"
+    },
+    {
+      "Identity": "D:\\JetBrains\\RiderProjects\\WebMgert\\WebMgert\\wwwroot\\videos\\grok-video.mp4",
+      "SourceId": "WebMgert",
+      "SourceType": "Discovered",
+      "ContentRoot": "D:\\JetBrains\\RiderProjects\\WebMgert\\WebMgert\\wwwroot\\",
+      "BasePath": "_content/WebMgert",
+      "RelativePath": "videos/grok-video.mp4",
+      "AssetKind": "All",
+      "AssetMode": "All",
+      "AssetRole": "Primary",
+      "RelatedAsset": "",
+      "AssetTraitName": "",
+      "AssetTraitValue": "",
+      "CopyToOutputDirectory": "Never",
+      "CopyToPublishDirectory": "PreserveNewest",
+      "OriginalItemSpec": "wwwroot\\videos\\grok-video.mp4"
     }
   ]
 }
