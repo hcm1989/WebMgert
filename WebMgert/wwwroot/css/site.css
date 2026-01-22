@@ -1,15 +1,15 @@
 html {
-  font-size: 14px;
+    font-size: 14px;
 }
 
 @media (min-width: 768px) {
-  html {
-    font-size: 16px;
-  }
+    html {
+        font-size: 16px;
+    }
 }
 
 .btn:focus, .btn:active:focus, .btn-link.nav-link:focus, .form-control:focus, .form-check-input:focus {
-  box-shadow: 0 0 0 0.1rem white, 0 0 0 0.25rem #258cfb;
+    box-shadow: 0 0 0 0.1rem white, 0 0 0 0.25rem #258cfb;
 }
 
 
@@ -22,10 +22,10 @@ body, html {
 }
 
 body {
-  margin-bottom: 60px;
-  scroll-snap-type: y mandatory;
-  /*  padding-top: 56px; /* Adjust for fixed navbar */
-  padding-top: 0; /* Remove padding since the navbar is fixed and overlays the content */
+    margin-bottom: 60px;
+    scroll-snap-type: y mandatory;
+    /*  padding-top: 56px; /* Adjust for fixed navbar */
+    padding-top: 0; /* Remove padding since the navbar is fixed and overlays the content */
 }
 .scroll-section {
     height: 100vh;
@@ -104,7 +104,7 @@ body {
     height: 100%;
     /*background: radial-gradient(ellipse at center, transparent 0%, rgba(0, 0, 0, 0.5) 100%);
     */pointer-events: none;
-    
+
 }
 
 .content {  position: relative;
@@ -202,10 +202,9 @@ h1 span{
     background-position: center;
     backdrop-filter: blur(15px);
     border-radius: 20px;
-    padding: 150px;
+    padding: 300px;
     max-width: 1000px;
     margin: 0 auto;
-    box-shadow: 0 8px 32px rgba(0, 0, 0, 0.3);
     text-align: center;
     min-height: 70vh;
     position: relative;
@@ -225,3 +224,21 @@ h1 span{
     margin-bottom: 30px;
 }
 
+/* Custom carousel transition for smoother sliding */
+.carousel-item {
+    transition: transform 1s ease-in-out;
+}
+
+
+.frames-container {
+    gap: 30px; /* Adjust this value (in px) to increase/decrease space between frames */
+}
+
+/* Move carousel controls further out */
+.carousel-control-prev {
+    left: -30px; /* Moves the previous button further left (adjust px as needed) */
+}
+
+.carousel-control-next {
+    right: -30px; /* Moves the next button further right (adjust px as needed) */
+}

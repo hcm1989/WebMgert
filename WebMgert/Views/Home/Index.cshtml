@@ -7,46 +7,51 @@
     <section class="scroll-section bg-home" id="home">
         <div class="text-center">
             <h1 class="display-4">Juntos <span>Inovamos<span class="material-icons">bolt</span></span></h1>
-            <p class="mission-text">A missão da MGERT é garantir a confiança dos clientes, colmatando as suas necessidades e prestando um serviço rápido e eficaz.</p>
+            <p class="mission-text">A missão da MGERT é garantir a confiança dos clientes, colmatando as suas necessidades e 
+                prestando um serviço rápido e eficaz.</p>
         </div>
     </section>
 
-   <section class="scroll-section">
-            <!-- Content for Empresa section -->
-            <div id="framesCarousel" class="carousel slide">
-                <div class="carousel-inner">
-                    <div class="carousel-item active">
-                        <div class="frame" id="frame1">
-                            <h1>Baixa Tensão </h1>
-                            <!-- <img src="/images/banner.jpg" alt="Baixa Tensão Image" style="max-width: 100%; height: auto; margin: 10px 0;" /> -->
-                            <p>Informações sobre a empresa.</p>
+       <section class="scroll-section">
+                <!-- Content for Empresa section -->
+                <div id="framesCarousel" class="carousel slide" data-bs-interval="false">
+                    <div class="carousel-inner">
+                        <div class="carousel-item active">
+                            <div class="d-flex justify-content-around frames-container">
+                                <div class="frame" id="frame1">
+                                    <h1>Baixa Tensão </h1>
+                                    <!-- <img src="/images/banner.jpg" alt="Baixa Tensão Image" style="max-width: 100%; height: auto; margin: 10px 0;" /> -->
+                                    <p>Informações sobre a empresa.</p>
+                                </div>
+                                <div class="frame" id="frame2">
+                                    <h1>Baixa Tensão </h1>
+                                    <!-- <img src="/images/banner.jpg" alt="Baixa Tensão Image" style="max-width: 100%; height: auto; margin: 10px 0;" /> -->
+                                    <p>Informações sobre a empresa.</p>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="carousel-item">
+                            <div class="frame" id="frame3">
+                                <h1>Média Tensão </h1>
+                                <!-- <img src="/images/banner.jpg" alt="Baixa Tensão Image" style="max-width: 100%; height: auto; margin: 10px 0;" /> -->
+                                <p>Informações sobre a empresa.</p>
+                            </div>
                         </div>
                     </div>
-                    <div class="carousel-item">
-                        <div class="frame" id="frame2">
-                            <h1>Baixa Tensão </h1>
-                            <!-- <img src="/images/banner.jpg" alt="Baixa Tensão Image" style="max-width: 100%; height: auto; margin: 10px 0;" /> -->
-                            <p>Informações sobre a empresa.</p>
-                        </div>
-                    </div>
-                    <div class="carousel-item">
-                        <div class="frame" id="frame3">
-                            <h1>Média Tensão </h1>
-                            <!-- <img src="/images/banner.jpg" alt="Baixa Tensão Image" style="max-width: 100%; height: auto; margin: 10px 0;" /> -->
-                            <p>Informações sobre a empresa.</p>
-                        </div>
-                    </div>
+                    <ol class="carousel-indicators">
+                        <li data-bs-target="#framesCarousel" data-bs-slide-to="0" class="active"></li>
+                        <li data-bs-target="#framesCarousel" data-bs-slide-to="1"></li>
+                    </ol>
+                    <button class="carousel-control-prev" type="button" data-bs-target="#framesCarousel" data-bs-slide="prev">
+                        <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+                        <span class="visually-hidden">Previous</span>
+                    </button>
+                    <button class="carousel-control-next" type="button" data-bs-target="#framesCarousel" data-bs-slide="next">
+                        <span class="carousel-control-next-icon" aria-hidden="true"></span>
+                        <span class="visually-hidden">Next</span>
+                    </button>
                 </div>
-                <button class="carousel-control-prev" type="button" data-bs-target="#framesCarousel" data-bs-slide="prev">
-                    <span class="carousel-control-prev-icon" aria-hidden="true"></span>
-                    <span class="visually-hidden">Previous</span>
-                </button>
-                <button class="carousel-control-next" type="button" data-bs-target="#framesCarousel" data-bs-slide="next">
-                    <span class="carousel-control-next-icon" aria-hidden="true"></span>
-                    <span class="visually-hidden">Next</span>
-                </button>
-            </div>
-        </section>
+            </section>
 
     <section class="scroll-section bg-marcas">
         <!-- <video autoplay muted loop class="video-background">
@@ -61,9 +66,9 @@
         <footer class="border-top footer text-muted">
             <div class="container">
                 &copy; 2026 - Mgert - <a asp-area="" asp-controller="Home" asp-action="Privacy">Privacy</a>
-            </div>
-        </footer>
+        </div>
+    </footer>
     </section>
-    
+
 
 </main>
