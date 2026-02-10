@@ -37,5 +37,86 @@ document.addEventListener('DOMContentLoaded', function () {
     // Check scroll on load and on scroll
     window.addEventListener('scroll', handleScroll);
     handleScroll(); // Initial check
-});
 
+    const framesCarousel = document.getElementById('framesCarousel');
+    if (framesCarousel) {
+        const track = framesCarousel.querySelector('.frames-track');
+        const viewport = framesCarousel.querySelector('.frames-viewport');
+        const items = Array.from(framesCarousel.querySelectorAll('.frame-card'));
+        const prevButton = framesCarousel.querySelector('.frames-prev');
+        const nextButton = framesCarousel.querySelector('.frames-next');
+        const dots = Array.from(framesCarousel.querySelectorAll('.frames-dot'));
+        let activeIndex = 0;
+
+        const clampIndex = (index) => {
+            if (items.length === 0) {
+                return 0;
+            }
+            if (index < 0) {
+                return items.length - 1;
+            }
+            if (index >= items.length) {
+                return 0;
+            }
+            return index;
+        };
+
+        const updateCarousel = () => {
+            items.forEach((item, index) => {
+                const isActive = index === activeIndex;
+                const isSecondary = index === activeIndex + 1;
+                item.classList.toggle('is-active', isActive);
+                item.classList.toggle('is-secondary', isSecondary);
+                item.setAttribute('aria-hidden', index === activeIndex ? 'false' : 'true');
+            });
+
+            dots.forEach((dot, index) => {
+                const isActive = index === activeIndex;
+                dot.classList.toggle('is-active', isActive);
+                dot.setAttribute('aria-current', isActive ? 'true' : 'false');
+            });
+
+            const activeItem = items[activeIndex];
+            if (!activeItem) {
+                return;
+            }
+
+            const cardWidth = activeItem.getBoundingClientRect().width;
+            const trackStyles = getComputedStyle(track);
+            const gapValue = parseFloat(trackStyles.gap || trackStyles.columnGap || 0);
+            const offset = (cardWidth + gapValue) * activeIndex;
+            const translateX = -offset;
+
+            track.style.transform = `translateX(${translateX}px)`;
+        };
+
+        const goTo = (index) => {
+            activeIndex = clampIndex(index);
+            updateCarousel();
+        };
+
+        prevButton?.addEventListener('click', () => goTo(activeIndex - 1));
+        nextButton?.addEventListener('click', () => goTo(activeIndex + 1));
+
+        dots.forEach((dot, index) => {
+            dot.addEventListener('click', () => goTo(index));
+        });
+
+        framesCarousel.addEventListener('keydown', (event) => {
+            if (event.key === 'ArrowLeft') {
+                goTo(activeIndex - 1);
+                event.preventDefault();
+            }
+            if (event.key === 'ArrowRight') {
+                goTo(activeIndex + 1);
+                event.preventDefault();
+            }
+        });
+
+        window.addEventListener('resize', () => {
+            window.requestAnimationFrame(updateCarousel);
+        });
+
+        updateCarousel();
+    }
+});

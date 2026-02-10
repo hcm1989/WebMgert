@@ -5,55 +5,90 @@
 <main>
     <!-- Hero Section -->
     <section class="scroll-section bg-home" id="home">
-        <div class="text-center">
+        <div class="hero-content text-center">
+            <p class="hero-eyebrow">Energia segura, pessoas próximas</p>
             <h1 class="display-4">Juntos <span>Inovamos<span class="material-icons">bolt</span></span></h1>
-            <p class="mission-text">A missão da MGERT é garantir a confiança dos clientes, colmatando as suas necessidades e 
-                prestando um serviço rápido e eficaz.</p>
+            <p class="mission-text">
+                A missão da MGERT é garantir a confiança dos clientes, colmatando as suas necessidades e
+                prestando um serviço rápido e eficaz.
+            </p>
+            <div class="hero-actions">
+                <a class="hero-button primary" asp-controller="Home" asp-action="Empresa">Conhecer a MGERT</a>
+                <a class="hero-button ghost" asp-controller="Home" asp-action="Marca">Ver marcas</a>
+            </div>
+            <div class="hero-badges">
+                <span>Resposta rápida</span>
+                <span>Equipa especializada</span>
+                <span>Confiança comprovada</span>
+            </div>
         </div>
     </section>
 
-       <section class="scroll-section">
-                <!-- Content for Empresa section -->
-                <div id="framesCarousel" class="carousel slide" data-bs-interval="false">
-                    <div class="carousel-inner">
-                        <div class="carousel-item active">
-                            <div class="d-flex justify-content-around frames-container">
-                                <div class="frame" id="frame1">
-                                    <h1>Baixa Tensão </h1>
-                                    <!-- <img src="/images/banner.jpg" alt="Baixa Tensão Image" style="max-width: 100%; height: auto; margin: 10px 0;" /> -->
-                                    <p>Informações sobre a empresa.</p>
-                                </div>
-                                <div class="frame" id="frame2">
-                                    <h1>Baixa Tensão </h1>
-                                    <!-- <img src="/images/banner.jpg" alt="Baixa Tensão Image" style="max-width: 100%; height: auto; margin: 10px 0;" /> -->
-                                    <p>Informações sobre a empresa.</p>
-                                </div>
-                            </div>
+    <section class="scroll-section" id="servicos">
+        <div class="section-header text-center">
+            <p class="section-eyebrow">Serviços</p>
+            <h2 class="section-title">Soluções desenhadas para cada projeto</h2>
+            <p class="section-subtitle">
+                Explore as áreas em que atuamos e descubra a solução ideal para o seu desafio.
+            </p>
+        </div>
+        <div id="framesCarousel" class="frames-carousel" aria-live="polite" tabindex="0">
+            <button class="frames-nav frames-prev" type="button" aria-label="Previous">
+                <span aria-hidden="true">&lt;</span>
+            </button>
+            <div class="frames-viewport">
+                <div class="frames-track">
+                    <article class="frame-card section-header" id="frame1">
+                        <img class="frame-image" src="/images/banner.jpg" alt="Baixa Tensão">
+                        <div class="frame-content">
+                            <span class="frame-tag">Projetos residenciais</span>
+                            <h1>Baixa Tensão</h1>
+                            <p>Projetos eficientes e seguros para instalações do dia a dia.</p>
+                            <a class="frame-cta" asp-controller="Home" asp-action="Empresa">Saiba mais</a>
                         </div>
-                        <div class="carousel-item">
-                            <div class="frame" id="frame3">
-                                <h1>Média Tensão </h1>
-                                <!-- <img src="/images/banner.jpg" alt="Baixa Tensão Image" style="max-width: 100%; height: auto; margin: 10px 0;" /> -->
-                                <p>Informações sobre a empresa.</p>
-                            </div>
+                    </article>
+                    <article class="frame-card section-header" id="frame2">
+                        <img class="frame-image" src="/images/image_background_2.jpg" alt="Média Tensão">
+                        <div class="frame-content">
+                            <span class="frame-tag">Infraestruturas críticas</span>
+                            <h1>Média Tensão</h1>
+                            <p>Planeamento e execução com foco em continuidade e qualidade.</p>
+                            <a class="frame-cta" asp-controller="Home" asp-action="Empresa">Saiba mais</a>
                         </div>
-                    </div>
-                    <ol class="carousel-indicators">
-                        <li data-bs-target="#framesCarousel" data-bs-slide-to="0" class="active"></li>
-                        <li data-bs-target="#framesCarousel" data-bs-slide-to="1"></li>
-                    </ol>
-                    <button class="carousel-control-prev" type="button" data-bs-target="#framesCarousel" data-bs-slide="prev">
-                        <span class="carousel-control-prev-icon" aria-hidden="true"></span>
-                        <span class="visually-hidden">Previous</span>
-                    </button>
-                    <button class="carousel-control-next" type="button" data-bs-target="#framesCarousel" data-bs-slide="next">
-                        <span class="carousel-control-next-icon" aria-hidden="true"></span>
-                        <span class="visually-hidden">Next</span>
-                    </button>
+                    </article>
+                    <article class="frame-card section-header" id="frame3">
+                        <img class="frame-image" src="/images/image_background_index.jpg" alt="Manutenção em Média Tensão">
+                        <div class="frame-content">
+                            <span class="frame-tag">Manutenção dedicada</span>
+                            <h1>Média Tensão</h1>
+                            <p>Manutenção e suporte para operações estáveis e duradouras.</p>
+                            <a class="frame-cta" asp-controller="Home" asp-action="Empresa">Saiba mais</a>
+                        </div>
+                    </article>
+                    <article class="frame-card section-header" id="frame4">
+                        <img class="frame-image" src="/images/banner.jpg" alt="Alta Tensão">
+                        <div class="frame-content">
+                            <span class="frame-tag">Grandes projetos</span>
+                            <h1>Alta Tensão</h1>
+                            <p>Experiência técnica para grandes infraestruturas com total confiança.</p>
+                            <a class="frame-cta" asp-controller="Home" asp-action="Empresa">Saiba mais</a>
+                        </div>
+                    </article>
                 </div>
-            </section>
+            </div>
+            <button class="frames-nav frames-next" type="button" aria-label="Next">
+                <span aria-hidden="true">&gt;</span>
+            </button>
+            <div class="frames-dots" role="tablist" aria-label="Selecionar slide">
+                <button class="frames-dot" type="button" aria-label="Slide 1"></button>
+                <button class="frames-dot" type="button" aria-label="Slide 2"></button>
+                <button class="frames-dot" type="button" aria-label="Slide 3"></button>
+                <button class="frames-dot" type="button" aria-label="Slide 4"></button>
+            </div>
+        </div>
+    </section>
 
-    <section class="scroll-section bg-marcas">
+    <section class="scroll-section bg-marcas" id="marcas">
         <!-- <video autoplay muted loop class="video-background">
             <source src="/videos/backgroundIndex.mp4" type="video/mp4">
             Your browser does not support the video tag.
@@ -66,9 +101,8 @@
         <footer class="border-top footer text-muted">
             <div class="container">
                 &copy; 2026 - Mgert - <a asp-area="" asp-controller="Home" asp-action="Privacy">Privacy</a>
-        </div>
-    </footer>
+            </div>
+        </footer>
     </section>
-
 
 </main>
