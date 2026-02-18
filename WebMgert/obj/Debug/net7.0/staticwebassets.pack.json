@@ -29,8 +29,24 @@
       "PackagePath": "staticwebassets\\images\\Logo_MGERT_test.png"
     },
     {
+      "Id": "D:\\JetBrains\\RiderProjects\\WebMgert\\WebMgert\\wwwroot\\images\\acrylic.png",
+      "PackagePath": "staticwebassets\\images\\acrylic.png"
+    },
+    {
       "Id": "D:\\JetBrains\\RiderProjects\\WebMgert\\WebMgert\\wwwroot\\images\\banner.jpg",
       "PackagePath": "staticwebassets\\images\\banner.jpg"
+    },
+    {
+      "Id": "D:\\JetBrains\\RiderProjects\\WebMgert\\WebMgert\\wwwroot\\images\\bar_cutting.png",
+      "PackagePath": "staticwebassets\\images\\bar_cutting.png"
+    },
+    {
+      "Id": "D:\\JetBrains\\RiderProjects\\WebMgert\\WebMgert\\wwwroot\\images\\electrical painel_certification.png",
+      "PackagePath": "staticwebassets\\images\\electrical painel_certification.png"
+    },
+    {
+      "Id": "D:\\JetBrains\\RiderProjects\\WebMgert\\WebMgert\\wwwroot\\images\\gutter_din _cutting.png",
+      "PackagePath": "staticwebassets\\images\\gutter_din _cutting.png"
     },
     {
       "Id": "D:\\JetBrains\\RiderProjects\\WebMgert\\WebMgert\\wwwroot\\images\\image_background_2.jpg",
@@ -39,6 +55,70 @@
     {
       "Id": "D:\\JetBrains\\RiderProjects\\WebMgert\\WebMgert\\wwwroot\\images\\image_background_index.jpg",
       "PackagePath": "staticwebassets\\images\\image_background_index.jpg"
+    },
+    {
+      "Id": "D:\\JetBrains\\RiderProjects\\WebMgert\\WebMgert\\wwwroot\\images\\linergy.png",
+      "PackagePath": "staticwebassets\\images\\linergy.png"
+    },
+    {
+      "Id": "D:\\JetBrains\\RiderProjects\\WebMgert\\WebMgert\\wwwroot\\images\\logo\\Phoenix_Contact.png",
+      "PackagePath": "staticwebassets\\images\\logo\\Phoenix_Contact.png"
+    },
+    {
+      "Id": "D:\\JetBrains\\RiderProjects\\WebMgert\\WebMgert\\wwwroot\\images\\logo\\Siemens-logo.png",
+      "PackagePath": "staticwebassets\\images\\logo\\Siemens-logo.png"
+    },
+    {
+      "Id": "D:\\JetBrains\\RiderProjects\\WebMgert\\WebMgert\\wwwroot\\images\\logo\\abb.png",
+      "PackagePath": "staticwebassets\\images\\logo\\abb.png"
+    },
+    {
+      "Id": "D:\\JetBrains\\RiderProjects\\WebMgert\\WebMgert\\wwwroot\\images\\logo\\efacec.png",
+      "PackagePath": "staticwebassets\\images\\logo\\efacec.png"
+    },
+    {
+      "Id": "D:\\JetBrains\\RiderProjects\\WebMgert\\WebMgert\\wwwroot\\images\\logo\\hager.png",
+      "PackagePath": "staticwebassets\\images\\logo\\hager.png"
+    },
+    {
+      "Id": "D:\\JetBrains\\RiderProjects\\WebMgert\\WebMgert\\wwwroot\\images\\logo\\legrand.png",
+      "PackagePath": "staticwebassets\\images\\logo\\legrand.png"
+    },
+    {
+      "Id": "D:\\JetBrains\\RiderProjects\\WebMgert\\WebMgert\\wwwroot\\images\\logo\\logo-weidmueller.png",
+      "PackagePath": "staticwebassets\\images\\logo\\logo-weidmueller.png"
+    },
+    {
+      "Id": "D:\\JetBrains\\RiderProjects\\WebMgert\\WebMgert\\wwwroot\\images\\logo\\schneider.png",
+      "PackagePath": "staticwebassets\\images\\logo\\schneider.png"
+    },
+    {
+      "Id": "D:\\JetBrains\\RiderProjects\\WebMgert\\WebMgert\\wwwroot\\images\\logo\\schneider_1.png",
+      "PackagePath": "staticwebassets\\images\\logo\\schneider_1.png"
+    },
+    {
+      "Id": "D:\\JetBrains\\RiderProjects\\WebMgert\\WebMgert\\wwwroot\\images\\logo\\socomec.png",
+      "PackagePath": "staticwebassets\\images\\logo\\socomec.png"
+    },
+    {
+      "Id": "D:\\JetBrains\\RiderProjects\\WebMgert\\WebMgert\\wwwroot\\images\\print_id_terminals.png",
+      "PackagePath": "staticwebassets\\images\\print_id_terminals.png"
+    },
+    {
+      "Id": "D:\\JetBrains\\RiderProjects\\WebMgert\\WebMgert\\wwwroot\\images\\print_weidmuller.png",
+      "PackagePath": "staticwebassets\\images\\print_weidmuller.png"
+    },
+    {
+      "Id": "D:\\JetBrains\\RiderProjects\\WebMgert\\WebMgert\\wwwroot\\images\\sinopticos_led.png",
+      "PackagePath": "staticwebassets\\images\\sinopticos_led.png"
+    },
+    {
+      "Id": "D:\\JetBrains\\RiderProjects\\WebMgert\\WebMgert\\wwwroot\\images\\tags.jpg",
+      "PackagePath": "staticwebassets\\images\\tags.jpg"
+    },
+    {
+      "Id": "D:\\JetBrains\\RiderProjects\\WebMgert\\WebMgert\\wwwroot\\images\\testing_machine.png",
+      "PackagePath": "staticwebassets\\images\\testing_machine.png"
     },
     {
       "Id": "D:\\JetBrains\\RiderProjects\\WebMgert\\WebMgert\\wwwroot\\js\\site.js",

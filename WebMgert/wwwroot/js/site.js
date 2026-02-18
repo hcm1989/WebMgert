@@ -102,6 +102,17 @@ document.addEventListener('DOMContentLoaded', function () {
             dot.addEventListener('click', () => goTo(index));
         });
 
+        // Make frame cards clickable - navigate to clicked card
+        items.forEach((item, index) => {
+            item.addEventListener('click', () => {
+                if (index !== activeIndex) {
+                    goTo(index);
+                }
+            });
+            // Add cursor pointer style for non-active cards
+            item.style.cursor = 'pointer';
+        });
+
         framesCarousel.addEventListener('keydown', (event) => {
             if (event.key === 'ArrowLeft') {
                 goTo(activeIndex - 1);
