@@ -130,4 +130,25 @@ document.addEventListener('DOMContentLoaded', function () {
 
         updateCarousel();
     }
+
+    // Background carousel for marcas section
+    const marcasSection = document.getElementById('marcas');
+    if (marcasSection) {
+        const images = [
+            '/images/background/office.jpg',
+            '/images/background/testing_zone_1.jpg',
+            '/images/background/testing_zone_2.jpg',
+            '/images/background/production_1.jpg',
+            '/images/background/production_2.jpg'
+        ];
+        let currentImageIndex = 0;
+
+        function changeBackground() {
+            currentImageIndex = (currentImageIndex + 1) % images.length;
+            marcasSection.style.backgroundImage = `url('${images[currentImageIndex]}')`;
+        }
+
+        // Change background every 5 seconds
+        setInterval(changeBackground, 5000);
+    }
 });

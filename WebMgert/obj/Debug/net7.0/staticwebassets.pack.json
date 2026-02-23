@@ -33,6 +33,26 @@
       "PackagePath": "staticwebassets\\images\\acrylic.png"
     },
     {
+      "Id": "D:\\JetBrains\\RiderProjects\\WebMgert\\WebMgert\\wwwroot\\images\\background\\office.jpg",
+      "PackagePath": "staticwebassets\\images\\background\\office.jpg"
+    },
+    {
+      "Id": "D:\\JetBrains\\RiderProjects\\WebMgert\\WebMgert\\wwwroot\\images\\background\\production_1.jpg",
+      "PackagePath": "staticwebassets\\images\\background\\production_1.jpg"
+    },
+    {
+      "Id": "D:\\JetBrains\\RiderProjects\\WebMgert\\WebMgert\\wwwroot\\images\\background\\production_2.jpg",
+      "PackagePath": "staticwebassets\\images\\background\\production_2.jpg"
+    },
+    {
+      "Id": "D:\\JetBrains\\RiderProjects\\WebMgert\\WebMgert\\wwwroot\\images\\background\\testing_zone_1.jpg",
+      "PackagePath": "staticwebassets\\images\\background\\testing_zone_1.jpg"
+    },
+    {
+      "Id": "D:\\JetBrains\\RiderProjects\\WebMgert\\WebMgert\\wwwroot\\images\\background\\testing_zone_2.jpg",
+      "PackagePath": "staticwebassets\\images\\background\\testing_zone_2.jpg"
+    },
+    {
       "Id": "D:\\JetBrains\\RiderProjects\\WebMgert\\WebMgert\\wwwroot\\images\\banner.jpg",
       "PackagePath": "staticwebassets\\images\\banner.jpg"
     },
@@ -355,6 +375,10 @@
     {
       "Id": "D:\\JetBrains\\RiderProjects\\WebMgert\\WebMgert\\wwwroot\\videos\\backgroundIndex.mp4",
       "PackagePath": "staticwebassets\\videos\\backgroundIndex.mp4"
+    },
+    {
+      "Id": "D:\\JetBrains\\RiderProjects\\WebMgert\\WebMgert\\wwwroot\\videos\\background\\VID20260210161917.mp4",
+      "PackagePath": "staticwebassets\\videos\\background\\VID20260210161917.mp4"
     },
     {
       "Id": "D:\\JetBrains\\RiderProjects\\WebMgert\\WebMgert\\wwwroot\\videos\\grok-video.mp4",
