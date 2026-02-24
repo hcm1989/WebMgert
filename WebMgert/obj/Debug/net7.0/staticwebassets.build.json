@@ -1,6 +1,6 @@
 {
   "Version": 1,
-  "Hash": "etdgxlo9M9h8ZFo7Fi55NYsOU9zLotyowWNH2UOHcRQ=",
+  "Hash": "bHuuvLP9kgftX7H4mSxRXs6pkSdU7GijVmAxsHwP25Y=",
   "Source": "WebMgert",
   "BasePath": "_content/WebMgert",
   "Mode": "Default",
@@ -576,6 +576,40 @@
       "CopyToOutputDirectory": "Never",
       "CopyToPublishDirectory": "PreserveNewest",
       "OriginalItemSpec": "wwwroot\\images\\print_weidmuller.png"
+    },
+    {
+      "Identity": "D:\\JetBrains\\RiderProjects\\WebMgert\\WebMgert\\wwwroot\\images\\service\\tension_low_1.jpg",
+      "SourceId": "WebMgert",
+      "SourceType": "Discovered",
+      "ContentRoot": "D:\\JetBrains\\RiderProjects\\WebMgert\\WebMgert\\wwwroot\\",
+      "BasePath": "_content/WebMgert",
+      "RelativePath": "images/service/tension_low_1.jpg",
+      "AssetKind": "All",
+      "AssetMode": "All",
+      "AssetRole": "Primary",
+      "RelatedAsset": "",
+      "AssetTraitName": "",
+      "AssetTraitValue": "",
+      "CopyToOutputDirectory": "Never",
+      "CopyToPublishDirectory": "PreserveNewest",
+      "OriginalItemSpec": "wwwroot\\images\\service\\tension_low_1.jpg"
+    },
+    {
+      "Identity": "D:\\JetBrains\\RiderProjects\\WebMgert\\WebMgert\\wwwroot\\images\\service\\tension_low.jpg",
+      "SourceId": "WebMgert",
+      "SourceType": "Discovered",
+      "ContentRoot": "D:\\JetBrains\\RiderProjects\\WebMgert\\WebMgert\\wwwroot\\",
+      "BasePath": "_content/WebMgert",
+      "RelativePath": "images/service/tension_low.jpg",
+      "AssetKind": "All",
+      "AssetMode": "All",
+      "AssetRole": "Primary",
+      "RelatedAsset": "",
+      "AssetTraitName": "",
+      "AssetTraitValue": "",
+      "CopyToOutputDirectory": "Never",
+      "CopyToPublishDirectory": "PreserveNewest",
+      "OriginalItemSpec": "wwwroot\\images\\service\\tension_low.jpg"
     },
     {
       "Identity": "D:\\JetBrains\\RiderProjects\\WebMgert\\WebMgert\\wwwroot\\images\\sinopticos_led.png",

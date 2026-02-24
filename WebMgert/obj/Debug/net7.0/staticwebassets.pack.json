@@ -129,6 +129,14 @@
       "PackagePath": "staticwebassets\\images\\print_weidmuller.png"
     },
     {
+      "Id": "D:\\JetBrains\\RiderProjects\\WebMgert\\WebMgert\\wwwroot\\images\\service\\tension_low.jpg",
+      "PackagePath": "staticwebassets\\images\\service\\tension_low.jpg"
+    },
+    {
+      "Id": "D:\\JetBrains\\RiderProjects\\WebMgert\\WebMgert\\wwwroot\\images\\service\\tension_low_1.jpg",
+      "PackagePath": "staticwebassets\\images\\service\\tension_low_1.jpg"
+    },
+    {
       "Id": "D:\\JetBrains\\RiderProjects\\WebMgert\\WebMgert\\wwwroot\\images\\sinopticos_led.png",
       "PackagePath": "staticwebassets\\images\\sinopticos_led.png"
     },
