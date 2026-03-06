@@ -5,8 +5,16 @@
       "PackagePath": "staticwebassets\\WebMgert.bundle.scp.css"
     },
     {
-      "Id": "D:\\JetBrains\\RiderProjects\\WebMgert\\WebMgert\\wwwroot\\css\\Empresa.css",
-      "PackagePath": "staticwebassets\\css\\Empresa.css"
+      "Id": "D:\\JetBrains\\RiderProjects\\WebMgert\\WebMgert\\wwwroot\\css\\Descripition.css",
+      "PackagePath": "staticwebassets\\css\\Descripition.css"
+    },
+    {
+      "Id": "D:\\JetBrains\\RiderProjects\\WebMgert\\WebMgert\\wwwroot\\css\\description-mv-improved.css",
+      "PackagePath": "staticwebassets\\css\\description-mv-improved.css"
+    },
+    {
+      "Id": "D:\\JetBrains\\RiderProjects\\WebMgert\\WebMgert\\wwwroot\\css\\mt.css",
+      "PackagePath": "staticwebassets\\css\\mt.css"
     },
     {
       "Id": "D:\\JetBrains\\RiderProjects\\WebMgert\\WebMgert\\wwwroot\\css\\site.css",
@@ -127,6 +135,26 @@
     {
       "Id": "D:\\JetBrains\\RiderProjects\\WebMgert\\WebMgert\\wwwroot\\images\\print_weidmuller.png",
       "PackagePath": "staticwebassets\\images\\print_weidmuller.png"
+    },
+    {
+      "Id": "D:\\JetBrains\\RiderProjects\\WebMgert\\WebMgert\\wwwroot\\images\\service\\PT.jpg",
+      "PackagePath": "staticwebassets\\images\\service\\PT.jpg"
+    },
+    {
+      "Id": "D:\\JetBrains\\RiderProjects\\WebMgert\\WebMgert\\wwwroot\\images\\service\\autimation.jpg",
+      "PackagePath": "staticwebassets\\images\\service\\autimation.jpg"
+    },
+    {
+      "Id": "D:\\JetBrains\\RiderProjects\\WebMgert\\WebMgert\\wwwroot\\images\\service\\avac.jpg",
+      "PackagePath": "staticwebassets\\images\\service\\avac.jpg"
+    },
+    {
+      "Id": "D:\\JetBrains\\RiderProjects\\WebMgert\\WebMgert\\wwwroot\\images\\service\\pimenteiro.jpg",
+      "PackagePath": "staticwebassets\\images\\service\\pimenteiro.jpg"
+    },
+    {
+      "Id": "D:\\JetBrains\\RiderProjects\\WebMgert\\WebMgert\\wwwroot\\images\\service\\qgbt.jpg",
+      "PackagePath": "staticwebassets\\images\\service\\qgbt.jpg"
     },
     {
       "Id": "D:\\JetBrains\\RiderProjects\\WebMgert\\WebMgert\\wwwroot\\images\\service\\tension_low.jpg",

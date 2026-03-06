@@ -23,6 +23,11 @@ public class HomeController : Controller
         return View();
     }
     
+    public IActionResult Mt()
+    {
+        return View();
+    }
+    
     public IActionResult Marca()
     {
         return View();

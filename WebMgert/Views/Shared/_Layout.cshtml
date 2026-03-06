@@ -8,6 +8,7 @@
     <link rel="stylesheet" href="~/lib/bootstrap/dist/css/bootstrap.min.css"/>
     <link rel="stylesheet" href="~/css/site.css" asp-append-version="true"/>
     <link rel="stylesheet" href="~/WebMgert.styles.css" asp-append-version="true"/>
+    @await RenderSectionAsync("Styles", required: false)
 
     <!-- ... existing head content ... -->
     <style>
@@ -53,7 +54,7 @@
     </nav>
 </header>
 
-<main role="main" class="pb-3">
+<main role="main">
     @RenderBody()
 </main>
 
