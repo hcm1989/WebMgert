@@ -1,6 +1,6 @@
 {
   "Version": 1,
-  "Hash": "3O9Gr3ZQikWUbnAz0gwRAng86WjQWmfPCmwNaMUL2eM=",
+  "Hash": "ltlPsw0zMvMxWCZ//jej45aN3foQ5ipsPmx4n30FKu0=",
   "Source": "WebMgert",
   "BasePath": "_content/WebMgert",
   "Mode": "Default",
@@ -49,40 +49,6 @@
       "CopyToOutputDirectory": "Never",
       "CopyToPublishDirectory": "PreserveNewest",
       "OriginalItemSpec": "D:\\JetBrains\\RiderProjects\\WebMgert\\WebMgert\\obj\\Debug\\net7.0\\scopedcss\\projectbundle\\WebMgert.bundle.scp.css"
-    },
-    {
-      "Identity": "D:\\JetBrains\\RiderProjects\\WebMgert\\WebMgert\\wwwroot\\css\\Descripition.css",
-      "SourceId": "WebMgert",
-      "SourceType": "Discovered",
-      "ContentRoot": "D:\\JetBrains\\RiderProjects\\WebMgert\\WebMgert\\wwwroot\\",
-      "BasePath": "_content/WebMgert",
-      "RelativePath": "css/Descripition.css",
-      "AssetKind": "All",
-      "AssetMode": "All",
-      "AssetRole": "Primary",
-      "RelatedAsset": "",
-      "AssetTraitName": "",
-      "AssetTraitValue": "",
-      "CopyToOutputDirectory": "Never",
-      "CopyToPublishDirectory": "PreserveNewest",
-      "OriginalItemSpec": "wwwroot\\css\\Descripition.css"
-    },
-    {
-      "Identity": "D:\\JetBrains\\RiderProjects\\WebMgert\\WebMgert\\wwwroot\\css\\description-mv-improved.css",
-      "SourceId": "WebMgert",
-      "SourceType": "Discovered",
-      "ContentRoot": "D:\\JetBrains\\RiderProjects\\WebMgert\\WebMgert\\wwwroot\\",
-      "BasePath": "_content/WebMgert",
-      "RelativePath": "css/description-mv-improved.css",
-      "AssetKind": "All",
-      "AssetMode": "All",
-      "AssetRole": "Primary",
-      "RelatedAsset": "",
-      "AssetTraitName": "",
-      "AssetTraitValue": "",
-      "CopyToOutputDirectory": "Never",
-      "CopyToPublishDirectory": "PreserveNewest",
-      "OriginalItemSpec": "wwwroot\\css\\description-mv-improved.css"
     },
     {
       "Identity": "D:\\JetBrains\\RiderProjects\\WebMgert\\WebMgert\\wwwroot\\css\\mt.css",
