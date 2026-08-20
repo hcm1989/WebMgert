@@ -1,37 +1,38 @@
 ﻿<!DOCTYPE html>
-<html lang="en">
+<html lang="pt">
 <head>
     <meta charset="utf-8"/>
     <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
-    <title>@ViewData["Title"] - Quadros Eléctricos </title>
-    <link rel="stylesheet"href="https://fonts.googleapis.com/icon?family=Material+Icons"/>
+    <meta name="description" content="MGERT — Especialistas em quadros elétricos, automação e energia segura. Soluções técnicas com proximidade e confiança."/>
+    <title>@ViewData["Title"] - Quadros Eléctricos</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com"/>
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin/>
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:ital,wght@0,400;0,500;0,600;0,700;0,800;1,400&display=swap" rel="stylesheet"/>
+    <link rel="stylesheet" href="https://fonts.googleapis.com/icon?family=Material+Icons"/>
     <link rel="stylesheet" href="~/lib/bootstrap/dist/css/bootstrap.min.css"/>
     <link rel="stylesheet" href="~/css/site.css" asp-append-version="true"/>
     <link rel="stylesheet" href="~/WebMgert.styles.css" asp-append-version="true"/>
     @await RenderSectionAsync("Styles", required: false)
-
-    <!-- ... existing head content ... -->
-    <style>
-        body {
-            overflow-x: hidden; /* Prevents horizontal scrolling */
-        }
-    </style>
 </head>
 <body>
+<div class="scroll-progress" aria-hidden="true">
+    <div class="scroll-progress-bar"></div>
+</div>
+
 <header>
-    <nav class="navbar navbar-expand-sm navbar-toggleable-sm navbar-light bg-white  box-shadow fixed-top">
-        <div class="container-fluid">
+    <nav class="navbar navbar-expand-lg navbar-dark fixed-top">
+        <div class="container-fluid nav-container">
             <a class="navbar-brand" asp-area="" asp-controller="Home" asp-action="Index">
-                <img src="/images/Logo_MGERT512x512_1.png" alt="Mgert Logo" class="navbar-logo" />
+                <img src="/images/Logo_MGERT512x512_1.png" alt="MGERT Logo" class="navbar-logo"/>
             </a>
-            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target=".navbar-collapse" aria-controls="navbarSupportedContent"
-                    aria-expanded="false" aria-label="Toggle navigation">
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#mainNavbar"
+                    aria-controls="mainNavbar" aria-expanded="false" aria-label="Abrir menu">
                 <span class="navbar-toggler-icon"></span>
             </button>
-            <div class="navbar-collapse collapse d-sm-inline-flex justify-content-between">
-                <ul class="navbar-nav flex-grow-1 justify-content-end">
+            <div class="navbar-collapse collapse" id="mainNavbar">
+                <ul class="navbar-nav ms-auto">
                     <li class="nav-item">
-                        <a class="nav-link " asp-area="" asp-controller="Home" asp-action="Empresa">Empresa</a>
+                        <a class="nav-link" asp-area="" asp-controller="Home" asp-action="Empresa">Empresa</a>
                     </li>
                     <li class="nav-item">
                         <a class="nav-link" asp-area="" asp-controller="Home" asp-action="Marca">Marcas</a>
@@ -46,7 +47,7 @@
                         <a class="nav-link" asp-area="" asp-controller="Home" asp-action="Privacy">Contactos</a>
                     </li>
                     <li class="nav-item">
-                        <a class="nav-link" asp-area="" asp-controller="Home" asp-action="Privacy">English</a>
+                        <a class="nav-link nav-link-accent" asp-area="" asp-controller="Home" asp-action="Privacy">English</a>
                     </li>
                 </ul>
             </div>
@@ -57,7 +58,6 @@
 <main role="main">
     @RenderBody()
 </main>
-
 
 <script src="~/lib/jquery/dist/jquery.min.js"></script>
 <script src="~/lib/bootstrap/dist/js/bootstrap.bundle.min.js"></script>

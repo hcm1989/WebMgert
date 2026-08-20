@@ -1,6 +1,6 @@
 {
   "Version": 1,
-  "Hash": "ltlPsw0zMvMxWCZ//jej45aN3foQ5ipsPmx4n30FKu0=",
+  "Hash": "8iFml/xs9/tzO2KobO554EoqutXf6z+hbvyEYAOmIlc=",
   "Source": "WebMgert",
   "BasePath": "_content/WebMgert",
   "Mode": "Default",
@@ -746,6 +746,23 @@
       "CopyToOutputDirectory": "Never",
       "CopyToPublishDirectory": "PreserveNewest",
       "OriginalItemSpec": "wwwroot\\images\\testing_machine.png"
+    },
+    {
+      "Identity": "D:\\JetBrains\\RiderProjects\\WebMgert\\WebMgert\\wwwroot\\js\\site_1.js",
+      "SourceId": "WebMgert",
+      "SourceType": "Discovered",
+      "ContentRoot": "D:\\JetBrains\\RiderProjects\\WebMgert\\WebMgert\\wwwroot\\",
+      "BasePath": "_content/WebMgert",
+      "RelativePath": "js/site_1.js",
+      "AssetKind": "All",
+      "AssetMode": "All",
+      "AssetRole": "Primary",
+      "RelatedAsset": "",
+      "AssetTraitName": "",
+      "AssetTraitValue": "",
+      "CopyToOutputDirectory": "Never",
+      "CopyToPublishDirectory": "PreserveNewest",
+      "OriginalItemSpec": "wwwroot\\js\\site_1.js"
     },
     {
       "Identity": "D:\\JetBrains\\RiderProjects\\WebMgert\\WebMgert\\wwwroot\\js\\site.js",

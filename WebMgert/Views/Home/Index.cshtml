@@ -1,98 +1,171 @@
-﻿﻿﻿﻿﻿﻿﻿@{
+﻿﻿﻿﻿﻿﻿﻿﻿﻿@{
     ViewData["Title"] = "MGERT";
 }
 
 <main>
     <!-- Hero Section -->
     <section class="scroll-section bg-home" id="home">
-        <div class="hero-content text-center">
-            <p class="hero-eyebrow">Energia segura, pessoas próximas!</p>
-            <h1 class="display-4">Juntos <span>Inovamos<span class="material-icons">bolt</span></span></h1>
+        <div class="hero-orbs" aria-hidden="true">
+            <span class="hero-orb hero-orb-1"></span>
+            <span class="hero-orb hero-orb-2"></span>
+            <span class="hero-orb hero-orb-3"></span>
+        </div>
+        <div class="hero-content text-center hero-panel">
+            <p class="hero-eyebrow">Energia segura, pessoas próximas</p>
+            <h1 class="display-4 hero-title">
+                Juntos <span>Inovamos<span class="material-icons hero-bolt">bolt</span></span>
+            </h1>
             <p class="mission-text">
-                A missão da MGERT é garantir a confiança dos clientes, colmatando as suas necessidades e
-                prestando um serviço rápido e eficaz.
+                Somos a sua equipa de confiança em quadros elétricos e energia —
+                combinamos experiência técnica com um atendimento próximo, rápido e transparente.
             </p>
             <div class="hero-actions">
-                <a class="hero-button primary" asp-controller="Home" asp-action="Empresa">Conhecer a MGERT</a>
-                <a class="hero-button ghost" asp-controller="Home" asp-action="Marca">Ver marcas</a>
+                <a class="hero-button primary" href="#servicos">
+                    <span class="material-icons">explore</span>
+                    Explorar serviços
+                </a>
+                <a class="hero-button ghost" asp-controller="Home" asp-action="Privacy">
+                    <span class="material-icons">mail</span>
+                    Fale connosco
+                </a>
             </div>
             <div class="hero-badges">
-                <span>Resposta rápida</span>
-                <span>Equipa especializada</span>
-                <span>Confiança comprovada</span>
+                <span><span class="material-icons">verified</span> Certificação técnica</span>
+                <span><span class="material-icons">groups</span> Equipa dedicada</span>
+                <span><span class="material-icons">speed</span> Resposta rápida</span>
+            </div>
+        </div>
+        <a class="hero-scroll-hint" href="#servicos" aria-label="Descer para serviços">
+            <span class="material-icons">keyboard_arrow_down</span>
+        </a>
+    </section>
+    
+<!--
+    <section class="scroll-section" id="servicos">
+        <div class="section-header1" >
+            <div class="section-header text-center">
+                <p class="section-eyebrow">Serviços</p>
+                <h2 class="section-title">Soluções desenhadas para cada projeto</h2>
+                <p class="section-subtitle">
+                    Explore as áreas em que atuamos e descubra a solução ideal para o seu desafio.
+                </p>
             </div>
         </div>
     </section>
+    
+-->
 
+    
+       
     <section class="scroll-section" id="servicos">
         <div class="section-header1" >
-        <div class="section-header text-center">
-            <p class="section-eyebrow">Serviços</p>
-            <h2 class="section-title">Soluções desenhadas para cada projeto</h2>
-            <p class="section-subtitle">
-                Explore as áreas em que atuamos e descubra a solução ideal para o seu desafio.
-            </p>
+            <div class="section-header text-center">
+                <p class="section-eyebrow">Serviços</p>
+                <h2 class="section-title">Soluções desenhadas para cada projeto</h2>
+                <p class="section-subtitle">
+                    Explore as áreas em que atuamos e descubra a solução ideal para o seu desafio.
+                </p>
+            </div>
         </div>
-        </div>
-        <div id="framesCarousel" class="frames-carousel" aria-live="polite" tabindex="0">
+<div id="framesCarousel" class="frames-carousel" aria-live="polite" tabindex="0">
             <button class="frames-nav frames-prev" type="button" aria-label="Previous">
                 <span aria-hidden="true">&lt;</span>
             </button>
             <div class="frames-viewport">
                 <div class="frames-track">
                     <article class="frame-card section-header" id="frame4">
-                        <img class="frame-image" src="/images/service/PT.jpg" alt="Alta Tensão">
+                        <button type="button" class="frame-image-trigger" aria-haspopup="dialog" aria-label="Ver galeria de Média Tensão">
+                            <img class="frame-image" src="/images/service/PT.jpg" alt="Alta Tensão">
+                        </button>
                         <div class="frame-content">
                             <span class="frame-tag">Grandes projetos</span>
                             <h1>Média Tensão</h1>
                             <p>Experiência técnica para grandes infraestruturas com total confiança.</p>
-                            <a class="frame-cta" asp-controller="Home" asp-action="Mt">Saiba mais</a>
                         </div>
+                        <template class="service-gallery">
+                            <img src="https://img.interempresas.net/fotos/2595438.jpeg" alt="Poste de transformação MT/BT em instalação real">
+                            <img src="https://equipafro.com/images/Produtos/mt/transformadores-oleo-24kv-36kv.jpg" alt="Transformador de distribuição a óleo">
+                            <img src="https://www.ormazabal.com/wp-content/uploads/2024/04/celdas-de-distribucion-primaria-scaled.jpg" alt="Celas de média tensão instaladas">
+                            <img src="https://equipafro.com/images/Produtos/mt/Quadros-MT-24KV-e-36KV.jpg" alt="Conjunto de celas MT integradas">
+                        </template>
                     </article>
                     <article class="frame-card section-header" id="frame5">
-                        <img class="frame-image" src="/images/service/qgbt.jpg" alt="Projectos QGBT's">
+                        <button type="button" class="frame-image-trigger" aria-haspopup="dialog" aria-label="Ver galeria de Projectos QGBT's">
+                            <img class="frame-image" src="/images/service/qgbt.jpg" alt="Projectos QGBT's">
+                        </button>
                         <div class="frame-content">
                             <span class="frame-tag">Qualificação técnica</span>
                             <h1>Projectos QGBT's</h1>
                             <p>Projectos qualificados com certificação e conformidade técnica garantida.</p>
-                            <a class="frame-cta" asp-controller="Home" asp-action="Qgbt">Saiba mais</a>
                         </div>
+                        <template class="service-gallery">
+                            <img src="https://grams.ind.br/wp-content/uploads/2025/12/Painel-Eletrico-de-Distribuicao-QGBT-1024x683.jpg" alt="QGBT industrial montado com barras e componentes organizados">
+                            <img src="https://www.vedacaosolida.com.br/media/sig_hcn1KNjECV/produtos/qgbt-quadro/qgbt-quadro-09.jpeg" alt="Detalhe de disjuntor principal e barras de cobre em QGBT">
+                            <img src="https://grams.ind.br/wp-content/uploads/2025/12/Painel-Eletrico-de-Distribuicao-QGBT-em-Curitiba.jpg" alt="Quadro geral de baixa tensão completo em armário metálico">
+                            <img src="https://www.vedacaosolida.com.br/media/sig_hcn1KNjECV/produtos/qgbt-eletrica/qgbt-eletrica-02.jpeg" alt="Vista interna com barras expostas e cabos bem encaminhados">
+                            <img src="https://cabinesprimaria.com.br/wp-content/uploads/2023/10/ttw-1.jpg" alt="QGBT modular com múltiplos compartimentos e organização profissional">
+                        </template>
                     </article>
                     <article class="frame-card section-header" id="frame3">
-                        <img class="frame-image" src="/images/service/avac.jpg" alt="Manutenção em Média Tensão">
+                        <button type="button" class="frame-image-trigger" aria-haspopup="dialog" aria-label="Ver galeria de AVAC's">
+                            <img class="frame-image" src="/images/service/avac.jpg" alt="Manutenção em Média Tensão">
+                        </button>
                         <div class="frame-content">
                             <span class="frame-tag">Manutenção dedicada</span>
                             <h1>AVAC's</h1>
                             <p>Manutenção e suporte para operações estáveis e duradouras.</p>
-                            <a class="frame-cta" asp-controller="Home" asp-action="Empresa">Saiba mais</a>
                         </div>
+                        <template class="service-gallery">
+                            <img src="https://www.citisystems.com.br/wp-content/uploads/2014/02/painel-eletrico-comando-montagem-soleira.jpg" alt="Quadro AVAC com separação potência e comando visível">
+                            <img src="https://neutropolus.com/wp-content/uploads/2022/03/11-Quadro-Potencia-1024x683.jpg" alt="Detalhe de potência em quadro AVAC com contactores e disjuntores">
+                            <img src="https://adequada.eng.br/wp-content/uploads/2025/07/circuitos-de-comando.jpeg" alt="Separação física entre circuitos de potência e comando em painel elétrico">
+                            <img src="https://neutropolus.com/wp-content/uploads/2022/03/13-Quadro-Potencia-1024x683.jpg" alt="Quadro de comando AVAC com componentes organizados e ventilação">
+                        </template>
                     </article>
                     <article class="frame-card section-header" id="frame2">
-                        <img class="frame-image" src="/images/service/autimation.jpg" alt="Média Tensão">
+                        <button type="button" class="frame-image-trigger" aria-haspopup="dialog" aria-label="Ver galeria de Automação">
+                            <img class="frame-image" src="/images/service/autimation.jpg" alt="Média Tensão">
+                        </button>
                         <div class="frame-content">
                             <span class="frame-tag">Infraestruturas críticas</span>
                             <h1>Automação</h1>
                             <p>Planeamento e execução com foco em continuidade e qualidade.</p>
-                            <a class="frame-cta" asp-controller="Home" asp-action="Empresa">Saiba mais</a>
                         </div>
+                        <template class="service-gallery">
+                            <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/f/f0/PLC_Cabinet_for_centrifugal_compressor.JPG/1280px-PLC_Cabinet_for_centrifugal_compressor.JPG" alt="Quadro de automação com PLC e cablagem organizada">
+                            <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/c3/00-bma-automation-operator-panel-with-pushbuttons.JPG/1280px-00-bma-automation-operator-panel-with-pushbuttons.JPG" alt="Painel de comando de automação com botoneira">
+                            <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/2/25/BMA_Automation_Allen_Bradley_PLC_3.JPG/1280px-BMA_Automation_Allen_Bradley_PLC_3.JPG" alt="Controlador PLC montado em quadro de automação">
+                            <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/4/41/Vortex_Schakelkast_Koeling_Wirbelrohr_Schaltschrank_Kuehler.jpg/1280px-Vortex_Schakelkast_Koeling_Wirbelrohr_Schaltschrank_Kuehler.jpg" alt="Quadro de automação com refrigeração integrada">
+                        </template>
                     </article>
                     <article class="frame-card section-header" id="frame1">
-                        <img class="frame-image" src="/images/service/tension_low_1.jpg" alt="Baixa Tensão">
+                        <button type="button" class="frame-image-trigger" aria-haspopup="dialog" aria-label="Ver galeria de Baixa Tensão">
+                            <img class="frame-image" src="/images/service/tension_low_1.jpg" alt="Baixa Tensão">
+                        </button>
                         <div class="frame-content">
                             <span class="frame-tag">Projetos residenciais</span>
                             <h1>Baixa Tensão</h1>
                             <p>Projetos eficientes e seguros para instalações do dia a dia.</p>
-                            <a class="frame-cta" asp-controller="Home" asp-action="Empresa">Saiba mais</a>
                         </div>
+                        <template class="service-gallery">
+                            <img src="/images/service/tension_low.jpg" alt="Instalação de baixa tensão">
+                        </template>
                     </article>
                     <article class="frame-card section-header" id="frame6">
-                        <img class="frame-image" src="/images/service/pimenteiro.jpg" alt="Pimenteiros Baixa Tensão">
+                        <button type="button" class="frame-image-trigger" aria-haspopup="dialog" aria-label="Ver galeria de Pimenteiros">
+                            <img class="frame-image" src="/images/service/pimenteiro.jpg" alt="Pimenteiros Baixa Tensão">
+                        </button>
                         <div class="frame-content">
                             <span class="frame-tag">Tomadas</span>
                             <h1>Pimenteiros</h1>
                             <p>Solução temporias para eventos, obras...</p>
-                            <a class="frame-cta" asp-controller="Home" asp-action="Empresa">Saiba mais</a>
                         </div>
+                        <template class="service-gallery">
+                            <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/2/2e/Baustromverteiler_Schwammerl_Three-phase_connectors_IEC_60309.jpg/1280px-Baustromverteiler_Schwammerl_Three-phase_connectors_IEC_60309.jpg" alt="Pimenteiro de obra com tomadas industriais trifásicas">
+                            <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/6/6f/CEE_u._Schuko_Verteilerkasten_mit_IP67_Steckvorrichtungen_2012_01_27.jpg/1280px-CEE_u._Schuko_Verteilerkasten_mit_IP67_Steckvorrichtungen_2012_01_27.jpg" alt="Pimenteiro com tomadas CEE e Schuko">
+                            <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/8/8d/CEE_400-230V_16A_Verteilerkasten_ge%C3%B6ffneter_Deckel_2012_01_27.jpg/1280px-CEE_400-230V_16A_Verteilerkasten_ge%C3%B6ffneter_Deckel_2012_01_27.jpg" alt="Interior de pimenteiro com proteções e ligações">
+                            <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/e/e4/Baustromverteiler%2C_Dreifachwandabdichtung.jpg/1280px-Baustromverteiler%2C_Dreifachwandabdichtung.jpg" alt="Quadro portátil de distribuição para estaleiro">
+                        </template>
                     </article>
                     
                 </div>
@@ -139,6 +212,8 @@
             </div>
         </div>
     </section>
+    
+
 
     <section class="scroll-section bg-marcas" id="marcas">
         <div class="marcas-grid-wrapper">
@@ -219,5 +294,29 @@
                 <p>&copy; 2026 MGERT – Especialistas em Quadros Elétricos e Postes de Transformação MT</p>
         </footer>
     </section>
+
+    <div id="serviceLightbox" class="service-lightbox" hidden aria-hidden="true">
+        <div class="service-lightbox-backdrop" data-lightbox-close></div>
+        <div class="service-lightbox-dialog" role="dialog" aria-modal="true" aria-labelledby="serviceLightboxTitle">
+            <button type="button" class="service-lightbox-close" aria-label="Fechar galeria">
+                <span class="material-icons" aria-hidden="true">close</span>
+            </button>
+            <figure class="service-lightbox-figure">
+                <div class="service-lightbox-stage">
+                    <button type="button" class="service-lightbox-nav service-lightbox-prev" aria-label="Imagem anterior">
+                        <span class="material-icons" aria-hidden="true">chevron_left</span>
+                    </button>
+                    <img id="serviceLightboxImage" class="service-lightbox-image" alt="">
+                    <button type="button" class="service-lightbox-nav service-lightbox-next" aria-label="Imagem seguinte">
+                        <span class="material-icons" aria-hidden="true">chevron_right</span>
+                    </button>
+                </div>
+                <figcaption class="service-lightbox-caption">
+                    <span id="serviceLightboxTitle" class="service-lightbox-title"></span>
+                    <span id="serviceLightboxCounter" class="service-lightbox-counter"></span>
+                </figcaption>
+            </figure>
+        </div>
+    </div>
 
 </main>
