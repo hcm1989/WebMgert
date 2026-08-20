@@ -17,31 +17,7 @@ public class HomeController : Controller
     {
         return View();
     }
-    
-    public IActionResult Mt()
-    {
-        return View();
-    }
-    
-    public IActionResult Qgbt()
-    {
-        return View();
-    }
-    
-    public IActionResult Avac()
-    {
-        return View();
-    }
-    
-    public IActionResult Automacao()
-    {
-        return View();
-    }
-    
-    public IActionResult Residenciais()
-    {
-        return View();
-    }
+ 
     
     public IActionResult Pimenteiro()
     {
