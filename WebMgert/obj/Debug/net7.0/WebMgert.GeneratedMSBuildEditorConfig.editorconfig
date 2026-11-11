@@ -16,14 +16,6 @@ build_property.GenerateRazorMetadataSourceChecksumAttributes =
 build_property.MSBuildProjectDirectory = D:\JetBrains\RiderProjects\WebMgert\WebMgert
 build_property._RazorSourceGeneratorDebug = 
 
-[D:/JetBrains/RiderProjects/WebMgert/WebMgert/Views/Home/Automacao.cshtml]
-build_metadata.AdditionalFiles.TargetPath = Vmlld3NcSG9tZVxBdXRvbWFjYW8uY3NodG1s
-build_metadata.AdditionalFiles.CssScope = 
-
-[D:/JetBrains/RiderProjects/WebMgert/WebMgert/Views/Home/Avac.cshtml]
-build_metadata.AdditionalFiles.TargetPath = Vmlld3NcSG9tZVxBdmFjLmNzaHRtbA==
-build_metadata.AdditionalFiles.CssScope = 
-
 [D:/JetBrains/RiderProjects/WebMgert/WebMgert/Views/Home/Empresa.cshtml]
 build_metadata.AdditionalFiles.TargetPath = Vmlld3NcSG9tZVxFbXByZXNhLmNzaHRtbA==
 build_metadata.AdditionalFiles.CssScope = 
@@ -36,24 +28,12 @@ build_metadata.AdditionalFiles.CssScope =
 build_metadata.AdditionalFiles.TargetPath = Vmlld3NcSG9tZVxNYXJjYS5jc2h0bWw=
 build_metadata.AdditionalFiles.CssScope = 
 
-[D:/JetBrains/RiderProjects/WebMgert/WebMgert/Views/Home/Mt.cshtml]
-build_metadata.AdditionalFiles.TargetPath = Vmlld3NcSG9tZVxNdC5jc2h0bWw=
-build_metadata.AdditionalFiles.CssScope = 
-
 [D:/JetBrains/RiderProjects/WebMgert/WebMgert/Views/Home/Pimenteiro.cshtml]
 build_metadata.AdditionalFiles.TargetPath = Vmlld3NcSG9tZVxQaW1lbnRlaXJvLmNzaHRtbA==
 build_metadata.AdditionalFiles.CssScope = 
 
 [D:/JetBrains/RiderProjects/WebMgert/WebMgert/Views/Home/Privacy.cshtml]
 build_metadata.AdditionalFiles.TargetPath = Vmlld3NcSG9tZVxQcml2YWN5LmNzaHRtbA==
-build_metadata.AdditionalFiles.CssScope = 
-
-[D:/JetBrains/RiderProjects/WebMgert/WebMgert/Views/Home/Qgbt.cshtml]
-build_metadata.AdditionalFiles.TargetPath = Vmlld3NcSG9tZVxRZ2J0LmNzaHRtbA==
-build_metadata.AdditionalFiles.CssScope = 
-
-[D:/JetBrains/RiderProjects/WebMgert/WebMgert/Views/Home/Residenciais.cshtml]
-build_metadata.AdditionalFiles.TargetPath = Vmlld3NcSG9tZVxSZXNpZGVuY2lhaXMuY3NodG1s
 build_metadata.AdditionalFiles.CssScope = 
 
 [D:/JetBrains/RiderProjects/WebMgert/WebMgert/Views/Shared/Error.cshtml]

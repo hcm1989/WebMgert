@@ -1,10 +1,12 @@
-﻿﻿﻿﻿﻿﻿﻿﻿﻿@{
+@{
     ViewData["Title"] = "MGERT";
 }
 
-<main>
     <!-- Hero Section -->
     <section class="scroll-section bg-home" id="home">
+        <video class="home-video" autoplay muted loop playsinline preload="metadata" aria-hidden="true">
+            <source src="/videos/background/main-video.mp4" type="video/mp4">
+        </video>
         <div class="hero-orbs" aria-hidden="true">
             <span class="hero-orb hero-orb-1"></span>
             <span class="hero-orb hero-orb-2"></span>
@@ -16,7 +18,7 @@
                 Juntos <span>Inovamos<span class="material-icons hero-bolt">bolt</span></span>
             </h1>
             <p class="mission-text">
-                Somos a sua equipa de confiança em quadros elétricos e energia —
+                Somos a sua equipa de confiança em quadros elétricos e Postos de Transformação MT —
                 combinamos experiência técnica com um atendimento próximo, rápido e transparente.
             </p>
             <div class="hero-actions">
@@ -24,7 +26,7 @@
                     <span class="material-icons">explore</span>
                     Explorar serviços
                 </a>
-                <a class="hero-button ghost" asp-controller="Home" asp-action="Privacy">
+                <a class="hero-button ghost" href="#contacts">
                     <span class="material-icons">mail</span>
                     Fale connosco
                 </a>
@@ -39,24 +41,7 @@
             <span class="material-icons">keyboard_arrow_down</span>
         </a>
     </section>
-    
-<!--
-    <section class="scroll-section" id="servicos">
-        <div class="section-header1" >
-            <div class="section-header text-center">
-                <p class="section-eyebrow">Serviços</p>
-                <h2 class="section-title">Soluções desenhadas para cada projeto</h2>
-                <p class="section-subtitle">
-                    Explore as áreas em que atuamos e descubra a solução ideal para o seu desafio.
-                </p>
-            </div>
-        </div>
-    </section>
-    
--->
 
-    
-       
     <section class="scroll-section" id="servicos">
         <div class="section-header1" >
             <div class="section-header text-center">
@@ -68,18 +53,18 @@
             </div>
         </div>
 <div id="framesCarousel" class="frames-carousel" aria-live="polite" tabindex="0">
-            <button class="frames-nav frames-prev" type="button" aria-label="Previous">
-                <span aria-hidden="true">&lt;</span>
+            <button class="frames-nav frames-prev" type="button" aria-label="Anterior">
+                <span class="material-icons" aria-hidden="true">chevron_left</span>
             </button>
             <div class="frames-viewport">
                 <div class="frames-track">
-                    <article class="frame-card section-header" id="frame4">
+                    <article class="frame-card" id="frame4">
                         <button type="button" class="frame-image-trigger" aria-haspopup="dialog" aria-label="Ver galeria de Média Tensão">
-                            <img class="frame-image" src="/images/service/PT.jpg" alt="Alta Tensão">
+                            <img class="frame-image" src="/images/service/PT.jpg" alt="Média Tensão">
                         </button>
                         <div class="frame-content">
                             <span class="frame-tag">Grandes projetos</span>
-                            <h1>Média Tensão</h1>
+                            <h2>Média Tensão</h2>
                             <p>Experiência técnica para grandes infraestruturas com total confiança.</p>
                         </div>
                         <template class="service-gallery">
@@ -89,13 +74,13 @@
                             <img src="https://equipafro.com/images/Produtos/mt/Quadros-MT-24KV-e-36KV.jpg" alt="Conjunto de celas MT integradas">
                         </template>
                     </article>
-                    <article class="frame-card section-header" id="frame5">
+                    <article class="frame-card" id="frame5">
                         <button type="button" class="frame-image-trigger" aria-haspopup="dialog" aria-label="Ver galeria de Projectos QGBT's">
                             <img class="frame-image" src="/images/service/qgbt.jpg" alt="Projectos QGBT's">
                         </button>
                         <div class="frame-content">
                             <span class="frame-tag">Qualificação técnica</span>
-                            <h1>Projectos QGBT's</h1>
+                            <h2>Projectos QGBT's</h2>
                             <p>Projectos qualificados com certificação e conformidade técnica garantida.</p>
                         </div>
                         <template class="service-gallery">
@@ -106,13 +91,13 @@
                             <img src="https://cabinesprimaria.com.br/wp-content/uploads/2023/10/ttw-1.jpg" alt="QGBT modular com múltiplos compartimentos e organização profissional">
                         </template>
                     </article>
-                    <article class="frame-card section-header" id="frame3">
+                    <article class="frame-card" id="frame3">
                         <button type="button" class="frame-image-trigger" aria-haspopup="dialog" aria-label="Ver galeria de AVAC's">
-                            <img class="frame-image" src="/images/service/avac.jpg" alt="Manutenção em Média Tensão">
+                            <img class="frame-image" src="/images/service/avac.jpg" alt="Quadros para AVAC">
                         </button>
                         <div class="frame-content">
                             <span class="frame-tag">Manutenção dedicada</span>
-                            <h1>AVAC's</h1>
+                            <h2>AVAC's</h2>
                             <p>Manutenção e suporte para operações estáveis e duradouras.</p>
                         </div>
                         <template class="service-gallery">
@@ -122,13 +107,13 @@
                             <img src="https://neutropolus.com/wp-content/uploads/2022/03/13-Quadro-Potencia-1024x683.jpg" alt="Quadro de comando AVAC com componentes organizados e ventilação">
                         </template>
                     </article>
-                    <article class="frame-card section-header" id="frame2">
+                    <article class="frame-card" id="frame2">
                         <button type="button" class="frame-image-trigger" aria-haspopup="dialog" aria-label="Ver galeria de Automação">
-                            <img class="frame-image" src="/images/service/autimation.jpg" alt="Média Tensão">
+                            <img class="frame-image" src="/images/service/autimation.jpg" alt="Quadros de automação">
                         </button>
                         <div class="frame-content">
                             <span class="frame-tag">Infraestruturas críticas</span>
-                            <h1>Automação</h1>
+                            <h2>Automação</h2>
                             <p>Planeamento e execução com foco em continuidade e qualidade.</p>
                         </div>
                         <template class="service-gallery">
@@ -138,27 +123,27 @@
                             <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/4/41/Vortex_Schakelkast_Koeling_Wirbelrohr_Schaltschrank_Kuehler.jpg/1280px-Vortex_Schakelkast_Koeling_Wirbelrohr_Schaltschrank_Kuehler.jpg" alt="Quadro de automação com refrigeração integrada">
                         </template>
                     </article>
-                    <article class="frame-card section-header" id="frame1">
+                    <article class="frame-card" id="frame1">
                         <button type="button" class="frame-image-trigger" aria-haspopup="dialog" aria-label="Ver galeria de Baixa Tensão">
                             <img class="frame-image" src="/images/service/tension_low_1.jpg" alt="Baixa Tensão">
                         </button>
                         <div class="frame-content">
                             <span class="frame-tag">Projetos residenciais</span>
-                            <h1>Baixa Tensão</h1>
+                            <h2>Baixa Tensão</h2>
                             <p>Projetos eficientes e seguros para instalações do dia a dia.</p>
                         </div>
                         <template class="service-gallery">
                             <img src="/images/service/tension_low.jpg" alt="Instalação de baixa tensão">
                         </template>
                     </article>
-                    <article class="frame-card section-header" id="frame6">
+                    <article class="frame-card" id="frame6">
                         <button type="button" class="frame-image-trigger" aria-haspopup="dialog" aria-label="Ver galeria de Pimenteiros">
                             <img class="frame-image" src="/images/service/pimenteiro.jpg" alt="Pimenteiros Baixa Tensão">
                         </button>
                         <div class="frame-content">
                             <span class="frame-tag">Tomadas</span>
-                            <h1>Pimenteiros</h1>
-                            <p>Solução temporias para eventos, obras...</p>
+                            <h2>Pimenteiros</h2>
+                            <p>Soluções temporárias para eventos, obras e instalações móveis.</p>
                         </div>
                         <template class="service-gallery">
                             <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/2/2e/Baustromverteiler_Schwammerl_Three-phase_connectors_IEC_60309.jpg/1280px-Baustromverteiler_Schwammerl_Three-phase_connectors_IEC_60309.jpg" alt="Pimenteiro de obra com tomadas industriais trifásicas">
@@ -170,8 +155,8 @@
                     
                 </div>
             </div>
-            <button class="frames-nav frames-next" type="button" aria-label="Next">
-                <span aria-hidden="true">&gt;</span>
+            <button class="frames-nav frames-next" type="button" aria-label="Seguinte">
+                <span class="material-icons" aria-hidden="true">chevron_right</span>
             </button>
             <div class="frames-dots" role="tablist" aria-label="Selecionar slide">
                 <button class="frames-dot" type="button" aria-label="Slide 1"></button>
@@ -218,80 +203,167 @@
     <section class="scroll-section bg-marcas" id="marcas">
         <div class="marcas-grid-wrapper">
             <div class="marcas-section">
+                <p class="section-eyebrow">Oficina</p>
                 <h2 class="marcas-section-title">Meios Técnicos e Instalações</h2>
                 <div class="products-modern-grid">
-                    <div class="product-modern-item">
+                    <article class="product-modern-item">
                         <div class="product-modern-image">
-                            <img src="/images/electrical%20painel_certification.png" alt="Print Electrical Painel">
+                            <img src="/images/electrical%20painel_certification.png" alt="Impressora para Trafolites">
                         </div>
                         <h3 class="product-modern-caption">Impressora para Trafolites</h3>
-                    </div>
-                    <div class="product-modern-item">
+                    </article>
+                    <article class="product-modern-item">
                         <div class="product-modern-image">
-                            <img src="/images/print_id_terminals.png" alt="Print ID terminals">
+                            <img src="/images/print_id_terminals.png" alt="Impressoras para marcação de Bornes">
                         </div>
-                        <h3 class="product-modern-caption">Impressoras para marção de Bornes</h3>
-                    </div>
-                    <div class="product-modern-item">
+                        <h3 class="product-modern-caption">Impressoras para marcação de Bornes</h3>
+                    </article>
+                    <article class="product-modern-item">
                         <div class="product-modern-image">
-                            <img src="/images/print_weidmuller.png" alt="Print Weidmuller">
+                            <img src="/images/print_weidmuller.png" alt="Impressora para Etiquetas Características">
                         </div>
                         <h3 class="product-modern-caption">Impressora para Etiquetas Características</h3>
-                    </div>
-                    <div class="product-modern-item">
+                    </article>
+                    <article class="product-modern-item">
                         <div class="product-modern-image">
-                            <img src="/images/testing_machine.png" alt="Testing Machine">
+                            <img src="/images/testing_machine.png" alt="Máquina de Ensaio com Certificado dos QE">
                         </div>
                         <h3 class="product-modern-caption">Máquina de Ensaio com Certificado dos QE</h3>
-                    </div>
-                    <div class="product-modern-item">
+                    </article>
+                    <article class="product-modern-item">
                         <div class="product-modern-image">
-                            <img src="/images/bar_cutting.png" alt="Bar Cutting Machine">
+                            <img src="/images/bar_cutting.png" alt="Máquina de Cortar, Furar e Quinar barras">
                         </div>
                         <h3 class="product-modern-caption">Máquina de Cortar, Furar e Quinar barras</h3>
-                    </div>
-                    <div class="product-modern-item">
+                    </article>
+                    <article class="product-modern-item">
                         <div class="product-modern-image">
-                            <img src="/images/acrylic.png" alt="Acrylic Machine">
+                            <img src="/images/acrylic.png" alt="Máquina de Quinar Acrílico">
                         </div>
-                        <h3 class="product-modern-caption">Máquina de Quinar Acrilico</h3>
-                    </div>
-                    <div class="product-modern-item">
+                        <h3 class="product-modern-caption">Máquina de Quinar Acrílico</h3>
+                    </article>
+                    <article class="product-modern-item">
                         <div class="product-modern-image">
-                            <img src="/images/gutter_din _cutting.png" alt="Gutter Din Cutting Machine">
+                            <img src="/images/gutter_din _cutting.png" alt="Máquina de Cortar Calha DIN">
                         </div>
                         <h3 class="product-modern-caption">Máquina de Cortar Calha DIN</h3>
-                    </div>
-                    <div class="product-modern-item">
+                    </article>
+                    <article class="product-modern-item">
                         <div class="product-modern-image">
-                            <img src="/images/linergy.png" alt="Linergy Machine">
+                            <img src="/images/linergy.png" alt="Máquina de Cortar Acrílico, Barras e Linergy">
                         </div>
-                        <h3 class="product-modern-caption">Máquina de Corta Acrilico, Barras e Linergy</h3>
-                    </div>
+                        <h3 class="product-modern-caption">Máquina de Cortar Acrílico, Barras e Linergy</h3>
+                    </article>
                 </div>
             </div>
 
-            <div class="marcas-section">
+            <div class="marcas-section marcas-section-sinaletica">
+                <p class="section-eyebrow">Identificação</p>
                 <h2 class="marcas-section-title">Sinalética</h2>
                 <div class="products-modern-grid products-modern-grid-small">
-                    <div class="product-modern-item">
+                    <article class="product-modern-item">
                         <div class="product-modern-image">
-                            <img src="/images/tags.jpg" alt="Tags">
+                            <img src="/images/tags.jpg" alt="Bornes, Etiquetas Características e Trafolites">
                         </div>
-                        <h3 class="product-modern-caption">Bornes, Etiquetas Caraterísticas e Trafolites</h3>
-                    </div>
-                    <div class="product-modern-item">
+                        <h3 class="product-modern-caption">Bornes, Etiquetas Características e Trafolites</h3>
+                    </article>
+                    <article class="product-modern-item">
                         <div class="product-modern-image">
-                            <img src="/images/sinopticos_led.png" alt="LED Synoptics">
+                            <img src="/images/sinopticos_led.png" alt="Sinópticos LED">
                         </div>
-                        <h3 class="product-modern-caption">Sinópticos Leds</h3>
-                    </div>
+                        <h3 class="product-modern-caption">Sinópticos LED</h3>
+                    </article>
                 </div>
             </div>
         </div>
 
+    </section>
+
+    <section class="scroll-section contacts-section" id="contacts">
+        <video class="contacts-video" autoplay muted loop playsinline preload="metadata" aria-hidden="true">
+            <source src="/videos/background/backgroundIndex.mp4" type="video/mp4">
+            <source src="/videos/backgroundIndex.mp4" type="video/mp4">
+        </video>
+        <div class="contacts-overlay" aria-hidden="true"></div>
+
+        <div class="contacts-inner">
+            <header class="contacts-header">
+                <p class="section-eyebrow">Contactos</p>
+                <h2 class="section-title">Fale connosco</h2>
+                <p class="section-subtitle">Estamos prontos para analisar o seu projeto e responder com proximidade e clareza.</p>
+            </header>
+
+            <div class="contacts-grid">
+                <article class="contacts-card contacts-map-card">
+                    <div class="contacts-card-heading">
+                        <span class="material-icons" aria-hidden="true">location_on</span>
+                        <h3>Localização</h3>
+                    </div>
+                    <div class="contacts-map">
+                        @*
+                            Map placeholder query: MGERT
+                            Replace the q= value with the full company address when available.
+                        *@
+                        <iframe
+                            title="Localização MGERT"
+                            src="https://www.google.com/maps?q=MGERT&hl=pt&z=15&output=embed"
+                            loading="lazy"
+                            referrerpolicy="no-referrer-when-downgrade"
+                            allowfullscreen></iframe>
+                    </div>
+                    <p class="contacts-address">MGERT</p>
+                </article>
+
+                <aside class="contacts-card contacts-info-card">
+                    <div class="contacts-card-heading">
+                        <span class="material-icons" aria-hidden="true">forum</span>
+                        <h3>Informações</h3>
+                    </div>
+                    <ul class="contacts-list">
+                        <li>
+                            <a class="contacts-link" href="mailto:mgert.lda@gmail.com">
+                                <span class="contacts-icon" aria-hidden="true">
+                                    <span class="material-icons">mail</span>
+                                </span>
+                                <span>
+                                    <strong>Email</strong>
+                                    <span>mgert.lda@gmail.com</span>
+                                </span>
+                            </a>
+                        </li>
+                        <li>
+                            @* Replace the href and visible number with the real MGERT phone. *@
+                            <a class="contacts-link" href="tel:+351000000000">
+                                <span class="contacts-icon" aria-hidden="true">
+                                    <span class="material-icons">call</span>
+                                </span>
+                                <span>
+                                    <strong>Telefone</strong>
+                                    <span>+351 000 000 000</span>
+                                </span>
+                            </a>
+                        </li>
+                        <li>
+                            @* Replace the href with the official MGERT Facebook page URL. *@
+                            <a class="contacts-link" href="https://www.facebook.com/" target="_blank" rel="noopener noreferrer">
+                                <span class="contacts-icon" aria-hidden="true">
+                                    <svg viewBox="0 0 24 24" width="22" height="22" focusable="false">
+                                        <path fill="currentColor" d="M22 12.07C22 6.48 17.52 2 11.93 2S2 6.48 2 12.07c0 5.02 3.66 9.18 8.44 9.93v-7.02H8.08v-2.91h2.36V9.84c0-2.33 1.39-3.62 3.52-3.62.99 0 2.03.18 2.03.18v2.24h-1.14c-1.13 0-1.48.7-1.48 1.42v1.7h2.52l-.4 2.91h-2.12V22c4.78-.75 8.44-4.91 8.44-9.93z"/>
+                                    </svg>
+                                </span>
+                                <span>
+                                    <strong>Facebook</strong>
+                                    <span>Siga a MGERT</span>
+                                </span>
+                            </a>
+                        </li>
+                    </ul>
+                </aside>
+            </div>
+        </div>
+
         <footer class="mt-footer">
-                <p>&copy; 2026 MGERT – Especialistas em Quadros Elétricos e Postes de Transformação MT</p>
+            <p>&copy; MGERT – Especialistas em Quadros Elétricos e Postes de Transformação MT</p>
         </footer>
     </section>
 
@@ -315,8 +387,8 @@
                     <span id="serviceLightboxTitle" class="service-lightbox-title"></span>
                     <span id="serviceLightboxCounter" class="service-lightbox-counter"></span>
                 </figcaption>
+                <div id="serviceLightboxDots" class="service-lightbox-dots" role="tablist" aria-label="Imagens da galeria"></div>
             </figure>
         </div>
     </div>
 
-</main>

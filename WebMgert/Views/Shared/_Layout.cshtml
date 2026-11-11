@@ -15,45 +15,12 @@
     @await RenderSectionAsync("Styles", required: false)
 </head>
 <body>
-<div class="scroll-progress" aria-hidden="true">
-    <div class="scroll-progress-bar"></div>
-</div>
-
-<header>
-    <nav class="navbar navbar-expand-lg navbar-dark fixed-top">
-        <div class="container-fluid nav-container">
-            <a class="navbar-brand" asp-area="" asp-controller="Home" asp-action="Index">
-                <img src="/images/Logo_MGERT512x512_1.png" alt="MGERT Logo" class="navbar-logo"/>
-            </a>
-            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#mainNavbar"
-                    aria-controls="mainNavbar" aria-expanded="false" aria-label="Abrir menu">
-                <span class="navbar-toggler-icon"></span>
-            </button>
-            <div class="navbar-collapse collapse" id="mainNavbar">
-                <ul class="navbar-nav ms-auto">
-                    <li class="nav-item">
-                        <a class="nav-link" asp-area="" asp-controller="Home" asp-action="Empresa">Empresa</a>
-                    </li>
-                    <li class="nav-item">
-                        <a class="nav-link" asp-area="" asp-controller="Home" asp-action="Marca">Marcas</a>
-                    </li>
-                    <li class="nav-item">
-                        <a class="nav-link" asp-area="" asp-controller="Home" asp-action="Index">Certificado</a>
-                    </li>
-                    <li class="nav-item">
-                        <a class="nav-link" asp-area="" asp-controller="Home" asp-action="Privacy">Portfólio</a>
-                    </li>
-                    <li class="nav-item">
-                        <a class="nav-link" asp-area="" asp-controller="Home" asp-action="Privacy">Contactos</a>
-                    </li>
-                    <li class="nav-item">
-                        <a class="nav-link nav-link-accent" asp-area="" asp-controller="Home" asp-action="Privacy">English</a>
-                    </li>
-                </ul>
-            </div>
-        </div>
-    </nav>
-</header>
+<a class="site-logo-link" id="logo-mgert-ver-2026" asp-area="" asp-controller="Home" asp-action="Index" aria-label="MGERT — Página inicial">
+    <span class="site-logo-stack">
+        <img src="/images/logo/logo_mgert_ver_2026.png" alt="MGERT Logo" class="logo-mgert-ver-2026"/>
+        <img src="/images/logo/logo_mgert_ver_2026_1.png" alt="" class="logo-mgert-ver-2026 logo-mgert-ver-2026-alt" aria-hidden="true"/>
+    </span>
+</a>
 
 <main role="main">
     @RenderBody()

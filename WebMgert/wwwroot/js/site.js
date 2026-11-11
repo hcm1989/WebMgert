@@ -1,9 +1,7 @@
 // wwwroot/js/site.js
 document.addEventListener('DOMContentLoaded', function () {
     const sections = document.querySelectorAll('.scroll-section');
-    const navbar = document.querySelector('.navbar');
     const progressBar = document.querySelector('.scroll-progress-bar');
-    let lastScrollTop = 0;
 
     function checkScroll() {
         sections.forEach(section => {
@@ -35,22 +33,27 @@ document.addEventListener('DOMContentLoaded', function () {
         progressBar.style.width = `${progress}%`;
     }
 
-    function handleScroll() {
-        const scrollTop = window.pageYOffset || document.documentElement.scrollTop;
-
-        if (navbar) {
-            navbar.classList.toggle('navbar-scrolled', scrollTop > 40);
-
-            if (scrollTop > lastScrollTop && scrollTop > 120) {
-                navbar.classList.add('navbar-hidden');
-            } else {
-                navbar.classList.remove('navbar-hidden');
-            }
+    function updateSiteLogo() {
+        const logoLink = document.querySelector('.site-logo-link');
+        if (!logoLink) {
+            return;
         }
 
-        lastScrollTop = scrollTop <= 0 ? 0 : scrollTop;
+        const home = document.getElementById('home');
+        if (!home) {
+            logoLink.classList.add('is-alt');
+            return;
+        }
+
+        const homeBox = home.getBoundingClientRect();
+        const onHome = homeBox.top <= 80 && homeBox.bottom > window.innerHeight * 0.55;
+        logoLink.classList.toggle('is-alt', !onHome);
+    }
+
+    function handleScroll() {
         checkScroll();
         updateScrollProgress();
+        updateSiteLogo();
     }
 
     document.querySelectorAll('a[href^="#"]').forEach(anchor => {
@@ -72,15 +75,26 @@ document.addEventListener('DOMContentLoaded', function () {
 
     window.addEventListener('scroll', handleScroll, { passive: true });
     handleScroll();
+    updateSiteLogo();
 
     const homeSection = document.getElementById('home');
     if (homeSection) {
         homeSection.classList.add('visible');
     }
 
+    if (window.location.hash) {
+        const hashed = document.querySelector(window.location.hash);
+        hashed?.classList.add('visible');
+    }
+
+    window.addEventListener('load', () => {
+        handleScroll();
+        updateSiteLogo();
+    });
+
     const isLightboxOpen = () => {
         const lightbox = document.getElementById('serviceLightbox');
-        return Boolean(lightbox && !lightbox.hasAttribute('hidden'));
+        return Boolean(lightbox && lightbox.classList.contains('is-open'));
     };
 
     const framesCarousel = document.getElementById('framesCarousel');
@@ -172,6 +186,10 @@ document.addEventListener('DOMContentLoaded', function () {
             window.requestAnimationFrame(updateCarousel);
         });
 
+        window.addEventListener('load', () => {
+            window.requestAnimationFrame(updateCarousel);
+        });
+
         updateCarousel();
     }
 
@@ -185,13 +203,15 @@ document.addEventListener('DOMContentLoaded', function () {
         const prevBtn = lightbox.querySelector('.service-lightbox-prev');
         const nextBtn = lightbox.querySelector('.service-lightbox-next');
         const backdrop = lightbox.querySelector('.service-lightbox-backdrop');
+        const dotsEl = document.getElementById('serviceLightboxDots');
         let slides = [];
         let currentIndex = 0;
         let lastTrigger = null;
         let failedIndexes = new Set();
         let touchStartX = 0;
+        let hideTimer = null;
 
-        const collectSlides = (card) => {
+        const collectFromSource = (source) => {
             const items = [];
             const seen = new Set();
             const addSlide = (src, alt) => {
@@ -202,19 +222,35 @@ document.addEventListener('DOMContentLoaded', function () {
                 items.push({ src, alt: alt || '' });
             };
 
-            const cover = card.querySelector('.frame-image');
+            const productItem = source.closest?.('.product-modern-item');
+            if (productItem) {
+                const img = productItem.querySelector('.product-modern-image img');
+                if (img) {
+                    addSlide(img.getAttribute('src'), img.getAttribute('alt'));
+                }
+                return {
+                    title: productItem.querySelector('.product-modern-caption')?.textContent?.trim() || '',
+                    items
+                };
+            }
+
+            const card = source.closest?.('.frame-card') || source;
+            const cover = card.querySelector?.('.frame-image');
             if (cover) {
                 addSlide(cover.getAttribute('src'), cover.getAttribute('alt'));
             }
 
-            const template = card.querySelector('template.service-gallery');
+            const template = card.querySelector?.('template.service-gallery');
             if (template) {
                 template.content.querySelectorAll('img').forEach((img) => {
                     addSlide(img.getAttribute('src'), img.getAttribute('alt'));
                 });
             }
 
-            return items;
+            return {
+                title: card.querySelector?.('.frame-content h2')?.textContent?.trim() || '',
+                items
+            };
         };
 
         const show = (index) => {
@@ -234,44 +270,93 @@ document.addEventListener('DOMContentLoaded', function () {
             if (counterEl) {
                 counterEl.textContent = `${currentIndex + 1} / ${slides.length}`;
             }
+            updateDots();
         };
 
-        const closeLightbox = () => {
-            if (!isLightboxOpen()) {
+        const updateDots = () => {
+            if (!dotsEl) {
+                return;
+            }
+
+            dotsEl.querySelectorAll('.service-lightbox-dot').forEach((dot, index) => {
+                const isActive = index === currentIndex;
+                dot.classList.toggle('is-active', isActive);
+                dot.setAttribute('aria-current', isActive ? 'true' : 'false');
+            });
+        };
+
+        const rebuildDots = () => {
+            if (!dotsEl) {
+                return;
+            }
+
+            dotsEl.replaceChildren();
+            slides.forEach((_, index) => {
+                const dot = document.createElement('button');
+                dot.type = 'button';
+                dot.className = 'service-lightbox-dot';
+                dot.dataset.index = String(index);
+                dot.setAttribute('role', 'tab');
+                dot.setAttribute('aria-label', `Imagem ${index + 1} de ${slides.length}`);
+                dotsEl.appendChild(dot);
+            });
+            updateDots();
+        };
+
+        const finishHide = () => {
+            if (lightbox.classList.contains('is-open')) {
                 return;
             }
 
             lightbox.setAttribute('hidden', '');
             lightbox.setAttribute('aria-hidden', 'true');
-            lightbox.classList.remove('is-open');
-            document.body.classList.remove('service-lightbox-open');
             imageEl.removeAttribute('src');
             imageEl.classList.remove('is-loading');
             slides = [];
             failedIndexes = new Set();
+            dotsEl?.replaceChildren();
+        };
+
+        const closeLightbox = () => {
+            if (!lightbox.classList.contains('is-open') && lightbox.hasAttribute('hidden')) {
+                return;
+            }
+
+            lightbox.classList.remove('is-open');
+            document.body.classList.remove('service-lightbox-open');
+            window.clearTimeout(hideTimer);
+            hideTimer = window.setTimeout(finishHide, 300);
 
             if (lastTrigger && typeof lastTrigger.focus === 'function') {
                 lastTrigger.focus();
             }
         };
 
-        const openLightbox = (card, trigger) => {
-            slides = collectSlides(card);
-            if (slides.length === 0) {
+        const openLightbox = (source, trigger) => {
+            const collected = collectFromSource(source);
+            if (collected.items.length === 0) {
                 return;
             }
 
+            window.clearTimeout(hideTimer);
+            hideTimer = null;
+            slides = collected.items;
             failedIndexes = new Set();
             lastTrigger = trigger;
             if (titleEl) {
-                titleEl.textContent = card.querySelector('.frame-content h1')?.textContent?.trim() || '';
+                titleEl.textContent = collected.title;
             }
             lightbox.classList.toggle('is-single', slides.length < 2);
+            rebuildDots();
             lightbox.removeAttribute('hidden');
             lightbox.setAttribute('aria-hidden', 'false');
-            lightbox.classList.add('is-open');
             document.body.classList.add('service-lightbox-open');
             show(0);
+            window.requestAnimationFrame(() => {
+                window.requestAnimationFrame(() => {
+                    lightbox.classList.add('is-open');
+                });
+            });
             closeBtn?.focus();
         };
 
@@ -302,12 +387,35 @@ document.addEventListener('DOMContentLoaded', function () {
             goNext();
         });
 
-        document.querySelectorAll('.frame-image-trigger').forEach((trigger) => {
+        document.querySelectorAll('#servicos .frame-image-trigger').forEach((trigger) => {
             trigger.addEventListener('click', (event) => {
                 event.stopPropagation();
                 const card = trigger.closest('.frame-card');
                 if (card) {
                     openLightbox(card, trigger);
+                }
+            });
+        });
+
+        document.querySelectorAll('#marcas .product-modern-image').forEach((trigger) => {
+            trigger.setAttribute('role', 'button');
+            trigger.setAttribute('tabindex', '0');
+            trigger.setAttribute('aria-haspopup', 'dialog');
+            trigger.setAttribute('aria-label', 'Ver imagem');
+
+            const openFromMarcas = (event) => {
+                event.preventDefault();
+                event.stopPropagation();
+                const item = trigger.closest('.product-modern-item');
+                if (item) {
+                    openLightbox(item, trigger);
+                }
+            };
+
+            trigger.addEventListener('click', openFromMarcas);
+            trigger.addEventListener('keydown', (event) => {
+                if (event.key === 'Enter' || event.key === ' ') {
+                    openFromMarcas(event);
                 }
             });
         });
@@ -325,6 +433,18 @@ document.addEventListener('DOMContentLoaded', function () {
         nextBtn?.addEventListener('click', (event) => {
             event.stopPropagation();
             goNext();
+        });
+        dotsEl?.addEventListener('click', (event) => {
+            const dot = event.target.closest('.service-lightbox-dot');
+            if (!dot) {
+                return;
+            }
+
+            event.stopPropagation();
+            const index = Number(dot.dataset.index);
+            if (!Number.isNaN(index)) {
+                show(index);
+            }
         });
 
         document.addEventListener('keydown', (event) => {
@@ -351,7 +471,8 @@ document.addEventListener('DOMContentLoaded', function () {
             }
 
             if (event.key === 'Tab' && dialog) {
-                const focusable = [closeBtn, prevBtn, nextBtn].filter((el) => {
+                const dots = dotsEl ? Array.from(dotsEl.querySelectorAll('.service-lightbox-dot')) : [];
+                const focusable = [closeBtn, prevBtn, nextBtn, ...dots].filter((el) => {
                     if (!el) {
                         return false;
                     }
@@ -413,5 +534,12 @@ document.addEventListener('DOMContentLoaded', function () {
         }
 
         setInterval(changeBackground, 5000);
+    }
+
+    if (window.matchMedia('(prefers-reduced-motion: reduce)').matches) {
+        document.querySelectorAll('#home .home-video, #contacts .contacts-video').forEach((video) => {
+            video.pause();
+            video.removeAttribute('autoplay');
+        });
     }
 });
