@@ -50,10 +50,55 @@ document.addEventListener('DOMContentLoaded', function () {
         logoLink.classList.toggle('is-alt', !onHome);
     }
 
+    const siteNav = document.getElementById('siteNav');
+    const navToggle = siteNav?.querySelector('.site-nav-toggle');
+    if (siteNav && navToggle) {
+        navToggle.addEventListener('click', () => {
+            const open = siteNav.classList.toggle('is-open');
+            navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+            navToggle.setAttribute('aria-label', open ? 'Fechar menu' : 'Abrir menu');
+        });
+
+        siteNav.querySelectorAll('a').forEach((link) => {
+            link.addEventListener('click', () => {
+                siteNav.classList.remove('is-open');
+                navToggle.setAttribute('aria-expanded', 'false');
+                navToggle.setAttribute('aria-label', 'Abrir menu');
+            });
+        });
+    }
+
+    function updateCurrentNav() {
+        if (!siteNav) {
+            return;
+        }
+
+        siteNav.classList.toggle('is-scrolled', window.scrollY > 40);
+
+        const ids = ['home', 'servicos', 'marcas', 'sinaletica', 'contacts'];
+        let current = '';
+        ids.forEach((id) => {
+            const section = document.getElementById(id);
+            if (!section) {
+                return;
+            }
+            if (section.getBoundingClientRect().top < window.innerHeight * 0.45) {
+                current = id;
+            }
+        });
+
+        siteNav.querySelectorAll('a').forEach((link) => {
+            const href = link.getAttribute('href') || '';
+            const id = href.includes('#') ? href.slice(href.indexOf('#') + 1) : '';
+            link.classList.toggle('is-current', id !== '' && id === current);
+        });
+    }
+
     function handleScroll() {
         checkScroll();
         updateScrollProgress();
         updateSiteLogo();
+        updateCurrentNav();
     }
 
     document.querySelectorAll('a[href^="#"]').forEach(anchor => {
@@ -131,7 +176,11 @@ document.addEventListener('DOMContentLoaded', function () {
             dots.forEach((dot, index) => {
                 const isActive = index === activeIndex;
                 dot.classList.toggle('is-active', isActive);
-                dot.setAttribute('aria-current', isActive ? 'true' : 'false');
+                if (isActive) {
+                    dot.setAttribute('aria-current', 'true');
+                } else {
+                    dot.removeAttribute('aria-current');
+                }
             });
 
             const activeItem = items[activeIndex];
@@ -159,7 +208,10 @@ document.addEventListener('DOMContentLoaded', function () {
         });
 
         items.forEach((item, index) => {
-            item.addEventListener('click', () => {
+            item.addEventListener('click', (event) => {
+                if (event.target.closest('a, button')) {
+                    return;
+                }
                 if (index !== activeIndex) {
                     goTo(index);
                 }
@@ -281,7 +333,11 @@ document.addEventListener('DOMContentLoaded', function () {
             dotsEl.querySelectorAll('.service-lightbox-dot').forEach((dot, index) => {
                 const isActive = index === currentIndex;
                 dot.classList.toggle('is-active', isActive);
-                dot.setAttribute('aria-current', isActive ? 'true' : 'false');
+                if (isActive) {
+                    dot.setAttribute('aria-current', 'true');
+                } else {
+                    dot.removeAttribute('aria-current');
+                }
             });
         };
 
@@ -518,7 +574,8 @@ document.addEventListener('DOMContentLoaded', function () {
     }
 
     const marcasSection = document.getElementById('marcas');
-    if (marcasSection) {
+    const reduceMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+    if (marcasSection && !reduceMotion) {
         const images = [
             '/images/background/office.jpg',
             '/images/background/testing_zone_1.jpg',
@@ -527,19 +584,52 @@ document.addEventListener('DOMContentLoaded', function () {
             '/images/background/production_2.jpg'
         ];
         let currentImageIndex = 0;
+        let timer = 0;
 
         function changeBackground() {
             currentImageIndex = (currentImageIndex + 1) % images.length;
             marcasSection.style.backgroundImage = `url('${images[currentImageIndex]}')`;
         }
 
-        setInterval(changeBackground, 5000);
+        const startSlideshow = () => {
+            if (timer) {
+                return;
+            }
+            timer = window.setInterval(changeBackground, 8000);
+        };
+
+        if ('IntersectionObserver' in window) {
+            const observer = new IntersectionObserver((entries) => {
+                if (entries.some((entry) => entry.isIntersecting)) {
+                    startSlideshow();
+                    observer.disconnect();
+                }
+            }, { rootMargin: '240px' });
+            observer.observe(marcasSection);
+        }
     }
 
-    if (window.matchMedia('(prefers-reduced-motion: reduce)').matches) {
-        document.querySelectorAll('#home .home-video, #contacts .contacts-video').forEach((video) => {
+    document.querySelectorAll('#home .home-video, #contacts .contacts-video').forEach((video) => {
+        if (reduceMotion) {
             video.pause();
             video.removeAttribute('autoplay');
-        });
-    }
+            return;
+        }
+
+        if (!('IntersectionObserver' in window)) {
+            video.play().catch(() => {});
+            return;
+        }
+
+        const videoObserver = new IntersectionObserver((entries) => {
+            entries.forEach((entry) => {
+                if (entry.isIntersecting) {
+                    video.play().catch(() => {});
+                } else {
+                    video.pause();
+                }
+            });
+        }, { rootMargin: '240px' });
+        videoObserver.observe(video);
+    });
 });

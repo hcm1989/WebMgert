@@ -7,28 +7,45 @@
     <title>@ViewData["Title"] - Quadros Eléctricos</title>
     <link rel="preconnect" href="https://fonts.googleapis.com"/>
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin/>
-    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:ital,wght@0,400;0,500;0,600;0,700;0,800;1,400&display=swap" rel="stylesheet"/>
-    <link rel="stylesheet" href="https://fonts.googleapis.com/icon?family=Material+Icons"/>
-    <link rel="stylesheet" href="~/lib/bootstrap/dist/css/bootstrap.min.css"/>
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet"/>
+    <link rel="stylesheet" href="https://fonts.googleapis.com/icon?family=Material+Icons&display=swap"/>
     <link rel="stylesheet" href="~/css/site.css" asp-append-version="true"/>
     <link rel="stylesheet" href="~/WebMgert.styles.css" asp-append-version="true"/>
     @await RenderSectionAsync("Styles", required: false)
 </head>
 <body>
-<a class="site-logo-link" id="logo-mgert-ver-2026" asp-area="" asp-controller="Home" asp-action="Index" aria-label="MGERT — Página inicial">
-    <span class="site-logo-stack">
-        <img src="/images/logo/logo_mgert_ver_2026.png" alt="MGERT Logo" class="logo-mgert-ver-2026"/>
-        <img src="/images/logo/logo_mgert_ver_2026_1.png" alt="" class="logo-mgert-ver-2026 logo-mgert-ver-2026-alt" aria-hidden="true"/>
-    </span>
-</a>
+@{
+    var onHome = string.Equals(ViewContext.RouteData.Values["controller"]?.ToString(), "Home", StringComparison.OrdinalIgnoreCase)
+                 && string.Equals(ViewContext.RouteData.Values["action"]?.ToString(), "Index", StringComparison.OrdinalIgnoreCase);
+    string SectionLink(string id) => onHome ? "#" + id : Url.Action("Index", "Home") + "#" + id;
+}
+<div class="scroll-progress" aria-hidden="true"><div class="scroll-progress-bar"></div></div>
+<a class="skip-link" href="#conteudo">Saltar para o conteúdo</a>
+<header class="site-header" id="siteNav">
+    <a class="site-logo-link" id="logo-mgert-ver-2026" asp-area="" asp-controller="Home" asp-action="Index" aria-label="MGERT — Página inicial">
+        <span class="site-logo-stack">
+            <img src="/images/logo/logo_mgert_ver_2026.png" alt="MGERT" class="logo-mgert-ver-2026" width="532" height="168" decoding="async" fetchpriority="high"/>
+            <img src="/images/logo/logo_mgert_ver_2026_1.png" alt="" class="logo-mgert-ver-2026 logo-mgert-ver-2026-alt" width="173" height="168" decoding="async" aria-hidden="true"/>
+        </span>
+    </a>
+    <div class="site-nav">
+        <button class="site-nav-toggle" type="button" aria-expanded="false" aria-controls="siteNavMenu" aria-label="Abrir menu">
+            <span></span><span></span><span></span>
+        </button>
+        <nav id="siteNavMenu" class="site-nav-menu" aria-label="Secções">
+            <a href="@SectionLink("servicos")">Serviços</a>
+            <a href="@SectionLink("marcas")">Oficina</a>
+            <a href="@SectionLink("sinaletica")">Produção</a>
+            <a class="site-nav-cta" href="@SectionLink("contacts")">Contactos</a>
+        </nav>
+    </div>
+</header>
 
-<main role="main">
+<main id="conteudo" role="main">
     @RenderBody()
 </main>
 
-<script src="~/lib/jquery/dist/jquery.min.js"></script>
-<script src="~/lib/bootstrap/dist/js/bootstrap.bundle.min.js"></script>
-<script src="~/js/site.js" asp-append-version="true"></script>
+<script src="~/js/site.js" asp-append-version="true" defer></script>
 @await RenderSectionAsync("Scripts", required: false)
 
 </body>
