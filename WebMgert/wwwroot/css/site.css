@@ -1469,7 +1469,9 @@ div.section-header1:hover::before {
 .products-modern-grid {
     display: grid;
     grid-template-columns: repeat(4, minmax(0, 1fr));
-    gap: 18px;
+    grid-auto-rows: auto;
+    align-items: stretch;
+    gap: 22px 18px;
     width: 100%;
 }
 
@@ -1493,7 +1495,6 @@ div.section-header1:hover::before {
     overflow: hidden;
     opacity: 0;
     transform: translateY(20px);
-    min-height: 100%;
 }
 
 .product-modern-item.is-revealed {
@@ -1564,8 +1565,9 @@ div.section-header1:hover::before {
     letter-spacing: 0.01em;
     min-height: 2.7em;
     display: flex;
-    align-items: center;
+    align-items: flex-start;
     justify-content: center;
+    overflow-wrap: anywhere;
 }
 
 /* Brand Logos Scrolling Section */
