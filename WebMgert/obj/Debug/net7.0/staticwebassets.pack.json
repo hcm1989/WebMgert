@@ -17,22 +17,6 @@
       "PackagePath": "staticwebassets\\favicon.ico"
     },
     {
-      "Id": "D:\\JetBrains\\RiderProjects\\WebMgert\\WebMgert\\wwwroot\\images\\Logo_MGERT512x512.png",
-      "PackagePath": "staticwebassets\\images\\Logo_MGERT512x512.png"
-    },
-    {
-      "Id": "D:\\JetBrains\\RiderProjects\\WebMgert\\WebMgert\\wwwroot\\images\\Logo_MGERT512x512_1.png",
-      "PackagePath": "staticwebassets\\images\\Logo_MGERT512x512_1.png"
-    },
-    {
-      "Id": "D:\\JetBrains\\RiderProjects\\WebMgert\\WebMgert\\wwwroot\\images\\Logo_MGERT_test.png",
-      "PackagePath": "staticwebassets\\images\\Logo_MGERT_test.png"
-    },
-    {
-      "Id": "D:\\JetBrains\\RiderProjects\\WebMgert\\WebMgert\\wwwroot\\images\\acrylic.png",
-      "PackagePath": "staticwebassets\\images\\acrylic.png"
-    },
-    {
       "Id": "D:\\JetBrains\\RiderProjects\\WebMgert\\WebMgert\\wwwroot\\images\\acrylic.webp",
       "PackagePath": "staticwebassets\\images\\acrylic.webp"
     },
@@ -61,12 +45,36 @@
       "PackagePath": "staticwebassets\\images\\bar-cutting.webp"
     },
     {
-      "Id": "D:\\JetBrains\\RiderProjects\\WebMgert\\WebMgert\\wwwroot\\images\\bar_cutting.png",
-      "PackagePath": "staticwebassets\\images\\bar_cutting.png"
+      "Id": "D:\\JetBrains\\RiderProjects\\WebMgert\\WebMgert\\wwwroot\\images\\certificados_2025\\Certificado Hager system partner 2025.pdf",
+      "PackagePath": "staticwebassets\\images\\certificados_2025\\Certificado Hager system partner 2025.pdf"
     },
     {
-      "Id": "D:\\JetBrains\\RiderProjects\\WebMgert\\WebMgert\\wwwroot\\images\\electrical painel_certification.png",
-      "PackagePath": "staticwebassets\\images\\electrical painel_certification.png"
+      "Id": "D:\\JetBrains\\RiderProjects\\WebMgert\\WebMgert\\wwwroot\\images\\certificados_2025\\Certificado legrand 2026.pdf",
+      "PackagePath": "staticwebassets\\images\\certificados_2025\\Certificado legrand 2026.pdf"
+    },
+    {
+      "Id": "D:\\JetBrains\\RiderProjects\\WebMgert\\WebMgert\\wwwroot\\images\\certificados_2025\\Certified FQ_Prisma 2020-Mgert.pdf",
+      "PackagePath": "staticwebassets\\images\\certificados_2025\\Certified FQ_Prisma 2020-Mgert.pdf"
+    },
+    {
+      "Id": "D:\\JetBrains\\RiderProjects\\WebMgert\\WebMgert\\wwwroot\\images\\certificados_2025\\MGERT DeclaraçãoABB.pdf",
+      "PackagePath": "staticwebassets\\images\\certificados_2025\\MGERT DeclaraçãoABB.pdf"
+    },
+    {
+      "Id": "D:\\JetBrains\\RiderProjects\\WebMgert\\WebMgert\\wwwroot\\images\\certificados_2025\\previews\\Certificado Hager system partner 2025.webp",
+      "PackagePath": "staticwebassets\\images\\certificados_2025\\previews\\Certificado Hager system partner 2025.webp"
+    },
+    {
+      "Id": "D:\\JetBrains\\RiderProjects\\WebMgert\\WebMgert\\wwwroot\\images\\certificados_2025\\previews\\Certificado legrand 2026.webp",
+      "PackagePath": "staticwebassets\\images\\certificados_2025\\previews\\Certificado legrand 2026.webp"
+    },
+    {
+      "Id": "D:\\JetBrains\\RiderProjects\\WebMgert\\WebMgert\\wwwroot\\images\\certificados_2025\\previews\\Certified FQ_Prisma 2020-Mgert.webp",
+      "PackagePath": "staticwebassets\\images\\certificados_2025\\previews\\Certified FQ_Prisma 2020-Mgert.webp"
+    },
+    {
+      "Id": "D:\\JetBrains\\RiderProjects\\WebMgert\\WebMgert\\wwwroot\\images\\certificados_2025\\previews\\MGERT DeclaraçãoABB.webp",
+      "PackagePath": "staticwebassets\\images\\certificados_2025\\previews\\MGERT DeclaraçãoABB.webp"
     },
     {
       "Id": "D:\\JetBrains\\RiderProjects\\WebMgert\\WebMgert\\wwwroot\\images\\electrical-painel.webp",
@@ -75,14 +83,6 @@
     {
       "Id": "D:\\JetBrains\\RiderProjects\\WebMgert\\WebMgert\\wwwroot\\images\\gutter-din-cutting.webp",
       "PackagePath": "staticwebassets\\images\\gutter-din-cutting.webp"
-    },
-    {
-      "Id": "D:\\JetBrains\\RiderProjects\\WebMgert\\WebMgert\\wwwroot\\images\\gutter_din _cutting.png",
-      "PackagePath": "staticwebassets\\images\\gutter_din _cutting.png"
-    },
-    {
-      "Id": "D:\\JetBrains\\RiderProjects\\WebMgert\\WebMgert\\wwwroot\\images\\linergy.png",
-      "PackagePath": "staticwebassets\\images\\linergy.png"
     },
     {
       "Id": "D:\\JetBrains\\RiderProjects\\WebMgert\\WebMgert\\wwwroot\\images\\linergy.webp",
@@ -129,10 +129,6 @@
       "PackagePath": "staticwebassets\\images\\logo\\schneider.png"
     },
     {
-      "Id": "D:\\JetBrains\\RiderProjects\\WebMgert\\WebMgert\\wwwroot\\images\\logo\\schneider_1.png",
-      "PackagePath": "staticwebassets\\images\\logo\\schneider_1.png"
-    },
-    {
       "Id": "D:\\JetBrains\\RiderProjects\\WebMgert\\WebMgert\\wwwroot\\images\\logo\\socomec.png",
       "PackagePath": "staticwebassets\\images\\logo\\socomec.png"
     },
@@ -143,14 +139,6 @@
     {
       "Id": "D:\\JetBrains\\RiderProjects\\WebMgert\\WebMgert\\wwwroot\\images\\print-weidmuller.webp",
       "PackagePath": "staticwebassets\\images\\print-weidmuller.webp"
-    },
-    {
-      "Id": "D:\\JetBrains\\RiderProjects\\WebMgert\\WebMgert\\wwwroot\\images\\print_id_terminals.png",
-      "PackagePath": "staticwebassets\\images\\print_id_terminals.png"
-    },
-    {
-      "Id": "D:\\JetBrains\\RiderProjects\\WebMgert\\WebMgert\\wwwroot\\images\\print_weidmuller.png",
-      "PackagePath": "staticwebassets\\images\\print_weidmuller.png"
     },
     {
       "Id": "D:\\JetBrains\\RiderProjects\\WebMgert\\WebMgert\\wwwroot\\images\\service\\automacao\\186436e7-1e4e-41e2-be3e-e0cc7a49dc40.jpeg",
@@ -565,6 +553,70 @@
       "PackagePath": "staticwebassets\\images\\service\\mt\\IMG_20230412_130136.jpg"
     },
     {
+      "Id": "D:\\JetBrains\\RiderProjects\\WebMgert\\WebMgert\\wwwroot\\images\\service\\mt\\Image 2026-12-15 at 16.56.44.jpeg",
+      "PackagePath": "staticwebassets\\images\\service\\mt\\Image 2026-12-15 at 16.56.44.jpeg"
+    },
+    {
+      "Id": "D:\\JetBrains\\RiderProjects\\WebMgert\\WebMgert\\wwwroot\\images\\service\\mt\\Image 2026-12-15 at 16.57.04 (1).jpeg",
+      "PackagePath": "staticwebassets\\images\\service\\mt\\Image 2026-12-15 at 16.57.04 (1).jpeg"
+    },
+    {
+      "Id": "D:\\JetBrains\\RiderProjects\\WebMgert\\WebMgert\\wwwroot\\images\\service\\mt\\Image 2026-12-15 at 16.57.04.jpeg",
+      "PackagePath": "staticwebassets\\images\\service\\mt\\Image 2026-12-15 at 16.57.04.jpeg"
+    },
+    {
+      "Id": "D:\\JetBrains\\RiderProjects\\WebMgert\\WebMgert\\wwwroot\\images\\service\\mt\\Image 2026-12-15 at 16.58.23.jpeg",
+      "PackagePath": "staticwebassets\\images\\service\\mt\\Image 2026-12-15 at 16.58.23.jpeg"
+    },
+    {
+      "Id": "D:\\JetBrains\\RiderProjects\\WebMgert\\WebMgert\\wwwroot\\images\\service\\mt\\Image 2026-12-15 at 16.59.41 (1).jpeg",
+      "PackagePath": "staticwebassets\\images\\service\\mt\\Image 2026-12-15 at 16.59.41 (1).jpeg"
+    },
+    {
+      "Id": "D:\\JetBrains\\RiderProjects\\WebMgert\\WebMgert\\wwwroot\\images\\service\\mt\\Image 2026-12-15 at 16.59.41.jpeg",
+      "PackagePath": "staticwebassets\\images\\service\\mt\\Image 2026-12-15 at 16.59.41.jpeg"
+    },
+    {
+      "Id": "D:\\JetBrains\\RiderProjects\\WebMgert\\WebMgert\\wwwroot\\images\\service\\mt\\Image 2026-12-15 at 17.00.30 (1).jpeg",
+      "PackagePath": "staticwebassets\\images\\service\\mt\\Image 2026-12-15 at 17.00.30 (1).jpeg"
+    },
+    {
+      "Id": "D:\\JetBrains\\RiderProjects\\WebMgert\\WebMgert\\wwwroot\\images\\service\\mt\\Image 2026-12-15 at 17.00.30.jpeg",
+      "PackagePath": "staticwebassets\\images\\service\\mt\\Image 2026-12-15 at 17.00.30.jpeg"
+    },
+    {
+      "Id": "D:\\JetBrains\\RiderProjects\\WebMgert\\WebMgert\\wwwroot\\images\\service\\mt\\Image 2026-12-15 at 17.01.21.jpeg",
+      "PackagePath": "staticwebassets\\images\\service\\mt\\Image 2026-12-15 at 17.01.21.jpeg"
+    },
+    {
+      "Id": "D:\\JetBrains\\RiderProjects\\WebMgert\\WebMgert\\wwwroot\\images\\service\\mt\\Image 2026-12-15 at 17.01.22.jpeg",
+      "PackagePath": "staticwebassets\\images\\service\\mt\\Image 2026-12-15 at 17.01.22.jpeg"
+    },
+    {
+      "Id": "D:\\JetBrains\\RiderProjects\\WebMgert\\WebMgert\\wwwroot\\images\\service\\mt\\Image 2026-12-15 at 17.09.39 (1).jpeg",
+      "PackagePath": "staticwebassets\\images\\service\\mt\\Image 2026-12-15 at 17.09.39 (1).jpeg"
+    },
+    {
+      "Id": "D:\\JetBrains\\RiderProjects\\WebMgert\\WebMgert\\wwwroot\\images\\service\\mt\\Image 2026-12-15 at 17.12.09.jpeg",
+      "PackagePath": "staticwebassets\\images\\service\\mt\\Image 2026-12-15 at 17.12.09.jpeg"
+    },
+    {
+      "Id": "D:\\JetBrains\\RiderProjects\\WebMgert\\WebMgert\\wwwroot\\images\\service\\mt\\Image 2026-12-15 at 17.12.54.jpeg",
+      "PackagePath": "staticwebassets\\images\\service\\mt\\Image 2026-12-15 at 17.12.54.jpeg"
+    },
+    {
+      "Id": "D:\\JetBrains\\RiderProjects\\WebMgert\\WebMgert\\wwwroot\\images\\service\\mt\\Image 2026-12-15 at 17.13.38 (1).jpeg",
+      "PackagePath": "staticwebassets\\images\\service\\mt\\Image 2026-12-15 at 17.13.38 (1).jpeg"
+    },
+    {
+      "Id": "D:\\JetBrains\\RiderProjects\\WebMgert\\WebMgert\\wwwroot\\images\\service\\mt\\Image 2026-12-15 at 17.13.38.jpeg",
+      "PackagePath": "staticwebassets\\images\\service\\mt\\Image 2026-12-15 at 17.13.38.jpeg"
+    },
+    {
+      "Id": "D:\\JetBrains\\RiderProjects\\WebMgert\\WebMgert\\wwwroot\\images\\service\\mt\\Image 2026-12-15 at 17.18.18.jpeg",
+      "PackagePath": "staticwebassets\\images\\service\\mt\\Image 2026-12-15 at 17.18.18.jpeg"
+    },
+    {
       "Id": "D:\\JetBrains\\RiderProjects\\WebMgert\\WebMgert\\wwwroot\\images\\service\\mt\\PT duplo 800kVA.jpg",
       "PackagePath": "staticwebassets\\images\\service\\mt\\PT duplo 800kVA.jpg"
     },
@@ -627,6 +679,10 @@
     {
       "Id": "D:\\JetBrains\\RiderProjects\\WebMgert\\WebMgert\\wwwroot\\images\\service\\pimenteiros\\IMG_20230104_151652.jpg",
       "PackagePath": "staticwebassets\\images\\service\\pimenteiros\\IMG_20230104_151652.jpg"
+    },
+    {
+      "Id": "D:\\JetBrains\\RiderProjects\\WebMgert\\WebMgert\\wwwroot\\images\\service\\pimenteiros\\Image 2026-12-15 at 16.58.24.jpeg",
+      "PackagePath": "staticwebassets\\images\\service\\pimenteiros\\Image 2026-12-15 at 16.58.24.jpeg"
     },
     {
       "Id": "D:\\JetBrains\\RiderProjects\\WebMgert\\WebMgert\\wwwroot\\images\\service\\pimenteiros\\pimenteiro.jpg",
@@ -737,12 +793,660 @@
       "PackagePath": "staticwebassets\\images\\service\\qgbt\\qgbt.jpg"
     },
     {
-      "Id": "D:\\JetBrains\\RiderProjects\\WebMgert\\WebMgert\\wwwroot\\images\\sinopticos-led.webp",
-      "PackagePath": "staticwebassets\\images\\sinopticos-led.webp"
+      "Id": "D:\\JetBrains\\RiderProjects\\WebMgert\\WebMgert\\wwwroot\\images\\service\\thumbs\\automacao\\186436e7-1e4e-41e2-be3e-e0cc7a49dc40.webp",
+      "PackagePath": "staticwebassets\\images\\service\\thumbs\\automacao\\186436e7-1e4e-41e2-be3e-e0cc7a49dc40.webp"
     },
     {
-      "Id": "D:\\JetBrains\\RiderProjects\\WebMgert\\WebMgert\\wwwroot\\images\\sinopticos_led.png",
-      "PackagePath": "staticwebassets\\images\\sinopticos_led.png"
+      "Id": "D:\\JetBrains\\RiderProjects\\WebMgert\\WebMgert\\wwwroot\\images\\service\\thumbs\\automacao\\20170110_140309.webp",
+      "PackagePath": "staticwebassets\\images\\service\\thumbs\\automacao\\20170110_140309.webp"
+    },
+    {
+      "Id": "D:\\JetBrains\\RiderProjects\\WebMgert\\WebMgert\\wwwroot\\images\\service\\thumbs\\automacao\\20170111_095606.webp",
+      "PackagePath": "staticwebassets\\images\\service\\thumbs\\automacao\\20170111_095606.webp"
+    },
+    {
+      "Id": "D:\\JetBrains\\RiderProjects\\WebMgert\\WebMgert\\wwwroot\\images\\service\\thumbs\\automacao\\20170111_102514.webp",
+      "PackagePath": "staticwebassets\\images\\service\\thumbs\\automacao\\20170111_102514.webp"
+    },
+    {
+      "Id": "D:\\JetBrains\\RiderProjects\\WebMgert\\WebMgert\\wwwroot\\images\\service\\thumbs\\automacao\\20170111_102518.webp",
+      "PackagePath": "staticwebassets\\images\\service\\thumbs\\automacao\\20170111_102518.webp"
+    },
+    {
+      "Id": "D:\\JetBrains\\RiderProjects\\WebMgert\\WebMgert\\wwwroot\\images\\service\\thumbs\\automacao\\20170111_102556.webp",
+      "PackagePath": "staticwebassets\\images\\service\\thumbs\\automacao\\20170111_102556.webp"
+    },
+    {
+      "Id": "D:\\JetBrains\\RiderProjects\\WebMgert\\WebMgert\\wwwroot\\images\\service\\thumbs\\automacao\\20180412_102221.webp",
+      "PackagePath": "staticwebassets\\images\\service\\thumbs\\automacao\\20180412_102221.webp"
+    },
+    {
+      "Id": "D:\\JetBrains\\RiderProjects\\WebMgert\\WebMgert\\wwwroot\\images\\service\\thumbs\\automacao\\20180412_102256.webp",
+      "PackagePath": "staticwebassets\\images\\service\\thumbs\\automacao\\20180412_102256.webp"
+    },
+    {
+      "Id": "D:\\JetBrains\\RiderProjects\\WebMgert\\WebMgert\\wwwroot\\images\\service\\thumbs\\automacao\\20180412_102313.webp",
+      "PackagePath": "staticwebassets\\images\\service\\thumbs\\automacao\\20180412_102313.webp"
+    },
+    {
+      "Id": "D:\\JetBrains\\RiderProjects\\WebMgert\\WebMgert\\wwwroot\\images\\service\\thumbs\\automacao\\20180412_102358.webp",
+      "PackagePath": "staticwebassets\\images\\service\\thumbs\\automacao\\20180412_102358.webp"
+    },
+    {
+      "Id": "D:\\JetBrains\\RiderProjects\\WebMgert\\WebMgert\\wwwroot\\images\\service\\thumbs\\automacao\\20180412_102409.webp",
+      "PackagePath": "staticwebassets\\images\\service\\thumbs\\automacao\\20180412_102409.webp"
+    },
+    {
+      "Id": "D:\\JetBrains\\RiderProjects\\WebMgert\\WebMgert\\wwwroot\\images\\service\\thumbs\\automacao\\20180412_102416.webp",
+      "PackagePath": "staticwebassets\\images\\service\\thumbs\\automacao\\20180412_102416.webp"
+    },
+    {
+      "Id": "D:\\JetBrains\\RiderProjects\\WebMgert\\WebMgert\\wwwroot\\images\\service\\thumbs\\automacao\\20180412_195148.webp",
+      "PackagePath": "staticwebassets\\images\\service\\thumbs\\automacao\\20180412_195148.webp"
+    },
+    {
+      "Id": "D:\\JetBrains\\RiderProjects\\WebMgert\\WebMgert\\wwwroot\\images\\service\\thumbs\\automacao\\4eacc065-2592-4e84-847b-ec9c34a6919a.webp",
+      "PackagePath": "staticwebassets\\images\\service\\thumbs\\automacao\\4eacc065-2592-4e84-847b-ec9c34a6919a.webp"
+    },
+    {
+      "Id": "D:\\JetBrains\\RiderProjects\\WebMgert\\WebMgert\\wwwroot\\images\\service\\thumbs\\automacao\\7bd2e9b6-94fb-467f-b0ce-2b40f5bb32ff.webp",
+      "PackagePath": "staticwebassets\\images\\service\\thumbs\\automacao\\7bd2e9b6-94fb-467f-b0ce-2b40f5bb32ff.webp"
+    },
+    {
+      "Id": "D:\\JetBrains\\RiderProjects\\WebMgert\\WebMgert\\wwwroot\\images\\service\\thumbs\\automacao\\84b11ba9-b216-457c-9dbd-9e6770e98841.webp",
+      "PackagePath": "staticwebassets\\images\\service\\thumbs\\automacao\\84b11ba9-b216-457c-9dbd-9e6770e98841.webp"
+    },
+    {
+      "Id": "D:\\JetBrains\\RiderProjects\\WebMgert\\WebMgert\\wwwroot\\images\\service\\thumbs\\automacao\\IMG20240119170229.webp",
+      "PackagePath": "staticwebassets\\images\\service\\thumbs\\automacao\\IMG20240119170229.webp"
+    },
+    {
+      "Id": "D:\\JetBrains\\RiderProjects\\WebMgert\\WebMgert\\wwwroot\\images\\service\\thumbs\\automacao\\IMG20240119170524.webp",
+      "PackagePath": "staticwebassets\\images\\service\\thumbs\\automacao\\IMG20240119170524.webp"
+    },
+    {
+      "Id": "D:\\JetBrains\\RiderProjects\\WebMgert\\WebMgert\\wwwroot\\images\\service\\thumbs\\automacao\\IMG20240715120112.webp",
+      "PackagePath": "staticwebassets\\images\\service\\thumbs\\automacao\\IMG20240715120112.webp"
+    },
+    {
+      "Id": "D:\\JetBrains\\RiderProjects\\WebMgert\\WebMgert\\wwwroot\\images\\service\\thumbs\\automacao\\IMG20240715120143.webp",
+      "PackagePath": "staticwebassets\\images\\service\\thumbs\\automacao\\IMG20240715120143.webp"
+    },
+    {
+      "Id": "D:\\JetBrains\\RiderProjects\\WebMgert\\WebMgert\\wwwroot\\images\\service\\thumbs\\automacao\\IMG20240715121453.webp",
+      "PackagePath": "staticwebassets\\images\\service\\thumbs\\automacao\\IMG20240715121453.webp"
+    },
+    {
+      "Id": "D:\\JetBrains\\RiderProjects\\WebMgert\\WebMgert\\wwwroot\\images\\service\\thumbs\\automacao\\IMG20240719122817.webp",
+      "PackagePath": "staticwebassets\\images\\service\\thumbs\\automacao\\IMG20240719122817.webp"
+    },
+    {
+      "Id": "D:\\JetBrains\\RiderProjects\\WebMgert\\WebMgert\\wwwroot\\images\\service\\thumbs\\automacao\\IMG20240827145933.webp",
+      "PackagePath": "staticwebassets\\images\\service\\thumbs\\automacao\\IMG20240827145933.webp"
+    },
+    {
+      "Id": "D:\\JetBrains\\RiderProjects\\WebMgert\\WebMgert\\wwwroot\\images\\service\\thumbs\\automacao\\IMG20240827145935.webp",
+      "PackagePath": "staticwebassets\\images\\service\\thumbs\\automacao\\IMG20240827145935.webp"
+    },
+    {
+      "Id": "D:\\JetBrains\\RiderProjects\\WebMgert\\WebMgert\\wwwroot\\images\\service\\thumbs\\automacao\\IMG20260819161043.webp",
+      "PackagePath": "staticwebassets\\images\\service\\thumbs\\automacao\\IMG20260819161043.webp"
+    },
+    {
+      "Id": "D:\\JetBrains\\RiderProjects\\WebMgert\\WebMgert\\wwwroot\\images\\service\\thumbs\\automacao\\IMG20260819161935.webp",
+      "PackagePath": "staticwebassets\\images\\service\\thumbs\\automacao\\IMG20260819161935.webp"
+    },
+    {
+      "Id": "D:\\JetBrains\\RiderProjects\\WebMgert\\WebMgert\\wwwroot\\images\\service\\thumbs\\automacao\\IMG20261120145235.webp",
+      "PackagePath": "staticwebassets\\images\\service\\thumbs\\automacao\\IMG20261120145235.webp"
+    },
+    {
+      "Id": "D:\\JetBrains\\RiderProjects\\WebMgert\\WebMgert\\wwwroot\\images\\service\\thumbs\\automacao\\IMG_20190712_194453.webp",
+      "PackagePath": "staticwebassets\\images\\service\\thumbs\\automacao\\IMG_20190712_194453.webp"
+    },
+    {
+      "Id": "D:\\JetBrains\\RiderProjects\\WebMgert\\WebMgert\\wwwroot\\images\\service\\thumbs\\automacao\\IMG_20190712_194516.webp",
+      "PackagePath": "staticwebassets\\images\\service\\thumbs\\automacao\\IMG_20190712_194516.webp"
+    },
+    {
+      "Id": "D:\\JetBrains\\RiderProjects\\WebMgert\\WebMgert\\wwwroot\\images\\service\\thumbs\\automacao\\IMG_20190731_100945.webp",
+      "PackagePath": "staticwebassets\\images\\service\\thumbs\\automacao\\IMG_20190731_100945.webp"
+    },
+    {
+      "Id": "D:\\JetBrains\\RiderProjects\\WebMgert\\WebMgert\\wwwroot\\images\\service\\thumbs\\automacao\\IMG_20190731_101047.webp",
+      "PackagePath": "staticwebassets\\images\\service\\thumbs\\automacao\\IMG_20190731_101047.webp"
+    },
+    {
+      "Id": "D:\\JetBrains\\RiderProjects\\WebMgert\\WebMgert\\wwwroot\\images\\service\\thumbs\\automacao\\IMG_20211112_122409.webp",
+      "PackagePath": "staticwebassets\\images\\service\\thumbs\\automacao\\IMG_20211112_122409.webp"
+    },
+    {
+      "Id": "D:\\JetBrains\\RiderProjects\\WebMgert\\WebMgert\\wwwroot\\images\\service\\thumbs\\automacao\\IMG_20211112_122421.webp",
+      "PackagePath": "staticwebassets\\images\\service\\thumbs\\automacao\\IMG_20211112_122421.webp"
+    },
+    {
+      "Id": "D:\\JetBrains\\RiderProjects\\WebMgert\\WebMgert\\wwwroot\\images\\service\\thumbs\\automacao\\IMG_20211112_122521.webp",
+      "PackagePath": "staticwebassets\\images\\service\\thumbs\\automacao\\IMG_20211112_122521.webp"
+    },
+    {
+      "Id": "D:\\JetBrains\\RiderProjects\\WebMgert\\WebMgert\\wwwroot\\images\\service\\thumbs\\automacao\\WhatsApp Image 2021-06-04 at 10.57.06 (4).webp",
+      "PackagePath": "staticwebassets\\images\\service\\thumbs\\automacao\\WhatsApp Image 2021-06-04 at 10.57.06 (4).webp"
+    },
+    {
+      "Id": "D:\\JetBrains\\RiderProjects\\WebMgert\\WebMgert\\wwwroot\\images\\service\\thumbs\\automacao\\WhatsApp Image 2021-06-04 at 10.57.06 (5).webp",
+      "PackagePath": "staticwebassets\\images\\service\\thumbs\\automacao\\WhatsApp Image 2021-06-04 at 10.57.06 (5).webp"
+    },
+    {
+      "Id": "D:\\JetBrains\\RiderProjects\\WebMgert\\WebMgert\\wwwroot\\images\\service\\thumbs\\automacao\\WhatsApp Image 2021-06-04 at 10.57.06 (6).webp",
+      "PackagePath": "staticwebassets\\images\\service\\thumbs\\automacao\\WhatsApp Image 2021-06-04 at 10.57.06 (6).webp"
+    },
+    {
+      "Id": "D:\\JetBrains\\RiderProjects\\WebMgert\\WebMgert\\wwwroot\\images\\service\\thumbs\\automacao\\f4286970-a48e-4772-8f2a-c8807966e90a.webp",
+      "PackagePath": "staticwebassets\\images\\service\\thumbs\\automacao\\f4286970-a48e-4772-8f2a-c8807966e90a.webp"
+    },
+    {
+      "Id": "D:\\JetBrains\\RiderProjects\\WebMgert\\WebMgert\\wwwroot\\images\\service\\thumbs\\automacao\\tension_low_1.webp",
+      "PackagePath": "staticwebassets\\images\\service\\thumbs\\automacao\\tension_low_1.webp"
+    },
+    {
+      "Id": "D:\\JetBrains\\RiderProjects\\WebMgert\\WebMgert\\wwwroot\\images\\service\\thumbs\\avacs\\IMG20230808154731.webp",
+      "PackagePath": "staticwebassets\\images\\service\\thumbs\\avacs\\IMG20230808154731.webp"
+    },
+    {
+      "Id": "D:\\JetBrains\\RiderProjects\\WebMgert\\WebMgert\\wwwroot\\images\\service\\thumbs\\avacs\\IMG20230808155303.webp",
+      "PackagePath": "staticwebassets\\images\\service\\thumbs\\avacs\\IMG20230808155303.webp"
+    },
+    {
+      "Id": "D:\\JetBrains\\RiderProjects\\WebMgert\\WebMgert\\wwwroot\\images\\service\\thumbs\\avacs\\IMG20231031152625.webp",
+      "PackagePath": "staticwebassets\\images\\service\\thumbs\\avacs\\IMG20231031152625.webp"
+    },
+    {
+      "Id": "D:\\JetBrains\\RiderProjects\\WebMgert\\WebMgert\\wwwroot\\images\\service\\thumbs\\avacs\\IMG20231115112912.webp",
+      "PackagePath": "staticwebassets\\images\\service\\thumbs\\avacs\\IMG20231115112912.webp"
+    },
+    {
+      "Id": "D:\\JetBrains\\RiderProjects\\WebMgert\\WebMgert\\wwwroot\\images\\service\\thumbs\\avacs\\IMG20231115112952.webp",
+      "PackagePath": "staticwebassets\\images\\service\\thumbs\\avacs\\IMG20231115112952.webp"
+    },
+    {
+      "Id": "D:\\JetBrains\\RiderProjects\\WebMgert\\WebMgert\\wwwroot\\images\\service\\thumbs\\avacs\\IMG20231205102746.webp",
+      "PackagePath": "staticwebassets\\images\\service\\thumbs\\avacs\\IMG20231205102746.webp"
+    },
+    {
+      "Id": "D:\\JetBrains\\RiderProjects\\WebMgert\\WebMgert\\wwwroot\\images\\service\\thumbs\\avacs\\IMG20231205102753.webp",
+      "PackagePath": "staticwebassets\\images\\service\\thumbs\\avacs\\IMG20231205102753.webp"
+    },
+    {
+      "Id": "D:\\JetBrains\\RiderProjects\\WebMgert\\WebMgert\\wwwroot\\images\\service\\thumbs\\avacs\\IMG20231205102758.webp",
+      "PackagePath": "staticwebassets\\images\\service\\thumbs\\avacs\\IMG20231205102758.webp"
+    },
+    {
+      "Id": "D:\\JetBrains\\RiderProjects\\WebMgert\\WebMgert\\wwwroot\\images\\service\\thumbs\\avacs\\IMG20231219164429.webp",
+      "PackagePath": "staticwebassets\\images\\service\\thumbs\\avacs\\IMG20231219164429.webp"
+    },
+    {
+      "Id": "D:\\JetBrains\\RiderProjects\\WebMgert\\WebMgert\\wwwroot\\images\\service\\thumbs\\avacs\\IMG20240315124208.webp",
+      "PackagePath": "staticwebassets\\images\\service\\thumbs\\avacs\\IMG20240315124208.webp"
+    },
+    {
+      "Id": "D:\\JetBrains\\RiderProjects\\WebMgert\\WebMgert\\wwwroot\\images\\service\\thumbs\\avacs\\IMG20240315124605.webp",
+      "PackagePath": "staticwebassets\\images\\service\\thumbs\\avacs\\IMG20240315124605.webp"
+    },
+    {
+      "Id": "D:\\JetBrains\\RiderProjects\\WebMgert\\WebMgert\\wwwroot\\images\\service\\thumbs\\avacs\\IMG20241011145306.webp",
+      "PackagePath": "staticwebassets\\images\\service\\thumbs\\avacs\\IMG20241011145306.webp"
+    },
+    {
+      "Id": "D:\\JetBrains\\RiderProjects\\WebMgert\\WebMgert\\wwwroot\\images\\service\\thumbs\\avacs\\IMG20241011145530.webp",
+      "PackagePath": "staticwebassets\\images\\service\\thumbs\\avacs\\IMG20241011145530.webp"
+    },
+    {
+      "Id": "D:\\JetBrains\\RiderProjects\\WebMgert\\WebMgert\\wwwroot\\images\\service\\thumbs\\avacs\\IMG20250131093129.webp",
+      "PackagePath": "staticwebassets\\images\\service\\thumbs\\avacs\\IMG20250131093129.webp"
+    },
+    {
+      "Id": "D:\\JetBrains\\RiderProjects\\WebMgert\\WebMgert\\wwwroot\\images\\service\\thumbs\\avacs\\IMG20250131103211.webp",
+      "PackagePath": "staticwebassets\\images\\service\\thumbs\\avacs\\IMG20250131103211.webp"
+    },
+    {
+      "Id": "D:\\JetBrains\\RiderProjects\\WebMgert\\WebMgert\\wwwroot\\images\\service\\thumbs\\avacs\\IMG20250415105839.webp",
+      "PackagePath": "staticwebassets\\images\\service\\thumbs\\avacs\\IMG20250415105839.webp"
+    },
+    {
+      "Id": "D:\\JetBrains\\RiderProjects\\WebMgert\\WebMgert\\wwwroot\\images\\service\\thumbs\\avacs\\IMG20250415110207.webp",
+      "PackagePath": "staticwebassets\\images\\service\\thumbs\\avacs\\IMG20250415110207.webp"
+    },
+    {
+      "Id": "D:\\JetBrains\\RiderProjects\\WebMgert\\WebMgert\\wwwroot\\images\\service\\thumbs\\avacs\\IMG20250415123308.webp",
+      "PackagePath": "staticwebassets\\images\\service\\thumbs\\avacs\\IMG20250415123308.webp"
+    },
+    {
+      "Id": "D:\\JetBrains\\RiderProjects\\WebMgert\\WebMgert\\wwwroot\\images\\service\\thumbs\\avacs\\IMG20250415123440.webp",
+      "PackagePath": "staticwebassets\\images\\service\\thumbs\\avacs\\IMG20250415123440.webp"
+    },
+    {
+      "Id": "D:\\JetBrains\\RiderProjects\\WebMgert\\WebMgert\\wwwroot\\images\\service\\thumbs\\avacs\\IMG20250718151012.webp",
+      "PackagePath": "staticwebassets\\images\\service\\thumbs\\avacs\\IMG20250718151012.webp"
+    },
+    {
+      "Id": "D:\\JetBrains\\RiderProjects\\WebMgert\\WebMgert\\wwwroot\\images\\service\\thumbs\\avacs\\IMG20250718151051.webp",
+      "PackagePath": "staticwebassets\\images\\service\\thumbs\\avacs\\IMG20250718151051.webp"
+    },
+    {
+      "Id": "D:\\JetBrains\\RiderProjects\\WebMgert\\WebMgert\\wwwroot\\images\\service\\thumbs\\avacs\\IMG20251219161432.webp",
+      "PackagePath": "staticwebassets\\images\\service\\thumbs\\avacs\\IMG20251219161432.webp"
+    },
+    {
+      "Id": "D:\\JetBrains\\RiderProjects\\WebMgert\\WebMgert\\wwwroot\\images\\service\\thumbs\\avacs\\IMG20251219161557.webp",
+      "PackagePath": "staticwebassets\\images\\service\\thumbs\\avacs\\IMG20251219161557.webp"
+    },
+    {
+      "Id": "D:\\JetBrains\\RiderProjects\\WebMgert\\WebMgert\\wwwroot\\images\\service\\thumbs\\avacs\\IMG20260226161539.webp",
+      "PackagePath": "staticwebassets\\images\\service\\thumbs\\avacs\\IMG20260226161539.webp"
+    },
+    {
+      "Id": "D:\\JetBrains\\RiderProjects\\WebMgert\\WebMgert\\wwwroot\\images\\service\\thumbs\\avacs\\IMG20260226161827.webp",
+      "PackagePath": "staticwebassets\\images\\service\\thumbs\\avacs\\IMG20260226161827.webp"
+    },
+    {
+      "Id": "D:\\JetBrains\\RiderProjects\\WebMgert\\WebMgert\\wwwroot\\images\\service\\thumbs\\avacs\\IMG20260303131445.webp",
+      "PackagePath": "staticwebassets\\images\\service\\thumbs\\avacs\\IMG20260303131445.webp"
+    },
+    {
+      "Id": "D:\\JetBrains\\RiderProjects\\WebMgert\\WebMgert\\wwwroot\\images\\service\\thumbs\\avacs\\IMG20260303131708.webp",
+      "PackagePath": "staticwebassets\\images\\service\\thumbs\\avacs\\IMG20260303131708.webp"
+    },
+    {
+      "Id": "D:\\JetBrains\\RiderProjects\\WebMgert\\WebMgert\\wwwroot\\images\\service\\thumbs\\avacs\\IMG20260804154322.webp",
+      "PackagePath": "staticwebassets\\images\\service\\thumbs\\avacs\\IMG20260804154322.webp"
+    },
+    {
+      "Id": "D:\\JetBrains\\RiderProjects\\WebMgert\\WebMgert\\wwwroot\\images\\service\\thumbs\\avacs\\IMG20260804155028.webp",
+      "PackagePath": "staticwebassets\\images\\service\\thumbs\\avacs\\IMG20260804155028.webp"
+    },
+    {
+      "Id": "D:\\JetBrains\\RiderProjects\\WebMgert\\WebMgert\\wwwroot\\images\\service\\thumbs\\avacs\\avac.webp",
+      "PackagePath": "staticwebassets\\images\\service\\thumbs\\avacs\\avac.webp"
+    },
+    {
+      "Id": "D:\\JetBrains\\RiderProjects\\WebMgert\\WebMgert\\wwwroot\\images\\service\\thumbs\\avacs\\c5f753da-d15c-42a4-8101-bef45d9449f9.webp",
+      "PackagePath": "staticwebassets\\images\\service\\thumbs\\avacs\\c5f753da-d15c-42a4-8101-bef45d9449f9.webp"
+    },
+    {
+      "Id": "D:\\JetBrains\\RiderProjects\\WebMgert\\WebMgert\\wwwroot\\images\\service\\thumbs\\baixa_tensao\\20170503_151153.webp",
+      "PackagePath": "staticwebassets\\images\\service\\thumbs\\baixa_tensao\\20170503_151153.webp"
+    },
+    {
+      "Id": "D:\\JetBrains\\RiderProjects\\WebMgert\\WebMgert\\wwwroot\\images\\service\\thumbs\\baixa_tensao\\IMG20240103160521.webp",
+      "PackagePath": "staticwebassets\\images\\service\\thumbs\\baixa_tensao\\IMG20240103160521.webp"
+    },
+    {
+      "Id": "D:\\JetBrains\\RiderProjects\\WebMgert\\WebMgert\\wwwroot\\images\\service\\thumbs\\baixa_tensao\\IMG20240103160729.webp",
+      "PackagePath": "staticwebassets\\images\\service\\thumbs\\baixa_tensao\\IMG20240103160729.webp"
+    },
+    {
+      "Id": "D:\\JetBrains\\RiderProjects\\WebMgert\\WebMgert\\wwwroot\\images\\service\\thumbs\\baixa_tensao\\IMG20240124102836.webp",
+      "PackagePath": "staticwebassets\\images\\service\\thumbs\\baixa_tensao\\IMG20240124102836.webp"
+    },
+    {
+      "Id": "D:\\JetBrains\\RiderProjects\\WebMgert\\WebMgert\\wwwroot\\images\\service\\thumbs\\baixa_tensao\\IMG20240124103150.webp",
+      "PackagePath": "staticwebassets\\images\\service\\thumbs\\baixa_tensao\\IMG20240124103150.webp"
+    },
+    {
+      "Id": "D:\\JetBrains\\RiderProjects\\WebMgert\\WebMgert\\wwwroot\\images\\service\\thumbs\\baixa_tensao\\IMG20240131162415.webp",
+      "PackagePath": "staticwebassets\\images\\service\\thumbs\\baixa_tensao\\IMG20240131162415.webp"
+    },
+    {
+      "Id": "D:\\JetBrains\\RiderProjects\\WebMgert\\WebMgert\\wwwroot\\images\\service\\thumbs\\baixa_tensao\\IMG20240131163125.webp",
+      "PackagePath": "staticwebassets\\images\\service\\thumbs\\baixa_tensao\\IMG20240131163125.webp"
+    },
+    {
+      "Id": "D:\\JetBrains\\RiderProjects\\WebMgert\\WebMgert\\wwwroot\\images\\service\\thumbs\\baixa_tensao\\IMG20240912133336.webp",
+      "PackagePath": "staticwebassets\\images\\service\\thumbs\\baixa_tensao\\IMG20240912133336.webp"
+    },
+    {
+      "Id": "D:\\JetBrains\\RiderProjects\\WebMgert\\WebMgert\\wwwroot\\images\\service\\thumbs\\baixa_tensao\\IMG20250822142121.webp",
+      "PackagePath": "staticwebassets\\images\\service\\thumbs\\baixa_tensao\\IMG20250822142121.webp"
+    },
+    {
+      "Id": "D:\\JetBrains\\RiderProjects\\WebMgert\\WebMgert\\wwwroot\\images\\service\\thumbs\\baixa_tensao\\IMG20250822142259.webp",
+      "PackagePath": "staticwebassets\\images\\service\\thumbs\\baixa_tensao\\IMG20250822142259.webp"
+    },
+    {
+      "Id": "D:\\JetBrains\\RiderProjects\\WebMgert\\WebMgert\\wwwroot\\images\\service\\thumbs\\baixa_tensao\\IMG20251202103911.webp",
+      "PackagePath": "staticwebassets\\images\\service\\thumbs\\baixa_tensao\\IMG20251202103911.webp"
+    },
+    {
+      "Id": "D:\\JetBrains\\RiderProjects\\WebMgert\\WebMgert\\wwwroot\\images\\service\\thumbs\\baixa_tensao\\IMG20251202112919.webp",
+      "PackagePath": "staticwebassets\\images\\service\\thumbs\\baixa_tensao\\IMG20251202112919.webp"
+    },
+    {
+      "Id": "D:\\JetBrains\\RiderProjects\\WebMgert\\WebMgert\\wwwroot\\images\\service\\thumbs\\baixa_tensao\\IMG20260410163440.webp",
+      "PackagePath": "staticwebassets\\images\\service\\thumbs\\baixa_tensao\\IMG20260410163440.webp"
+    },
+    {
+      "Id": "D:\\JetBrains\\RiderProjects\\WebMgert\\WebMgert\\wwwroot\\images\\service\\thumbs\\baixa_tensao\\IMG20260630153711.webp",
+      "PackagePath": "staticwebassets\\images\\service\\thumbs\\baixa_tensao\\IMG20260630153711.webp"
+    },
+    {
+      "Id": "D:\\JetBrains\\RiderProjects\\WebMgert\\WebMgert\\wwwroot\\images\\service\\thumbs\\baixa_tensao\\IMG20260630154759.webp",
+      "PackagePath": "staticwebassets\\images\\service\\thumbs\\baixa_tensao\\IMG20260630154759.webp"
+    },
+    {
+      "Id": "D:\\JetBrains\\RiderProjects\\WebMgert\\WebMgert\\wwwroot\\images\\service\\thumbs\\baixa_tensao\\IMG20261103154515.webp",
+      "PackagePath": "staticwebassets\\images\\service\\thumbs\\baixa_tensao\\IMG20261103154515.webp"
+    },
+    {
+      "Id": "D:\\JetBrains\\RiderProjects\\WebMgert\\WebMgert\\wwwroot\\images\\service\\thumbs\\baixa_tensao\\IMG20261103154935.webp",
+      "PackagePath": "staticwebassets\\images\\service\\thumbs\\baixa_tensao\\IMG20261103154935.webp"
+    },
+    {
+      "Id": "D:\\JetBrains\\RiderProjects\\WebMgert\\WebMgert\\wwwroot\\images\\service\\thumbs\\mt\\IMG20230901103907.webp",
+      "PackagePath": "staticwebassets\\images\\service\\thumbs\\mt\\IMG20230901103907.webp"
+    },
+    {
+      "Id": "D:\\JetBrains\\RiderProjects\\WebMgert\\WebMgert\\wwwroot\\images\\service\\thumbs\\mt\\IMG20230912100412.webp",
+      "PackagePath": "staticwebassets\\images\\service\\thumbs\\mt\\IMG20230912100412.webp"
+    },
+    {
+      "Id": "D:\\JetBrains\\RiderProjects\\WebMgert\\WebMgert\\wwwroot\\images\\service\\thumbs\\mt\\IMG20231012142445.webp",
+      "PackagePath": "staticwebassets\\images\\service\\thumbs\\mt\\IMG20231012142445.webp"
+    },
+    {
+      "Id": "D:\\JetBrains\\RiderProjects\\WebMgert\\WebMgert\\wwwroot\\images\\service\\thumbs\\mt\\IMG20231012142509.webp",
+      "PackagePath": "staticwebassets\\images\\service\\thumbs\\mt\\IMG20231012142509.webp"
+    },
+    {
+      "Id": "D:\\JetBrains\\RiderProjects\\WebMgert\\WebMgert\\wwwroot\\images\\service\\thumbs\\mt\\IMG20240216105807.webp",
+      "PackagePath": "staticwebassets\\images\\service\\thumbs\\mt\\IMG20240216105807.webp"
+    },
+    {
+      "Id": "D:\\JetBrains\\RiderProjects\\WebMgert\\WebMgert\\wwwroot\\images\\service\\thumbs\\mt\\IMG20240216105908.webp",
+      "PackagePath": "staticwebassets\\images\\service\\thumbs\\mt\\IMG20240216105908.webp"
+    },
+    {
+      "Id": "D:\\JetBrains\\RiderProjects\\WebMgert\\WebMgert\\wwwroot\\images\\service\\thumbs\\mt\\IMG20240219120818.webp",
+      "PackagePath": "staticwebassets\\images\\service\\thumbs\\mt\\IMG20240219120818.webp"
+    },
+    {
+      "Id": "D:\\JetBrains\\RiderProjects\\WebMgert\\WebMgert\\wwwroot\\images\\service\\thumbs\\mt\\IMG20240301114404.webp",
+      "PackagePath": "staticwebassets\\images\\service\\thumbs\\mt\\IMG20240301114404.webp"
+    },
+    {
+      "Id": "D:\\JetBrains\\RiderProjects\\WebMgert\\WebMgert\\wwwroot\\images\\service\\thumbs\\mt\\IMG20240604121822.webp",
+      "PackagePath": "staticwebassets\\images\\service\\thumbs\\mt\\IMG20240604121822.webp"
+    },
+    {
+      "Id": "D:\\JetBrains\\RiderProjects\\WebMgert\\WebMgert\\wwwroot\\images\\service\\thumbs\\mt\\IMG20240715110758.webp",
+      "PackagePath": "staticwebassets\\images\\service\\thumbs\\mt\\IMG20240715110758.webp"
+    },
+    {
+      "Id": "D:\\JetBrains\\RiderProjects\\WebMgert\\WebMgert\\wwwroot\\images\\service\\thumbs\\mt\\IMG20240715112122.webp",
+      "PackagePath": "staticwebassets\\images\\service\\thumbs\\mt\\IMG20240715112122.webp"
+    },
+    {
+      "Id": "D:\\JetBrains\\RiderProjects\\WebMgert\\WebMgert\\wwwroot\\images\\service\\thumbs\\mt\\IMG20241113170644.webp",
+      "PackagePath": "staticwebassets\\images\\service\\thumbs\\mt\\IMG20241113170644.webp"
+    },
+    {
+      "Id": "D:\\JetBrains\\RiderProjects\\WebMgert\\WebMgert\\wwwroot\\images\\service\\thumbs\\mt\\IMG_20210409_121728.webp",
+      "PackagePath": "staticwebassets\\images\\service\\thumbs\\mt\\IMG_20210409_121728.webp"
+    },
+    {
+      "Id": "D:\\JetBrains\\RiderProjects\\WebMgert\\WebMgert\\wwwroot\\images\\service\\thumbs\\mt\\IMG_20210409_121735.webp",
+      "PackagePath": "staticwebassets\\images\\service\\thumbs\\mt\\IMG_20210409_121735.webp"
+    },
+    {
+      "Id": "D:\\JetBrains\\RiderProjects\\WebMgert\\WebMgert\\wwwroot\\images\\service\\thumbs\\mt\\IMG_20230412_125918.webp",
+      "PackagePath": "staticwebassets\\images\\service\\thumbs\\mt\\IMG_20230412_125918.webp"
+    },
+    {
+      "Id": "D:\\JetBrains\\RiderProjects\\WebMgert\\WebMgert\\wwwroot\\images\\service\\thumbs\\mt\\IMG_20230412_130136.webp",
+      "PackagePath": "staticwebassets\\images\\service\\thumbs\\mt\\IMG_20230412_130136.webp"
+    },
+    {
+      "Id": "D:\\JetBrains\\RiderProjects\\WebMgert\\WebMgert\\wwwroot\\images\\service\\thumbs\\mt\\Image 2026-12-15 at 16.56.44.webp",
+      "PackagePath": "staticwebassets\\images\\service\\thumbs\\mt\\Image 2026-12-15 at 16.56.44.webp"
+    },
+    {
+      "Id": "D:\\JetBrains\\RiderProjects\\WebMgert\\WebMgert\\wwwroot\\images\\service\\thumbs\\mt\\Image 2026-12-15 at 16.57.04 (1).webp",
+      "PackagePath": "staticwebassets\\images\\service\\thumbs\\mt\\Image 2026-12-15 at 16.57.04 (1).webp"
+    },
+    {
+      "Id": "D:\\JetBrains\\RiderProjects\\WebMgert\\WebMgert\\wwwroot\\images\\service\\thumbs\\mt\\Image 2026-12-15 at 16.57.04.webp",
+      "PackagePath": "staticwebassets\\images\\service\\thumbs\\mt\\Image 2026-12-15 at 16.57.04.webp"
+    },
+    {
+      "Id": "D:\\JetBrains\\RiderProjects\\WebMgert\\WebMgert\\wwwroot\\images\\service\\thumbs\\mt\\Image 2026-12-15 at 16.58.23.webp",
+      "PackagePath": "staticwebassets\\images\\service\\thumbs\\mt\\Image 2026-12-15 at 16.58.23.webp"
+    },
+    {
+      "Id": "D:\\JetBrains\\RiderProjects\\WebMgert\\WebMgert\\wwwroot\\images\\service\\thumbs\\mt\\Image 2026-12-15 at 16.59.41 (1).webp",
+      "PackagePath": "staticwebassets\\images\\service\\thumbs\\mt\\Image 2026-12-15 at 16.59.41 (1).webp"
+    },
+    {
+      "Id": "D:\\JetBrains\\RiderProjects\\WebMgert\\WebMgert\\wwwroot\\images\\service\\thumbs\\mt\\Image 2026-12-15 at 16.59.41.webp",
+      "PackagePath": "staticwebassets\\images\\service\\thumbs\\mt\\Image 2026-12-15 at 16.59.41.webp"
+    },
+    {
+      "Id": "D:\\JetBrains\\RiderProjects\\WebMgert\\WebMgert\\wwwroot\\images\\service\\thumbs\\mt\\Image 2026-12-15 at 17.00.30 (1).webp",
+      "PackagePath": "staticwebassets\\images\\service\\thumbs\\mt\\Image 2026-12-15 at 17.00.30 (1).webp"
+    },
+    {
+      "Id": "D:\\JetBrains\\RiderProjects\\WebMgert\\WebMgert\\wwwroot\\images\\service\\thumbs\\mt\\Image 2026-12-15 at 17.00.30.webp",
+      "PackagePath": "staticwebassets\\images\\service\\thumbs\\mt\\Image 2026-12-15 at 17.00.30.webp"
+    },
+    {
+      "Id": "D:\\JetBrains\\RiderProjects\\WebMgert\\WebMgert\\wwwroot\\images\\service\\thumbs\\mt\\Image 2026-12-15 at 17.01.21.webp",
+      "PackagePath": "staticwebassets\\images\\service\\thumbs\\mt\\Image 2026-12-15 at 17.01.21.webp"
+    },
+    {
+      "Id": "D:\\JetBrains\\RiderProjects\\WebMgert\\WebMgert\\wwwroot\\images\\service\\thumbs\\mt\\Image 2026-12-15 at 17.01.22.webp",
+      "PackagePath": "staticwebassets\\images\\service\\thumbs\\mt\\Image 2026-12-15 at 17.01.22.webp"
+    },
+    {
+      "Id": "D:\\JetBrains\\RiderProjects\\WebMgert\\WebMgert\\wwwroot\\images\\service\\thumbs\\mt\\Image 2026-12-15 at 17.09.39 (1).webp",
+      "PackagePath": "staticwebassets\\images\\service\\thumbs\\mt\\Image 2026-12-15 at 17.09.39 (1).webp"
+    },
+    {
+      "Id": "D:\\JetBrains\\RiderProjects\\WebMgert\\WebMgert\\wwwroot\\images\\service\\thumbs\\mt\\Image 2026-12-15 at 17.12.09.webp",
+      "PackagePath": "staticwebassets\\images\\service\\thumbs\\mt\\Image 2026-12-15 at 17.12.09.webp"
+    },
+    {
+      "Id": "D:\\JetBrains\\RiderProjects\\WebMgert\\WebMgert\\wwwroot\\images\\service\\thumbs\\mt\\Image 2026-12-15 at 17.12.54.webp",
+      "PackagePath": "staticwebassets\\images\\service\\thumbs\\mt\\Image 2026-12-15 at 17.12.54.webp"
+    },
+    {
+      "Id": "D:\\JetBrains\\RiderProjects\\WebMgert\\WebMgert\\wwwroot\\images\\service\\thumbs\\mt\\Image 2026-12-15 at 17.13.38 (1).webp",
+      "PackagePath": "staticwebassets\\images\\service\\thumbs\\mt\\Image 2026-12-15 at 17.13.38 (1).webp"
+    },
+    {
+      "Id": "D:\\JetBrains\\RiderProjects\\WebMgert\\WebMgert\\wwwroot\\images\\service\\thumbs\\mt\\Image 2026-12-15 at 17.13.38.webp",
+      "PackagePath": "staticwebassets\\images\\service\\thumbs\\mt\\Image 2026-12-15 at 17.13.38.webp"
+    },
+    {
+      "Id": "D:\\JetBrains\\RiderProjects\\WebMgert\\WebMgert\\wwwroot\\images\\service\\thumbs\\mt\\Image 2026-12-15 at 17.18.18.webp",
+      "PackagePath": "staticwebassets\\images\\service\\thumbs\\mt\\Image 2026-12-15 at 17.18.18.webp"
+    },
+    {
+      "Id": "D:\\JetBrains\\RiderProjects\\WebMgert\\WebMgert\\wwwroot\\images\\service\\thumbs\\mt\\PT duplo 800kVA.webp",
+      "PackagePath": "staticwebassets\\images\\service\\thumbs\\mt\\PT duplo 800kVA.webp"
+    },
+    {
+      "Id": "D:\\JetBrains\\RiderProjects\\WebMgert\\WebMgert\\wwwroot\\images\\service\\thumbs\\mt\\PT.webp",
+      "PackagePath": "staticwebassets\\images\\service\\thumbs\\mt\\PT.webp"
+    },
+    {
+      "Id": "D:\\JetBrains\\RiderProjects\\WebMgert\\WebMgert\\wwwroot\\images\\service\\thumbs\\pimenteiros\\IMG20230706153420.webp",
+      "PackagePath": "staticwebassets\\images\\service\\thumbs\\pimenteiros\\IMG20230706153420.webp"
+    },
+    {
+      "Id": "D:\\JetBrains\\RiderProjects\\WebMgert\\WebMgert\\wwwroot\\images\\service\\thumbs\\pimenteiros\\IMG20240605095605.webp",
+      "PackagePath": "staticwebassets\\images\\service\\thumbs\\pimenteiros\\IMG20240605095605.webp"
+    },
+    {
+      "Id": "D:\\JetBrains\\RiderProjects\\WebMgert\\WebMgert\\wwwroot\\images\\service\\thumbs\\pimenteiros\\IMG20250930153112.webp",
+      "PackagePath": "staticwebassets\\images\\service\\thumbs\\pimenteiros\\IMG20250930153112.webp"
+    },
+    {
+      "Id": "D:\\JetBrains\\RiderProjects\\WebMgert\\WebMgert\\wwwroot\\images\\service\\thumbs\\pimenteiros\\IMG20251218162531.webp",
+      "PackagePath": "staticwebassets\\images\\service\\thumbs\\pimenteiros\\IMG20251218162531.webp"
+    },
+    {
+      "Id": "D:\\JetBrains\\RiderProjects\\WebMgert\\WebMgert\\wwwroot\\images\\service\\thumbs\\pimenteiros\\IMG20260312120311.webp",
+      "PackagePath": "staticwebassets\\images\\service\\thumbs\\pimenteiros\\IMG20260312120311.webp"
+    },
+    {
+      "Id": "D:\\JetBrains\\RiderProjects\\WebMgert\\WebMgert\\wwwroot\\images\\service\\thumbs\\pimenteiros\\IMG20260312120347.webp",
+      "PackagePath": "staticwebassets\\images\\service\\thumbs\\pimenteiros\\IMG20260312120347.webp"
+    },
+    {
+      "Id": "D:\\JetBrains\\RiderProjects\\WebMgert\\WebMgert\\wwwroot\\images\\service\\thumbs\\pimenteiros\\IMG20260417145132.webp",
+      "PackagePath": "staticwebassets\\images\\service\\thumbs\\pimenteiros\\IMG20260417145132.webp"
+    },
+    {
+      "Id": "D:\\JetBrains\\RiderProjects\\WebMgert\\WebMgert\\wwwroot\\images\\service\\thumbs\\pimenteiros\\IMG20260518140349.webp",
+      "PackagePath": "staticwebassets\\images\\service\\thumbs\\pimenteiros\\IMG20260518140349.webp"
+    },
+    {
+      "Id": "D:\\JetBrains\\RiderProjects\\WebMgert\\WebMgert\\wwwroot\\images\\service\\thumbs\\pimenteiros\\IMG20261124160106.webp",
+      "PackagePath": "staticwebassets\\images\\service\\thumbs\\pimenteiros\\IMG20261124160106.webp"
+    },
+    {
+      "Id": "D:\\JetBrains\\RiderProjects\\WebMgert\\WebMgert\\wwwroot\\images\\service\\thumbs\\pimenteiros\\IMG_20210831_143422.webp",
+      "PackagePath": "staticwebassets\\images\\service\\thumbs\\pimenteiros\\IMG_20210831_143422.webp"
+    },
+    {
+      "Id": "D:\\JetBrains\\RiderProjects\\WebMgert\\WebMgert\\wwwroot\\images\\service\\thumbs\\pimenteiros\\IMG_20220118_094641.webp",
+      "PackagePath": "staticwebassets\\images\\service\\thumbs\\pimenteiros\\IMG_20220118_094641.webp"
+    },
+    {
+      "Id": "D:\\JetBrains\\RiderProjects\\WebMgert\\WebMgert\\wwwroot\\images\\service\\thumbs\\pimenteiros\\IMG_20220118_094904.webp",
+      "PackagePath": "staticwebassets\\images\\service\\thumbs\\pimenteiros\\IMG_20220118_094904.webp"
+    },
+    {
+      "Id": "D:\\JetBrains\\RiderProjects\\WebMgert\\WebMgert\\wwwroot\\images\\service\\thumbs\\pimenteiros\\IMG_20230104_151418.webp",
+      "PackagePath": "staticwebassets\\images\\service\\thumbs\\pimenteiros\\IMG_20230104_151418.webp"
+    },
+    {
+      "Id": "D:\\JetBrains\\RiderProjects\\WebMgert\\WebMgert\\wwwroot\\images\\service\\thumbs\\pimenteiros\\IMG_20230104_151652.webp",
+      "PackagePath": "staticwebassets\\images\\service\\thumbs\\pimenteiros\\IMG_20230104_151652.webp"
+    },
+    {
+      "Id": "D:\\JetBrains\\RiderProjects\\WebMgert\\WebMgert\\wwwroot\\images\\service\\thumbs\\pimenteiros\\Image 2026-12-15 at 16.58.24.webp",
+      "PackagePath": "staticwebassets\\images\\service\\thumbs\\pimenteiros\\Image 2026-12-15 at 16.58.24.webp"
+    },
+    {
+      "Id": "D:\\JetBrains\\RiderProjects\\WebMgert\\WebMgert\\wwwroot\\images\\service\\thumbs\\pimenteiros\\pimenteiro.webp",
+      "PackagePath": "staticwebassets\\images\\service\\thumbs\\pimenteiros\\pimenteiro.webp"
+    },
+    {
+      "Id": "D:\\JetBrains\\RiderProjects\\WebMgert\\WebMgert\\wwwroot\\images\\service\\thumbs\\qgbt\\207538be-203f-4619-a1b6-4bf9c8e8e97a.webp",
+      "PackagePath": "staticwebassets\\images\\service\\thumbs\\qgbt\\207538be-203f-4619-a1b6-4bf9c8e8e97a.webp"
+    },
+    {
+      "Id": "D:\\JetBrains\\RiderProjects\\WebMgert\\WebMgert\\wwwroot\\images\\service\\thumbs\\qgbt\\IMG20240325101735.webp",
+      "PackagePath": "staticwebassets\\images\\service\\thumbs\\qgbt\\IMG20240325101735.webp"
+    },
+    {
+      "Id": "D:\\JetBrains\\RiderProjects\\WebMgert\\WebMgert\\wwwroot\\images\\service\\thumbs\\qgbt\\IMG20240411073141.webp",
+      "PackagePath": "staticwebassets\\images\\service\\thumbs\\qgbt\\IMG20240411073141.webp"
+    },
+    {
+      "Id": "D:\\JetBrains\\RiderProjects\\WebMgert\\WebMgert\\wwwroot\\images\\service\\thumbs\\qgbt\\IMG20240411073334.webp",
+      "PackagePath": "staticwebassets\\images\\service\\thumbs\\qgbt\\IMG20240411073334.webp"
+    },
+    {
+      "Id": "D:\\JetBrains\\RiderProjects\\WebMgert\\WebMgert\\wwwroot\\images\\service\\thumbs\\qgbt\\IMG20240507100917.webp",
+      "PackagePath": "staticwebassets\\images\\service\\thumbs\\qgbt\\IMG20240507100917.webp"
+    },
+    {
+      "Id": "D:\\JetBrains\\RiderProjects\\WebMgert\\WebMgert\\wwwroot\\images\\service\\thumbs\\qgbt\\IMG20240507120524.webp",
+      "PackagePath": "staticwebassets\\images\\service\\thumbs\\qgbt\\IMG20240507120524.webp"
+    },
+    {
+      "Id": "D:\\JetBrains\\RiderProjects\\WebMgert\\WebMgert\\wwwroot\\images\\service\\thumbs\\qgbt\\IMG20240510112113.webp",
+      "PackagePath": "staticwebassets\\images\\service\\thumbs\\qgbt\\IMG20240510112113.webp"
+    },
+    {
+      "Id": "D:\\JetBrains\\RiderProjects\\WebMgert\\WebMgert\\wwwroot\\images\\service\\thumbs\\qgbt\\IMG20240705145726.webp",
+      "PackagePath": "staticwebassets\\images\\service\\thumbs\\qgbt\\IMG20240705145726.webp"
+    },
+    {
+      "Id": "D:\\JetBrains\\RiderProjects\\WebMgert\\WebMgert\\wwwroot\\images\\service\\thumbs\\qgbt\\IMG20240819151245_01.webp",
+      "PackagePath": "staticwebassets\\images\\service\\thumbs\\qgbt\\IMG20240819151245_01.webp"
+    },
+    {
+      "Id": "D:\\JetBrains\\RiderProjects\\WebMgert\\WebMgert\\wwwroot\\images\\service\\thumbs\\qgbt\\IMG20241217162219.webp",
+      "PackagePath": "staticwebassets\\images\\service\\thumbs\\qgbt\\IMG20241217162219.webp"
+    },
+    {
+      "Id": "D:\\JetBrains\\RiderProjects\\WebMgert\\WebMgert\\wwwroot\\images\\service\\thumbs\\qgbt\\IMG20250416091325.webp",
+      "PackagePath": "staticwebassets\\images\\service\\thumbs\\qgbt\\IMG20250416091325.webp"
+    },
+    {
+      "Id": "D:\\JetBrains\\RiderProjects\\WebMgert\\WebMgert\\wwwroot\\images\\service\\thumbs\\qgbt\\IMG20250421125615.webp",
+      "PackagePath": "staticwebassets\\images\\service\\thumbs\\qgbt\\IMG20250421125615.webp"
+    },
+    {
+      "Id": "D:\\JetBrains\\RiderProjects\\WebMgert\\WebMgert\\wwwroot\\images\\service\\thumbs\\qgbt\\IMG20250602100446.webp",
+      "PackagePath": "staticwebassets\\images\\service\\thumbs\\qgbt\\IMG20250602100446.webp"
+    },
+    {
+      "Id": "D:\\JetBrains\\RiderProjects\\WebMgert\\WebMgert\\wwwroot\\images\\service\\thumbs\\qgbt\\IMG20250620144247.webp",
+      "PackagePath": "staticwebassets\\images\\service\\thumbs\\qgbt\\IMG20250620144247.webp"
+    },
+    {
+      "Id": "D:\\JetBrains\\RiderProjects\\WebMgert\\WebMgert\\wwwroot\\images\\service\\thumbs\\qgbt\\IMG20250721072459.webp",
+      "PackagePath": "staticwebassets\\images\\service\\thumbs\\qgbt\\IMG20250721072459.webp"
+    },
+    {
+      "Id": "D:\\JetBrains\\RiderProjects\\WebMgert\\WebMgert\\wwwroot\\images\\service\\thumbs\\qgbt\\IMG20250807142511.webp",
+      "PackagePath": "staticwebassets\\images\\service\\thumbs\\qgbt\\IMG20250807142511.webp"
+    },
+    {
+      "Id": "D:\\JetBrains\\RiderProjects\\WebMgert\\WebMgert\\wwwroot\\images\\service\\thumbs\\qgbt\\IMG20251010105452.webp",
+      "PackagePath": "staticwebassets\\images\\service\\thumbs\\qgbt\\IMG20251010105452.webp"
+    },
+    {
+      "Id": "D:\\JetBrains\\RiderProjects\\WebMgert\\WebMgert\\wwwroot\\images\\service\\thumbs\\qgbt\\IMG20251010111156.webp",
+      "PackagePath": "staticwebassets\\images\\service\\thumbs\\qgbt\\IMG20251010111156.webp"
+    },
+    {
+      "Id": "D:\\JetBrains\\RiderProjects\\WebMgert\\WebMgert\\wwwroot\\images\\service\\thumbs\\qgbt\\IMG20251222100016.webp",
+      "PackagePath": "staticwebassets\\images\\service\\thumbs\\qgbt\\IMG20251222100016.webp"
+    },
+    {
+      "Id": "D:\\JetBrains\\RiderProjects\\WebMgert\\WebMgert\\wwwroot\\images\\service\\thumbs\\qgbt\\IMG20251222100956.webp",
+      "PackagePath": "staticwebassets\\images\\service\\thumbs\\qgbt\\IMG20251222100956.webp"
+    },
+    {
+      "Id": "D:\\JetBrains\\RiderProjects\\WebMgert\\WebMgert\\wwwroot\\images\\service\\thumbs\\qgbt\\IMG20260808112335.webp",
+      "PackagePath": "staticwebassets\\images\\service\\thumbs\\qgbt\\IMG20260808112335.webp"
+    },
+    {
+      "Id": "D:\\JetBrains\\RiderProjects\\WebMgert\\WebMgert\\wwwroot\\images\\service\\thumbs\\qgbt\\IMG20260808125019.webp",
+      "PackagePath": "staticwebassets\\images\\service\\thumbs\\qgbt\\IMG20260808125019.webp"
+    },
+    {
+      "Id": "D:\\JetBrains\\RiderProjects\\WebMgert\\WebMgert\\wwwroot\\images\\service\\thumbs\\qgbt\\IMG20260917153551_01.webp",
+      "PackagePath": "staticwebassets\\images\\service\\thumbs\\qgbt\\IMG20260917153551_01.webp"
+    },
+    {
+      "Id": "D:\\JetBrains\\RiderProjects\\WebMgert\\WebMgert\\wwwroot\\images\\service\\thumbs\\qgbt\\IMG20261105133335.webp",
+      "PackagePath": "staticwebassets\\images\\service\\thumbs\\qgbt\\IMG20261105133335.webp"
+    },
+    {
+      "Id": "D:\\JetBrains\\RiderProjects\\WebMgert\\WebMgert\\wwwroot\\images\\service\\thumbs\\qgbt\\IMG_20210320_095214.webp",
+      "PackagePath": "staticwebassets\\images\\service\\thumbs\\qgbt\\IMG_20210320_095214.webp"
+    },
+    {
+      "Id": "D:\\JetBrains\\RiderProjects\\WebMgert\\WebMgert\\wwwroot\\images\\service\\thumbs\\qgbt\\qgbt.webp",
+      "PackagePath": "staticwebassets\\images\\service\\thumbs\\qgbt\\qgbt.webp"
+    },
+    {
+      "Id": "D:\\JetBrains\\RiderProjects\\WebMgert\\WebMgert\\wwwroot\\images\\sinopticos-led.webp",
+      "PackagePath": "staticwebassets\\images\\sinopticos-led.webp"
     },
     {
       "Id": "D:\\JetBrains\\RiderProjects\\WebMgert\\WebMgert\\wwwroot\\images\\tags.jpg",
@@ -753,16 +1457,8 @@
       "PackagePath": "staticwebassets\\images\\testing-machine.webp"
     },
     {
-      "Id": "D:\\JetBrains\\RiderProjects\\WebMgert\\WebMgert\\wwwroot\\images\\testing_machine.png",
-      "PackagePath": "staticwebassets\\images\\testing_machine.png"
-    },
-    {
       "Id": "D:\\JetBrains\\RiderProjects\\WebMgert\\WebMgert\\wwwroot\\js\\site.js",
       "PackagePath": "staticwebassets\\js\\site.js"
-    },
-    {
-      "Id": "D:\\JetBrains\\RiderProjects\\WebMgert\\WebMgert\\wwwroot\\js\\site_1.js",
-      "PackagePath": "staticwebassets\\js\\site_1.js"
     },
     {
       "Id": "D:\\JetBrains\\RiderProjects\\WebMgert\\WebMgert\\wwwroot\\lib\\bootstrap\\LICENSE",
@@ -993,40 +1689,12 @@
       "PackagePath": "staticwebassets\\lib\\jquery\\dist\\jquery.min.map"
     },
     {
-      "Id": "D:\\JetBrains\\RiderProjects\\WebMgert\\WebMgert\\wwwroot\\videos\\background\\VID20260210161917.mp4",
-      "PackagePath": "staticwebassets\\videos\\background\\VID20260210161917.mp4"
-    },
-    {
       "Id": "D:\\JetBrains\\RiderProjects\\WebMgert\\WebMgert\\wwwroot\\videos\\background\\backgroundIndex.mp4",
       "PackagePath": "staticwebassets\\videos\\background\\backgroundIndex.mp4"
     },
     {
-      "Id": "D:\\JetBrains\\RiderProjects\\WebMgert\\WebMgert\\wwwroot\\videos\\background\\deleted videos\\backgroundIndex.mp4",
-      "PackagePath": "staticwebassets\\videos\\background\\deleted videos\\backgroundIndex.mp4"
-    },
-    {
-      "Id": "D:\\JetBrains\\RiderProjects\\WebMgert\\WebMgert\\wwwroot\\videos\\background\\deleted videos\\backgroundIndex_4.mp4",
-      "PackagePath": "staticwebassets\\videos\\background\\deleted videos\\backgroundIndex_4.mp4"
-    },
-    {
-      "Id": "D:\\JetBrains\\RiderProjects\\WebMgert\\WebMgert\\wwwroot\\videos\\background\\deleted videos\\backgroundindex_2.mp4",
-      "PackagePath": "staticwebassets\\videos\\background\\deleted videos\\backgroundindex_2.mp4"
-    },
-    {
-      "Id": "D:\\JetBrains\\RiderProjects\\WebMgert\\WebMgert\\wwwroot\\videos\\background\\deleted videos\\grok-video.mp4",
-      "PackagePath": "staticwebassets\\videos\\background\\deleted videos\\grok-video.mp4"
-    },
-    {
-      "Id": "D:\\JetBrains\\RiderProjects\\WebMgert\\WebMgert\\wwwroot\\videos\\background\\main-video.mov",
-      "PackagePath": "staticwebassets\\videos\\background\\main-video.mov"
-    },
-    {
       "Id": "D:\\JetBrains\\RiderProjects\\WebMgert\\WebMgert\\wwwroot\\videos\\background\\main-video.mp4",
       "PackagePath": "staticwebassets\\videos\\background\\main-video.mp4"
-    },
-    {
-      "Id": "D:\\JetBrains\\RiderProjects\\WebMgert\\WebMgert\\wwwroot\\videos\\background\\main-video_1.mp4",
-      "PackagePath": "staticwebassets\\videos\\background\\main-video_1.mp4"
     },
     {
       "Id": "D:\\JetBrains\\RiderProjects\\WebMgert\\WebMgert\\wwwroot\\videos\\background\\main-video_2.mp4",
