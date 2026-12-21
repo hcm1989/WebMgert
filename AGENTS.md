@@ -8,7 +8,7 @@ Checklist (what I'll cover)
 - Integration points and potential pitfalls discovered
 
 1) Big-picture architecture
-- This is a small ASP.NET Core MVC web application (TargetFramework: net7.0).
+- This is a small ASP.NET Core MVC web application (TargetFramework: net8.0).
 - Entry point: `Program.cs` (minimal hosting). The app registers MVC with `AddControllersWithViews()` and routes with `MapControllerRoute` (default: `{controller=Home}/{action=Index}/{id?}`).
 - Controllers live in `Controllers/` (example: `HomeController.cs`); views are Razor files under `Views/<Controller>/`.
 - Static files (css/js/images/vendor libs) live in `wwwroot/` and are served via `app.UseStaticFiles()`.
