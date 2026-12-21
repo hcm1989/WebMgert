@@ -20,6 +20,35 @@ if (!app.Environment.IsDevelopment())
     app.UseHsts();
 }
 
+app.Use(async (context, next) =>
+{
+    context.Response.OnStarting(() =>
+    {
+        var headers = context.Response.Headers;
+        headers["X-Content-Type-Options"] = "nosniff";
+        headers["X-Frame-Options"] = "SAMEORIGIN";
+        headers["Referrer-Policy"] = "strict-origin-when-cross-origin";
+        headers["Permissions-Policy"] = "camera=(), microphone=(), geolocation=(), payment=()";
+        headers["Cross-Origin-Opener-Policy"] = "same-origin";
+        headers["Content-Security-Policy"] =
+            "default-src 'self'; " +
+            "base-uri 'self'; " +
+            "form-action 'self'; " +
+            "frame-ancestors 'self'; " +
+            "object-src 'none'; " +
+            "img-src 'self' data:; " +
+            "media-src 'self'; " +
+            "font-src 'self' https://fonts.gstatic.com; " +
+            "style-src 'self' https://fonts.googleapis.com; " +
+            "script-src 'self'; " +
+            "frame-src https://www.google.com https://maps.google.com; " +
+            "connect-src 'self'";
+        return Task.CompletedTask;
+    });
+
+    await next();
+});
+
 app.UseResponseCompression();
 app.UseHttpsRedirection();
 app.UseStaticFiles(new StaticFileOptions

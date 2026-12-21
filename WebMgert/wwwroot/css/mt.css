@@ -40,10 +40,16 @@
     backdrop-filter: blur(10px);
 }
 
-.mt-intro-section h2 {
+.mt-intro-section h2,
+.mt-features-title {
     font-size: 2rem;
     margin-top: 0;
     color: #FFB347;
+}
+
+.mt-features-title {
+    text-align: center;
+    margin-bottom: 40px;
 }
 
 .mt-intro-section p {

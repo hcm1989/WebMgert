@@ -1,0 +1,85 @@
+@{
+    var certificates = new[]
+    {
+        new {
+            Id = "cert-legrand",
+            Brand = "Legrand",
+            Logo = "/images/logo/legrand.png",
+            Title = "Certified Panel Builder",
+            Detail = "Quadrista oficial Legrand.",
+            File = "Certificado legrand 2026"
+        },
+        new {
+            Id = "cert-hager",
+            Brand = "Hager",
+            Logo = "/images/logo/hager.png",
+            Title = "System Partner",
+            Detail = "Panel builder. Universo 800 A, quadro 5 630 A e quadro evo 2500 A.",
+            File = "Certificado Hager system partner 2025"
+        },
+        new {
+            Id = "cert-schneider",
+            Brand = "Schneider Electric",
+            Logo = "/images/logo/schneider.png",
+            Title = "Fabricante de Quadros Prisma",
+            Detail = "Prisma Sistema G e Prisma P até 1600 A.",
+            File = "Certified FQ_Prisma 2020-Mgert"
+        },
+        new {
+            Id = "cert-abb",
+            Brand = "ABB",
+            Logo = "/images/logo/abb.png",
+            Title = "Declaração de aptidão",
+            Detail = "Aptidão para assemblagem de produtos ABB.",
+            File = "MGERT DeclaraçãoABB"
+        }
+    };
+}
+
+<div class="certificate-grid">
+    @foreach (var certificate in certificates)
+    {
+        var pdf = "/images/certificados_2025/" + Uri.EscapeDataString(certificate.File) + ".pdf";
+        var preview = "/images/certificados_2025/previews/" + Uri.EscapeDataString(certificate.File) + ".webp";
+        <article class="certificate-card" id="@certificate.Id">
+            <button type="button"
+                    class="certificate-preview-button"
+                    data-cert-open
+                    data-cert-title="@certificate.Title"
+                    data-cert-brand="@certificate.Brand"
+                    data-cert-detail="@certificate.Detail"
+                    data-cert-image="@preview"
+                    data-cert-pdf="@pdf">
+                <img src="@preview" alt="Pré-visualização do certificado @certificate.Brand" decoding="async" loading="lazy">
+                <span class="certificate-zoom">Ver certificado</span>
+            </button>
+            <div class="certificate-body">
+                <div class="certificate-brand">
+                    <img src="@certificate.Logo" alt="" width="72" height="28">
+                    <span>@certificate.Brand</span>
+                </div>
+                <h3>@certificate.Title</h3>
+                <p>@certificate.Detail</p>
+            </div>
+        </article>
+    }
+</div>
+
+<div id="certificateViewer" class="certificate-viewer" hidden>
+    <div class="certificate-viewer-backdrop" data-cert-close></div>
+    <div class="certificate-viewer-dialog" role="dialog" aria-modal="true" aria-labelledby="certificateViewerTitle">
+        <button type="button" class="certificate-viewer-close" data-cert-close aria-label="Fechar certificado">
+            <span class="material-icons" aria-hidden="true">close</span>
+        </button>
+        <img id="certificateViewerImage" alt="">
+        <div class="certificate-viewer-copy">
+            <p id="certificateViewerBrand"></p>
+            <h3 id="certificateViewerTitle"></h3>
+            <p id="certificateViewerDetail"></p>
+            <div class="certificate-actions">
+                <a id="certificateViewerOpen" class="certificate-action" target="_blank" rel="noopener noreferrer">Abrir PDF</a>
+                <a id="certificateViewerDownload" class="certificate-action certificate-action-quiet" download>Descarregar</a>
+            </div>
+        </div>
+    </div>
+</div>

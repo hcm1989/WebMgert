@@ -26,15 +26,20 @@ public class HomeController : Controller
     
     public IActionResult Empresa()
     {
-        return View();
+        return RedirectToAction(nameof(Index));
     }
-    
     
     public IActionResult Marca()
     {
+        return RedirectToAction(nameof(Index));
+    }
+
+    public IActionResult Privacy()
+    {
         return View();
     }
-    public IActionResult Privacy()
+
+    public IActionResult Certificados()
     {
         return View();
     }

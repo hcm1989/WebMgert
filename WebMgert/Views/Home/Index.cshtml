@@ -1,22 +1,25 @@
 @{
-    ViewData["Title"] = "MGERT";
+    ViewData["Title"] = "MGERT - Quadros Eléctricos";
 }
 
     <!-- Hero Section -->
     <section class="scroll-section bg-home" id="home">
-        <video class="home-video" autoplay muted loop playsinline preload="auto" aria-hidden="true">
+        <video class="home-video is-active" autoplay muted playsinline preload="auto" aria-hidden="true">
             <source src="/videos/background/main-video.mp4" type="video/mp4">
+        </video>
+        <video class="home-video" muted playsinline preload="auto" aria-hidden="true">
+            <source src="/videos/background/main-video_2.mp4" type="video/mp4">
         </video>
         <div class="hero-content hero-panel">
             <p class="hero-eyebrow">Energia segura, pessoas próximas</p>
             <h1 class="hero-title">Juntos <span>Inovamos</span></h1>
-            <p class="mission-text">Quadros elétricos e postos de transformação MT, com proximidade e rigor técnico.</p>
+            <p class="mission-text">Quadros elétricos e postos de transformação, com proximidade e rigor técnico.</p>
             <div class="hero-actions">
                 <a class="hero-button primary" href="#servicos">Explorar serviços</a>
                 <a class="hero-button ghost" href="#contacts">Fale connosco</a>
             </div>
             <div class="hero-badges">
-                <span>Certificação técnica</span>
+                <a href="#certificados">Certificação técnica</a>
                 <span>Equipa dedicada</span>
                 <span>Resposta rápida</span>
             </div>
@@ -53,6 +56,22 @@
                         </div>
                         <template class="service-gallery">
                             <img src="/images/service/mt/IMG20231012142509.jpg" alt="Instalação de média tensão">
+                            <img src="/images/service/mt/Image%202026-12-15%20at%2016.56.44.jpeg" alt="Instalação de média tensão">
+                            <img src="/images/service/mt/Image%202026-12-15%20at%2016.57.04.jpeg" alt="Instalação de média tensão">
+                            <img src="/images/service/mt/Image%202026-12-15%20at%2016.57.04%20(1).jpeg" alt="Instalação de média tensão">
+                            <img src="/images/service/mt/Image%202026-12-15%20at%2016.58.23.jpeg" alt="Instalação de média tensão">
+                            <img src="/images/service/mt/Image%202026-12-15%20at%2016.59.41.jpeg" alt="Instalação de média tensão">
+                            <img src="/images/service/mt/Image%202026-12-15%20at%2016.59.41%20(1).jpeg" alt="Instalação de média tensão">
+                            <img src="/images/service/mt/Image%202026-12-15%20at%2017.00.30.jpeg" alt="Instalação de média tensão">
+                            <img src="/images/service/mt/Image%202026-12-15%20at%2017.00.30%20(1).jpeg" alt="Instalação de média tensão">
+                            <img src="/images/service/mt/Image%202026-12-15%20at%2017.01.21.jpeg" alt="Instalação de média tensão">
+                            <img src="/images/service/mt/Image%202026-12-15%20at%2017.01.22.jpeg" alt="Instalação de média tensão">
+                            <img src="/images/service/mt/Image%202026-12-15%20at%2017.09.39%20(1).jpeg" alt="Instalação de média tensão">
+                            <img src="/images/service/mt/Image%202026-12-15%20at%2017.12.09.jpeg" alt="Instalação de média tensão">
+                            <img src="/images/service/mt/Image%202026-12-15%20at%2017.12.54.jpeg" alt="Instalação de média tensão">
+                            <img src="/images/service/mt/Image%202026-12-15%20at%2017.13.38.jpeg" alt="Instalação de média tensão">
+                            <img src="/images/service/mt/Image%202026-12-15%20at%2017.13.38%20(1).jpeg" alt="Instalação de média tensão">
+                            <img src="/images/service/mt/Image%202026-12-15%20at%2017.18.18.jpeg" alt="Instalação de média tensão">
                             <img src="/images/service/mt/PT%20duplo%20800kVA.jpg" alt="PT duplo 800 kVA">
                             <img src="/images/service/mt/IMG_20210409_121728.jpg" alt="Instalação de média tensão">
                             <img src="/images/service/mt/IMG_20210409_121735.jpg" alt="Instalação de média tensão">
@@ -234,31 +253,32 @@
                         </template>
                     </article>
                     <article class="frame-card" id="frame6">
-                        <button type="button" class="frame-image-trigger" aria-haspopup="dialog" aria-label="Ver galeria de Pimenteiros">
-                            <img class="frame-image" src="/images/service/pimenteiros/pimenteiro.jpg" alt="Pimenteiros" decoding="async" loading="lazy">
+                        <button type="button" class="frame-image-trigger" aria-haspopup="dialog" aria-label="Ver galeria de Quadros de Obras">
+                            <img class="frame-image" src="/images/service/pimenteiros/pimenteiro.jpg" alt="Quadros de Obras" decoding="async" loading="lazy">
                         </button>
                         <div class="frame-content">
                             <span class="frame-tag">Tomadas</span>
-                            <h2>Pimenteiros</h2>
+                            <h2>Quadros de Obras</h2>
                             <p>Soluções temporárias para eventos, obras e instalações móveis.</p>
                             <a class="frame-more" asp-controller="Home" asp-action="Pimenteiro">Saber mais</a>
                         </div>
                         <template class="service-gallery">
-                            <img src="/images/service/pimenteiros/pimenteiro.jpg" alt="Pimenteiro">
-                            <img src="/images/service/pimenteiros/IMG_20210831_143422.jpg" alt="Pimenteiro">
-                            <img src="/images/service/pimenteiros/IMG_20220118_094641.jpg" alt="Pimenteiro">
-                            <img src="/images/service/pimenteiros/IMG_20220118_094904.jpg" alt="Pimenteiro">
-                            <img src="/images/service/pimenteiros/IMG_20230104_151418.jpg" alt="Pimenteiro">
-                            <img src="/images/service/pimenteiros/IMG_20230104_151652.jpg" alt="Pimenteiro">
-                            <img src="/images/service/pimenteiros/IMG20230706153420.jpg" alt="Pimenteiro">
-                            <img src="/images/service/pimenteiros/IMG20240605095605.jpg" alt="Pimenteiro">
-                            <img src="/images/service/pimenteiros/IMG20250930153112.jpg" alt="Pimenteiro">
-                            <img src="/images/service/pimenteiros/IMG20251218162531.jpg" alt="Pimenteiro">
-                            <img src="/images/service/pimenteiros/IMG20260312120311.jpg" alt="Pimenteiro">
-                            <img src="/images/service/pimenteiros/IMG20260312120347.jpg" alt="Pimenteiro">
-                            <img src="/images/service/pimenteiros/IMG20260417145132.jpg" alt="Pimenteiro">
-                            <img src="/images/service/pimenteiros/IMG20260518140349.jpg" alt="Pimenteiro">
-                            <img src="/images/service/pimenteiros/IMG20261124160106.jpg" alt="Pimenteiro">
+                            <img src="/images/service/pimenteiros/pimenteiro.jpg" alt="Quadro de obras">
+                            <img src="/images/service/pimenteiros/IMG_20210831_143422.jpg" alt="Quadro de obras">
+                            <img src="/images/service/pimenteiros/IMG_20220118_094641.jpg" alt="Quadro de obras">
+                            <img src="/images/service/pimenteiros/IMG_20220118_094904.jpg" alt="Quadro de obras">
+                            <img src="/images/service/pimenteiros/IMG_20230104_151418.jpg" alt="Quadro de obras">
+                            <img src="/images/service/pimenteiros/IMG_20230104_151652.jpg" alt="Quadro de obras">
+                            <img src="/images/service/pimenteiros/IMG20230706153420.jpg" alt="Quadro de obras">
+                            <img src="/images/service/pimenteiros/IMG20240605095605.jpg" alt="Quadro de obras">
+                            <img src="/images/service/pimenteiros/IMG20250930153112.jpg" alt="Quadro de obras">
+                            <img src="/images/service/pimenteiros/IMG20251218162531.jpg" alt="Quadro de obras">
+                            <img src="/images/service/pimenteiros/IMG20260312120311.jpg" alt="Quadro de obras">
+                            <img src="/images/service/pimenteiros/IMG20260312120347.jpg" alt="Quadro de obras">
+                            <img src="/images/service/pimenteiros/IMG20260417145132.jpg" alt="Quadro de obras">
+                            <img src="/images/service/pimenteiros/IMG20260518140349.jpg" alt="Quadro de obras">
+                            <img src="/images/service/pimenteiros/IMG20261124160106.jpg" alt="Quadro de obras">
+                            <img src="/images/service/pimenteiros/Image%202026-12-15%20at%2016.58.24.jpeg" alt="Quadro de obras">
                         </template>
                     </article>
                     
@@ -388,6 +408,16 @@
 
     </section>
 
+    <section class="scroll-section certificates-section" id="certificados">
+        <div class="certificates-inner">
+            <header class="certificates-header">
+                <p class="section-eyebrow">Certificados</p>
+                <h2 class="section-title">Reconhecimento das marcas</h2>
+            </header>
+            <partial name="_Certificates" />
+        </div>
+    </section>
+
     <section class="scroll-section contacts-section" id="contacts">
         <video class="contacts-video" muted loop playsinline preload="none" poster="/images/background/office.jpg" aria-hidden="true">
             <source src="/videos/background/backgroundIndex.mp4" type="video/mp4">
@@ -417,9 +447,10 @@
                             src="https://www.google.com/maps?q=MGERT&hl=pt&z=15&output=embed"
                             loading="lazy"
                             referrerpolicy="no-referrer-when-downgrade"
+                            sandbox="allow-scripts allow-same-origin allow-popups allow-popups-to-escape-sandbox"
                             allowfullscreen></iframe>
                     </div>
-                    <p class="contacts-address">MGERT</p>
+                    <p class="contacts-address">Rua Álvaro Ferreira Alves, Nº 34, Santa Marta do Pinhal, 2855-591 Corroios</p>
                 </article>
 
                 <aside class="contacts-card contacts-info-card">
@@ -469,16 +500,28 @@
         </div>
 
         <footer class="mt-footer">
-            <p>&copy; MGERT – Especialistas em Quadros Elétricos e Postes de Transformação MT</p>
+            <p>&copy; MGERT – Especialistas em Quadros Elétricos e Postos de Transformação · <a asp-controller="Home" asp-action="Privacy">Privacidade</a></p>
         </footer>
     </section>
 
     <div id="serviceLightbox" class="service-lightbox" hidden aria-hidden="true">
         <div class="service-lightbox-backdrop" data-lightbox-close></div>
         <div class="service-lightbox-dialog" role="dialog" aria-modal="true" aria-labelledby="serviceLightboxTitle">
+            <button type="button" class="service-lightbox-service-nav service-lightbox-service-prev" aria-label="Serviço anterior">
+                <span class="material-icons" aria-hidden="true">chevron_left</span>
+            </button>
+            <button type="button" class="service-lightbox-service-nav service-lightbox-service-next" aria-label="Serviço seguinte">
+                <span class="material-icons" aria-hidden="true">chevron_right</span>
+            </button>
+            <button type="button" class="service-lightbox-back" aria-label="Voltar à grelha">
+                <span class="material-icons" aria-hidden="true">grid_view</span>
+            </button>
             <button type="button" class="service-lightbox-close" aria-label="Fechar galeria">
                 <span class="material-icons" aria-hidden="true">close</span>
             </button>
+            <div class="service-lightbox-panel">
+                <p class="service-lightbox-heading"><span id="serviceLightboxTitle" class="service-lightbox-title"></span></p>
+                <div id="serviceLightboxGrid" class="service-lightbox-grid"></div>
             <figure class="service-lightbox-figure">
                 <div class="service-lightbox-stage">
                     <button type="button" class="service-lightbox-nav service-lightbox-prev" aria-label="Imagem anterior">
@@ -490,11 +533,11 @@
                     </button>
                 </div>
                 <figcaption class="service-lightbox-caption">
-                    <span id="serviceLightboxTitle" class="service-lightbox-title"></span>
                     <span id="serviceLightboxCounter" class="service-lightbox-counter"></span>
                 </figcaption>
                 <div id="serviceLightboxDots" class="service-lightbox-dots" role="tablist" aria-label="Imagens da galeria"></div>
             </figure>
+            </div>
         </div>
     </div>
 

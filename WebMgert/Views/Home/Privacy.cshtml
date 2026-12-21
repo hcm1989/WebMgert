@@ -1,15 +1,39 @@
 ﻿@{
-    ViewData["Title"] = "Privacy Policy";
+    ViewData["Title"] = "Privacidade - MGERT";
 }
 
-<h1>@ViewData["Title"]</h1>
-<p>Use this page to detail your site's privacy policy.</p>
+<section class="scroll-section" id="privacidade">
+    <div class="section-header text-center">
+        <p class="section-eyebrow">Privacidade</p>
+        <h1 class="section-title">Como este site trata a informação</h1>
+        <p class="section-subtitle">
+            Esta página descreve o que o site da MGERT faz com os dados de quem o visita.
+        </p>
+    </div>
 
-<!-- Scrollable Section -->
-<div class="scroll-section">
-    <section class="content-section">
-        <h2>Privacy Commitment</h2>
-        <p>We value your privacy and are committed to protecting your data.</p>
-        <a class="hero-button primary" href="mailto:mgert.lda@gmail.com">Contactar</a>
-    </section>
-</div>
+    <div class="page-narrow privacy-copy">
+        <h2>O que o site recolhe</h2>
+        <p class="mission-text">
+            O site não tem contas de utilizador nem formulários. Não pedimos nome, email ou telefone através de páginas próprias.
+            O contacto faz-se por email, telefone ou Facebook, fora deste site.
+        </p>
+
+        <h2>Serviços de terceiros</h2>
+        <p class="mission-text">
+            A página de contactos inclui um mapa do Google Maps. Ao carregar esse mapa, o Google pode receber dados técnicos do pedido, como o endereço IP.
+            O link do Facebook abre o perfil da MGERT nessa rede.
+            As letras do site são carregadas a partir do Google Fonts.
+        </p>
+
+        <h2>Contacto</h2>
+        <p class="mission-text">
+            Para questões sobre privacidade, escreva para
+            <a href="mailto:mgert.lda@gmail.com">mgert.lda@gmail.com</a>
+            ou ligue para
+            <a href="tel:+351962948509">+351 962 948 509</a>.
+        </p>
+        <p>
+            <a class="hero-button primary" asp-controller="Home" asp-action="Index">Voltar ao início</a>
+        </p>
+    </div>
+</section>
